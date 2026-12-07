@@ -28,8 +28,8 @@ function ico(key, size = 18, fill = false) {
   );
 }
 const dialog = document.querySelector("dialog"),
-  categories = ["荤菜", "素菜", "汤羹"],
-  colors = ["#bb462a", "#658341", "#d08b24"];
+  categories = ["荤菜", "素菜", "汤羹", "主食"],
+  colors = ["#bb462a", "#658341", "#d08b24", "#9B6741"];
 function read(k, d) {
   try {
     return JSON.parse(localStorage.getItem("zao:" + k)) ?? d;
@@ -53,7 +53,8 @@ function message(t) {
 const day = () => Math.floor((Date.now() + 28800000) / 86400000);
 const firstDay = Date.UTC(2026, 11, 7) / 86400000;
 
-const category = (id) => [0, 1, 2, 0, 0, 1, 1, 2, 2][Math.floor(id / 9)];
+const category = (id) =>
+  [0, 1, 2, 0, 0, 1, 1, 2, 2, 0, 0, 1, 3][Math.floor(id / 9)];
 const tags =
   "咸鲜 酸甜 清淡 清淡 咸鲜 咸鲜 清淡 咸鲜 酸甜 清淡 清淡 咸鲜 清淡 咸鲜 清淡 咸鲜 清淡 清淡 清淡 酸甜 清淡 清淡 清淡 清淡 清淡 清甜 清淡".split(
     " ",
@@ -77,9 +78,11 @@ $("area").innerHTML = options("全部菜系", [
   ...new Set(recipes.map((x) => x[8])),
 ]);
 $("flavor").innerHTML = options("全部口味", flavors);
-const sets = [0, 1, 2].map((k) =>
-  recipes.map((r, i) => i).filter((i) => category(i) === k),
-);
+const firstNew = 81;
+let withStaple = read("withStaple", false);
+const sets = categories
+  .map((_, k) => k)
+  .map((k) => recipes.map((r, i) => i).filter((i) => category(i) === k));
 function candidates(k, other = [], old = -1) {
   let list = sets[k].filter((i) => i !== old);
   let preferred = list.filter((i) => recipes[i][9] === taste);
@@ -97,13 +100,13 @@ function candidates(k, other = [], old = -1) {
 function menuFor(d) {
   let ids = [],
     n = d - firstDay;
-  for (let k = 0; k < 3; k++) {
+  for (let k = 0; k < (withStaple ? 4 : 3); k++) {
     let choices = candidates(k, ids);
     let start =
       k === 1 ? choices.indexOf(55) : k === 2 ? choices.indexOf(19) : 0;
     let pos =
       (Math.max(0, start) +
-        n * (choices.length > 9 ? [11, 7, 13][k] : 1) +
+        n * (choices.length > 9 ? [11, 7, 13, 5][k] : 1) +
         Math.floor(n / 27) * (k + 1)) %
       choices.length;
     ids.push(choices[(pos + choices.length) % choices.length]);
@@ -112,7 +115,10 @@ function menuFor(d) {
 }
 let today = day(),
   saved = read("menu", {}),
-  menu = saved.day === today ? saved.ids : menuFor(today),
+  menu =
+    saved.day === today && saved.ids?.length === (withStaple ? 4 : 3)
+      ? saved.ids
+      : menuFor(today),
   guests = read("guests", 2),
   fav = read("fav", []),
   checked = saved.day === today ? read("checked", []) : [],
@@ -121,6 +127,7 @@ let today = day(),
   current = null;
 function persist() {
   write("menu", { day: today, ids: menu });
+  write("withStaple", withStaple);
   write("checked", checked);
   write("guests", guests);
   write("fav", fav);
@@ -213,14 +220,17 @@ function renderCards() {
     : (tab === 1 ? recipes.map((_, i) => i) : fav).filter((i) => {
         let r = recipes[i];
         return (
+          (!$("onlyNew").checked || i >= firstNew) &&
           (!filter ||
-            (filter === 4 && r[1] <= 15) ||
+            (filter === categories.length + 1 && r[1] <= 15) ||
             filter === category(i) + 1) &&
           (!$("area").value || r[8] === $("area").value) &&
           (!$("flavor").value || r[9] === $("flavor").value) &&
           [r[0], r[4], r[5], r[8], r[9]].join(" ").includes(q)
         );
       });
+  document.getElementById("cards").classList.toggle("four", !tab && withStaple);
+  if (tab) $("matches").textContent = "共 " + list.length + " 道";
   $("cards").innerHTML =
     list.map(card).join("") ||
     '<div class="empty">' +
@@ -240,8 +250,9 @@ function parse(s) {
 function quantity({ n, unit }) {
   let a = (n * guests) / 2;
   return (
-    (["个", "朵", "瓣"].includes(unit) && a % 1 ? "约 " + Math.ceil(a) : a) +
-    unit
+    (["个", "朵", "瓣", "条", "张"].includes(unit) && a % 1
+      ? "约 " + Math.ceil(a)
+      : a) + unit
   );
 }
 function ingredients(ids, k) {
@@ -321,6 +332,11 @@ function render() {
   document.querySelector(".people").innerHTML = members();
   $("shuffle").hidden = !!tab;
   $("pick").hidden = !!tab;
+  $("staple").hidden = !!tab;
+  $("staple").setAttribute("aria-pressed", String(withStaple));
+  $("staple").innerHTML =
+    ico(withStaple ? "minus" : "plus", 17) +
+    (withStaple ? "去掉主食" : "加一道主食");
   $("taste").innerHTML = ["不限", ...flavors]
     .map(
       (t) =>
@@ -400,12 +416,15 @@ function show(id) {
     '">' +
     (menu.includes(id)
       ? "已在今日菜单 · 返回"
-      : "加入今日菜单，替换" + categories[category(id)]) +
+      : category(id) === 3 && !withStaple
+        ? "加入今日菜单，添加主食"
+        : "加入今日菜单，替换" + categories[category(id)]) +
     "</button></div>";
   if (!dialog.open) dialog.showModal();
   document.getElementById("detail").scrollTop = scroll;
 }
 function go(i) {
+  $("onlyNew").checked = false;
   $("area").value = $("flavor").value = "";
   tab = i;
   filter = 0;
@@ -494,6 +513,7 @@ document.addEventListener("click", (e) => {
     let id = +d.add;
     dialog.close();
     if (menu.includes(id)) return;
+    if (category(id) === 3) withStaple = true;
     menu[category(id)] = id;
     go(0);
     message("已加入今日菜单");
@@ -511,6 +531,14 @@ document.addEventListener("click", (e) => {
       );
       render();
       if (dialog.open) show(current);
+      break;
+    case "staple":
+      withStaple = !withStaple;
+      if (withStaple) {
+        const choices = candidates(3, menu);
+        menu.push(choices[today % choices.length]);
+      } else menu.pop();
+      render();
       break;
     case "shuffle":
       menu.forEach((_, k) => swap(k));
@@ -536,6 +564,7 @@ $("shopping").onchange = (e) => {
     "/" +
     document.querySelectorAll("[data-check]").length;
 };
+$("onlyNew").onchange = renderCards;
 $("search").oninput = renderCards;
 $("area").onchange = $("flavor").onchange = renderCards;
 $("searchbox").insertAdjacentHTML("afterbegin", ico("search"));
@@ -565,8 +594,10 @@ setInterval(syncDate, 30000);
 window.addEventListener("focus", syncDate);
 render();
 
-if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js', {scope:'./'}).catch(() => {});
+if ("serviceWorker" in navigator && location.protocol !== "file:") {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./sw.js", { scope: "./" })
+      .catch(() => {});
   });
 }

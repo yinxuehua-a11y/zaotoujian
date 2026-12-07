@@ -58,8 +58,14 @@
           ><select id="flavor" aria-label="选择口味"></select>
         </div>
         <div id="types"></div>
+        <div class="added">
+          <label
+            ><input id="onlyNew" type="checkbox" />只看本次新增的 36 道</label
+          ><span id="matches"></span>
+        </div>
       </div>
       <div id="cards"></div>
+      <button id="staple" data-action="staple" hidden></button>
       <section id="shopping"></section>
     </main>
     <dialog>

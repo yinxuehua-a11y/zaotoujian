@@ -959,3 +959,102 @@ nav button {
 .card {
   content-visibility: visible;
 }
+
+#staple {
+  display: flex;
+  margin: 18px auto 0;
+  font-size: 15px;
+  color: var(--red);
+  border: 1px dashed #dbb39e;
+  background: #fffbf6;
+  padding: 10px 21px;
+  border-radius: 24px;
+}
+#staple:hover {
+  background: #ffede1;
+}
+.added {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-basis: 100%;
+  font-size: 14px;
+  color: var(--mute);
+}
+.added label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--red);
+}
+.added input {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--red);
+}
+#types {
+  gap: 3px;
+}
+#types button {
+  padding-inline: 12px;
+  white-space: nowrap;
+}
+#filters {
+  row-gap: 14px;
+}
+@media (min-width: 1020px) {
+  #cards.four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .four .body {
+    padding: 15px;
+  }
+  .four .body h2 {
+    font-size: 19px;
+  }
+  .four .swap {
+    font-size: 0;
+    gap: 0;
+  }
+  .four .meta {
+    gap: 4px;
+  }
+  .four .sep {
+    margin: 0 4px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1019px) {
+  #cards.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  #types button {
+    padding: 8px 5px;
+  }
+  #types {
+    gap: 0;
+  }
+  .body h2 button {
+    text-align: left;
+  }
+  .added {
+    font-size: 14px;
+  }
+  #staple {
+    margin-top: 13px;
+    padding: 8px 18px;
+  }
+  #filters {
+    row-gap: 11px;
+  }
+}
+@media (max-width: 365px) {
+  #types button {
+    font-size: 13px;
+    padding-inline: 3px;
+  }
+}
