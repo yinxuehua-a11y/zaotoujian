@@ -150,7 +150,10 @@ function members() {
     "</button>"
   );
 }
+const dishPhotos = {"洋葱炒鸡蛋":"onion","菠菜炒鸡蛋":"spinach"};
 function photo(id) {
+  const file = dishPhotos[recipes[id][0]];
+  if (file) return '<img alt="'+recipes[id][0]+'" src="'+file+'.jpg" style="width:100%;height:100%;object-fit:cover">';
   if (id >= firstNew) {
     let tiles = recipes[id][11].slice(0, 3).map((n) =>
       '<span class="ingredient-tile" style="background-image:url(ing' +
@@ -400,7 +403,7 @@ function show(id) {
     ico("heart", 20, liked) +
     (liked ? "已收藏" : "收藏") +
     "</button></div><p>" +
-    desc +
+    (dishPhotos[name] ? '<a href="https://github.com/Anduin2017/HowToCook/tree/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/'+name+'" target="_blank" rel="noopener">实拍来源 · HowToCook</a> · ' : "") + desc +
     " · " +
     time +
     ' 分钟</p><div class="row"><h3>食材与调料</h3><div class="people">' +

@@ -1,11 +1,13 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v3";
+const key = prefix + "v4";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",
   "app.js",
   "recipes.js",
   "more.js",
+  "onion.jpg",
+  "spinach.jpg",
   "style.css",
   "manifest.webmanifest",
   "pot.svg",
