@@ -249,5 +249,21 @@ const sourceRecipes = {
       "加入 5g 盐、100ml 饮用水，大火 翻炒 10 秒",
       "关火，盛盘"
     ]
+  ],
+  "清蒸鲈鱼": [
+    "real-0.jpg",
+    "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.md"
+  ],
+  "油焖大虾": [
+    "real-4.jpg",
+    "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.md"
+  ],
+  "鳊鱼炖豆腐": [
+    "real-8.jpg",
+    "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.md"
+  ],
+  "黄油煎虾": [
+    "real-12.jpg",
+    "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.md"
   ]
 };

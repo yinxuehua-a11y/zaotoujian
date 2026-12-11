@@ -1,5 +1,5 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v5";
+const key = prefix + "v6";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",
@@ -7,6 +7,11 @@ const files = [
   "recipes.js",
   "more.js",
   "sources.js",
+  "real-0.jpg",
+  "real-4.jpg",
+  "real-8.jpg",
+  "real-12.jpg",
+
   "dish-1.jpeg",
   "dish-25.jpeg",
   "dish-27.jpg",
