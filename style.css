@@ -959,6 +959,42 @@ nav button {
 .card {
   content-visibility: visible;
 }
+.illustrated {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background: #f5ecdc;
+}
+.ingredient-tile {
+  width: min(31%, 150px);
+  aspect-ratio: 1;
+  border-radius: 14px;
+  background-color: #fff9ee;
+  background-size: 400% 400%;
+  box-shadow: 0 2px 10px #9a74532b;
+}
+.image-note {
+  position: absolute;
+  right: 9px;
+  bottom: 8px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  background: #fffaf0e8;
+  color: #6b5947;
+  font-size: 11px;
+}
+dialog .ingredient-tile {
+  width: min(24%, 135px);
+}
+#loadMore {
+  display: block;
+  margin: 22px auto;
+  padding: 11px 28px;
+}
 
 #staple {
   display: flex;

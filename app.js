@@ -54,7 +54,9 @@ const day = () => Math.floor((Date.now() + 28800000) / 86400000);
 const firstDay = Date.UTC(2026, 11, 7) / 86400000;
 
 const category = (id) =>
-  [0, 1, 2, 0, 0, 1, 1, 2, 2, 0, 0, 1, 3][Math.floor(id / 9)];
+  id < 117
+    ? [0, 1, 2, 0, 0, 1, 1, 2, 2, 0, 0, 1, 3][Math.floor(id / 9)]
+    : recipes[id][10];
 const tags =
   "咸鲜 酸甜 清淡 清淡 咸鲜 咸鲜 清淡 咸鲜 酸甜 清淡 清淡 咸鲜 清淡 咸鲜 清淡 咸鲜 清淡 清淡 清淡 酸甜 清淡 清淡 清淡 清淡 清淡 清甜 清淡".split(
     " ",
@@ -78,7 +80,7 @@ $("area").innerHTML = options("全部菜系", [
   ...new Set(recipes.map((x) => x[8])),
 ]);
 $("flavor").innerHTML = options("全部口味", flavors);
-const firstNew = 81;
+const firstNew = 117;
 let withStaple = read("withStaple", false);
 const sets = categories
   .map((_, k) => k)
@@ -124,6 +126,7 @@ let today = day(),
   checked = saved.day === today ? read("checked", []) : [],
   tab = 0,
   filter = 0,
+  visibleLimit = 24,
   current = null;
 function persist() {
   write("menu", { day: today, ids: menu });
@@ -148,6 +151,16 @@ function members() {
   );
 }
 function photo(id) {
+  if (id >= firstNew) {
+    let tiles = recipes[id][11].slice(0, 3).map((n) =>
+      '<span class="ingredient-tile" style="background-image:url(ing' +
+      Math.floor(n / 16) + '.webp);background-position:' +
+      (n % 4) * 100 / 3 + '% ' +
+      Math.floor((n % 16) / 4) * 100 / 3 + '%"></span>',
+    );
+    return '<span class="illustrated" aria-hidden="true">' +
+      tiles.join('') + '<span class="image-note">食材示意</span></span>';
+  }
   return (
     '<span class="photo" style="background-image:url(food' +
     Math.floor(id / 9) +
@@ -213,7 +226,8 @@ function card(id) {
     "查看做法</button></div></article>"
   );
 }
-function renderCards() {
+function renderCards(reset = false) {
+  if (reset === true) visibleLimit = 24;
   let q = $("search").value.trim();
   let list = !tab
     ? menu
@@ -230,9 +244,10 @@ function renderCards() {
         );
       });
   document.getElementById("cards").classList.toggle("four", !tab && withStaple);
-  if (tab) $("matches").textContent = "共 " + list.length + " 道";
+  if (tab) $("matches").textContent = "显示 " + Math.min(visibleLimit, list.length) + " / " + list.length + " 道";
+  $("loadMore").hidden = !tab || list.length <= visibleLimit;
   $("cards").innerHTML =
-    list.map(card).join("") ||
+    list.slice(0, tab ? visibleLimit : undefined).map(card).join("") ||
     '<div class="empty">' +
       ico("heart", 34) +
       "<p>" +
@@ -428,6 +443,7 @@ function go(i) {
   $("area").value = $("flavor").value = "";
   tab = i;
   filter = 0;
+  visibleLimit = 24;
   $("search").value = "";
   render();
   window.scrollTo(0, 0);
@@ -493,6 +509,7 @@ document.addEventListener("click", (e) => {
   if (d.open != null) return show(+d.open);
   if (d.cat != null) {
     filter = +d.cat;
+    visibleLimit = 24;
     render();
     return;
   }
@@ -551,6 +568,10 @@ document.addEventListener("click", (e) => {
     case "copy":
       copyList();
       break;
+    case "loadMore":
+      visibleLimit += 24;
+      renderCards();
+      break;
   }
 });
 $("shopping").onchange = (e) => {
@@ -564,9 +585,9 @@ $("shopping").onchange = (e) => {
     "/" +
     document.querySelectorAll("[data-check]").length;
 };
-$("onlyNew").onchange = renderCards;
-$("search").oninput = renderCards;
-$("area").onchange = $("flavor").onchange = renderCards;
+$("onlyNew").onchange = () => renderCards(true);
+$("search").oninput = () => renderCards(true);
+$("area").onchange = $("flavor").onchange = () => renderCards(true);
 $("searchbox").insertAdjacentHTML("afterbegin", ico("search"));
 $("basket").innerHTML = ico("basket", 20) + "买菜清单";
 $("shuffle").innerHTML = ico("change", 18) + "换一桌";

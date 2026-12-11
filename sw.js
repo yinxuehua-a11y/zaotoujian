@@ -1,16 +1,18 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v2";
+const key = prefix + "v3";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",
   "app.js",
   "recipes.js",
+  "more.js",
   "style.css",
   "manifest.webmanifest",
   "pot.svg",
   "pot192.png",
   "pot512.png",
   ...Array.from({ length: 13 }, (_, i) => "food" + i + ".webp"),
+  ...Array.from({ length: 6 }, (_, i) => "ing" + i + ".webp"),
 ];
 const urls = files.map((f) => new URL(f, root).href);
 self.addEventListener("install", (e) =>
