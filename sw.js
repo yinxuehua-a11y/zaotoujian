@@ -1,11 +1,27 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v4";
+const key = prefix + "v5";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",
   "app.js",
   "recipes.js",
   "more.js",
+  "sources.js",
+  "dish-1.jpeg",
+  "dish-25.jpeg",
+  "dish-27.jpg",
+  "dish-30.jpeg",
+  "dish-31.jpg",
+  "dish-34.jpeg",
+  "dish-47.jpeg",
+  "dish-48.jpg",
+  "dish-53.jpg",
+  "dish-57.jpg",
+  "dish-97.png",
+  "dish-99.JPG",
+  "dish-100.jpeg",
+  "dish-206.jpeg",
+  "dish-230.jpg",
   "onion.jpg",
   "spinach.jpg",
   "style.css",

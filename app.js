@@ -152,6 +152,8 @@ function members() {
 }
 const dishPhotos = {"洋葱炒鸡蛋":"onion","菠菜炒鸡蛋":"spinach"};
 function photo(id) {
+  const source = sourceRecipes[recipes[id][0]];
+  if (source) return '<img alt="'+recipes[id][0]+'" src="'+source[0]+'" style="width:100%;height:100%;object-fit:cover">';
   const file = dishPhotos[recipes[id][0]];
   if (file) return '<img alt="'+recipes[id][0]+'" src="'+file+'.jpg" style="width:100%;height:100%;object-fit:cover">';
   if (id >= firstNew) {
@@ -403,7 +405,7 @@ function show(id) {
     ico("heart", 20, liked) +
     (liked ? "已收藏" : "收藏") +
     "</button></div><p>" +
-    (dishPhotos[name] ? '<a href="https://github.com/Anduin2017/HowToCook/tree/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/'+name+'" target="_blank" rel="noopener">实拍来源 · HowToCook</a> · ' : "") + desc +
+    (sourceRecipes[name] ? '<a target="_blank" rel="noopener" href="'+sourceRecipes[name][1]+'">原作者图文做法 · HowToCook</a> · ' : dishPhotos[name] ? '<a href="https://github.com/Anduin2017/HowToCook/tree/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/'+name+'" target="_blank" rel="noopener">实拍来源 · HowToCook</a> · ' : "") + desc +
     " · " +
     time +
     ' 分钟</p><div class="row"><h3>食材与调料</h3><div class="people">' +
@@ -427,6 +429,7 @@ function show(id) {
           '<div class="step"><b>' + (i + 1) + "</b><div>" + s + "</div></div>",
       )
       .join("") +
+    (sourceRecipes[name]?.[2]?.length ? '<details><summary>阅读原作者做法</summary><ol><li>'+sourceRecipes[name][2].join('</li><li>')+'</li></ol></details>' : '') +
     '<div class="tip"><b>灶头小窍门</b>' +
     tip +
     '</div><button class="primary" data-add="' +
