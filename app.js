@@ -253,7 +253,7 @@ function renderCards(reset = false) {
             filter === category(i) + 1) &&
           (!$("area").value || r[8] === $("area").value) &&
           (!$("flavor").value || r[9] === $("flavor").value) &&
-          [r[0], r[4], r[5], r[8], r[9], r[12]].join(" ").includes(q)
+          [r[0], r[4], r[5], r[8], r[9], r[12], i >= firstNew ? r[11].join(" ") : ""].join(" ").includes(q)
         );
       });
   $("cards").classList.toggle("four", !tab && [4,8].includes(menu.length));
@@ -272,13 +272,13 @@ function renderCards(reset = false) {
 }
 function parse(s) {
   return s.trim().split(/\s+/).filter(Boolean).map((v) => {
-    if (!/\d/.test(v)) return {name:v,n:0,unit:"按原方"};
+    if (!/\d/.test(v)) return {name:v,n:0,unit:"看做法"};
     let [, name, n, unit] = v.match(/^([^0-9]+)([0-9]+)(.+)$/);
     return { name, n: Number(n), unit };
   });
 }
 function quantity({ n, unit }) {
-  if(unit==="按原方")return unit;
+  if(unit==="看做法")return unit;
   let a = (n * guests) / 2;
   return (
     (["个", "朵", "瓣", "条", "张"].includes(unit) && a % 1
@@ -409,66 +409,39 @@ function show(id) {
   const action = menu.includes(id) ? "已在今日菜单 · 返回"
     : category(id) === 3 && !withStaple ? "加入今日菜单，添加主食"
     : "加入今日菜单，替换一道" + categories[category(id)];
-  if (id >= firstNew) {
-    const r = recipes[id], p = dishPhotos[name];
-    const msc = "https://home.meishichina.com/recipe-" + r[13] + ".html";
-    const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
-    $("detail").innerHTML = `<div class="cover">${photo(id)}</div>
-      <div class="inside"><div class="row"><h2>${name}</h2>
-        <button data-fav="${id}">${liked ? "已收藏" : "收藏"}</button></div>
-        <h3>主要食材</h3><p>${main.split(" ").join("、")}</p>
-        <a class="source-link" target="_blank" rel="noopener" href="${r[14] || msc}">联网查看图文做法 ↗</a>
-        ${r[14] && r[13] ? "<p>" + link(msc,"美食天下同名做法") + "</p>" : ""}
-        <p>${r[14] ? p[1] : link(p[2], p[1])}</p>
-        <button class="primary" data-add="${id}">${action}</button></div>`;
-    if(!dialog.open)dialog.showModal();
-    $("detail").scrollTop=scroll; return;
-  }
-  $("detail").innerHTML =
-    '<div class="cover">' +
-    photo(id) +
-    '</div><div class="inside"><div class="row"><h2>' +
-    name +
-    '</h2><button class="' +
-    (liked ? "liked" : "") +
-    '" data-fav="' +
-    id +
-    '">' +
-    ico("heart", 20, liked) +
-    (liked ? "已收藏" : "收藏") +
-    "</button></div><p>" +
-    (sourceRecipes[name] ? '<a target="_blank" rel="noopener" href="'+sourceRecipes[name][1]+'">原作者图文做法 · HowToCook</a> · ' : dishPhotos[name] ? '<a href="https://github.com/Anduin2017/HowToCook/tree/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/'+name+'" target="_blank" rel="noopener">实拍来源 · HowToCook</a> · ' : "") + desc +
-    " · " +
-    time +
-    ' 分钟</p><div class="row"><h3>食材与调料</h3><div class="people">' +
-    members() +
-    '</div></div><div class="ingredients">' +
-    parse(main + " " + extras)
-      .map(
-        (x) =>
-          '<div class="row">' +
-          x.name +
-          "<span>" +
-          quantity(x) +
-          "</span></div>",
-      )
-      .join("") +
-    "</div><h3>烹饪步骤</h3>" +
-    steps
-      .split("|")
-      .map(
-        (s, i) =>
-          '<div class="step"><b>' + (i + 1) + "</b><div>" + s + "</div></div>",
-      )
-      .join("") +
-    (sourceRecipes[name]?.[2]?.length ? '<details><summary>阅读原作者做法</summary><ol><li>'+sourceRecipes[name][2].join('</li><li>')+'</li></ol></details>' : '') +
-    '<div class="tip"><b>灶头小窍门</b>' +
-    tip +
-    '</div><button class="primary" data-add="' +
-    id +
-    '">' +
-    action +
-    "</button></div>";
+
+  const detailed = id < firstNew;
+  const credit = detailed
+    ? (sourceRecipes[name] ? "参考与图片 · HowToCook" : "")
+    : dishPhotos[name][1].replace("图片与做法", "参考与图片").replace("同名菜实拍", "参考与图片");
+  const portions = detailed ? '<div class="people">' + members() + '</div>' : '';
+  const ingredientsHtml = detailed
+    ? '<div class="ingredients">' + parse(main + " " + extras).map(x =>
+        '<div class="row">' + x.name + '<span>' + quantity(x) + '</span></div>'
+      ).join("") + '</div>'
+    : '<p class="pantry">' + recipes[id][11].join("、").replace(/、【([^】]+)】、/g, "<br><strong>$1</strong>　") + '</p>';
+  const lines = steps.split("|");
+  const method = lines.map((s, i) =>
+    '<li class="step"><b aria-hidden="true">' + (i + 1) + '</b><div>' + s + '</div></li>'
+  ).join("");
+  const note = detailed ? desc + " · " + time + " 分钟" :
+    (tip || (recipes[id][11].some(x=>/\d/.test(x)) ? "用量供参考，可按人数调整" : ""));
+  $("detail").innerHTML = `<div class="cover">${photo(id)}</div>
+    <div class="inside">
+      <div class="row"><h2>${name}</h2>
+        <button class="${liked ? "liked" : ""}" data-fav="${id}">
+          ${ico("heart", 20, liked)}${liked ? "已收藏" : "收藏"}
+        </button>
+      </div>
+      ${note ? "<p>" + note + "</p>" : ""}
+      <div class="row"><h3>食材与调料</h3>${portions}</div>
+      ${ingredientsHtml}
+      <h3>烹饪步骤</h3>
+      <ol class="method">${method}</ol>
+      ${detailed && tip ? '<div class="tip"><b>灶头小窍门</b>'+tip+'</div>' : ""}
+      ${credit ? '<small class="credit">'+credit+'</small>' : ""}
+      <button class="primary" data-add="${id}">${action}</button>
+    </div>`;
   if (!dialog.open) dialog.showModal();
   document.getElementById("detail").scrollTop = scroll;
 }

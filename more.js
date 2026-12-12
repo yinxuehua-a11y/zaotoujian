@@ -1,5303 +1,4420 @@
 recipes.push(
-["凉拌鸡丝",null,"","拌","鸡胸肉 干辣椒 葱 花椒 香叶 姜 料酒 八角 桂皮 胡萝卜 黄瓜 香菜 生抽 蚝油 白糖 芝麻油 花椒油 辣椒油 白芝麻","","","","美食天下","不限",0,[],"拌","408473"],
-["青菜烧豆腐",null,"","烧","青菜 豆腐 油 盐 料酒 生抽","","","","美食天下","不限",1,[],"烧","424901"],
-["羊肉汤",null,"","煮","羊肉 胡萝卜 盐 葱 姜片 料酒","","","","美食天下","不限",2,[],"煮","360912"],
-["救心菜包子",null,"","家常菜","救心菜 韭菜 盐 酱油 猪肉 食用油 面粉","","","","美食天下","不限",3,[],"","424844"],
-["千张结腊鸭腿煮青菜",null,"","煮","腊鸭腿 千张结 青菜 盐 味精","","","","美食天下","不限",0,[],"煮","424928"],
-["菠菜炒鸡蛋",null,"","炒","菠菜梗 鸡蛋 食用油 盐 姜末","","","","美食天下","不限",1,[],"炒","421662"],
-["鸡蛋羹",null,"","煮","鸡蛋 玉米油 盐 水 海鲜酱油","","","","美食天下","不限",1,[],"煮","372219"],
-["南瓜奶酪芙蓉面疙瘩",null,"","家常菜","南瓜 中筋面粉 鸡蛋 奶酪 藕粉 秋葵","","","","美食天下","不限",3,[],"","424822"],
-["烤鳞鲫鱼",null,"","烤","鳞鲫鱼 蜜汁料 葱 姜","","","","美食天下","不限",0,[],"烤","424823"],
-["辣味凉拌金针菇",null,"","拌","金针菇 油炸辣子 指天椒 蒜 葱 香菜 生抽 香醋 盐 鸡精 芝麻油","","","","美食天下","香辣",1,[],"拌","424900"],
-["番茄牛肉汤",null,"","煮","番茄 牛腩","","","","Carol 自在生活","咸鲜",2,[],"煮","345793","https://caroleasylife.blogspot.com/2012/12/blog-post_22.html"],
-["口袋面包",null,"","家常菜","吐司片 鸡蛋 橄榄菜 食用油 桃子 石榴籽 番茄酱","","","","美食天下","不限",3,[],"","424838"],
-["清蒸鲈鱼",null,"","清蒸","鲈鱼 葱白 姜 蒸鱼豉油 料酒 盐 油","","","","美食天下","清淡",0,[],"清蒸","425627"],
-["青椒炒鸡腿肉",null,"","炒","青尖椒 鸡小腿 姜 蒜 豆豉 盐 鸡精 胡椒粉 生粉 生抽","","","","美食天下","不限",0,[],"炒","424719"],
-["丝瓜鸡蛋汤",null,"","煮","鸡蛋 丝瓜","","","","Carol 自在生活","咸鲜",2,[],"煮","410968","https://caroleasylife.blogspot.com/2025/05/blog-post_12.html"],
-["三明治早餐",null,"","家常菜","鸡蛋 切片面包 火腿 橄榄菜 食用油","","","","美食天下","不限",3,[],"","424730"],
-["油焖大虾",null,"","油焖","大虾 蒜 番茄酱 酱油 香葱","","","","美食天下","不限",0,[],"油焖","417223"],
-["烤鸭腿",null,"","烤","鸭边腿 葱 姜 蒜 料酒 生抽 黄豆酱油 蚝油 糖 蒜蓉甜辣酱 迷迭香 柠檬汁 花椒粉 蜂蜜 白醋","","","","美食天下","不限",0,[],"烤","420621"],
-["芦笋浓汤",null,"","煮","芦笋 洋葱","","","","Carol 自在生活","咸鲜",2,[],"煮","316024","https://caroleasylife.blogspot.com/2024/03/blog-post_25.html"],
-["紫薯糯米饼",null,"","","紫薯 糯米 牛奶 米粉 面粉 芝麻","","","","Carol 自在生活","清甜",3,[],"","419607","https://caroleasylife.blogspot.com/2022/02/blog-post_2.html"],
-["玉米豌豆炒虾仁",null,"","炒","虾仁 豌豆 玉米粒 姜丝 淀粉 油 盐 料酒","","","","美食天下","不限",0,[],"炒","424817"],
-["浇汁豆腐",null,"","家常菜","豆腐 青线椒 红辣椒 香菜 葱 生抽 老抽 米醋 豆瓣酱 白糖 油","","","","美食天下","不限",1,[],"","426677"],
-["山药排骨汤",null,"","煮","排骨 山药","","","","Carol 自在生活","咸鲜",2,[],"煮","293053","https://caroleasylife.blogspot.com/2010/01/blog-post_30.html"],
-["榨菜肉丝面",null,"","","榨菜 肉丝 鸡蛋 面条","","","","Carol 自在生活","咸鲜",3,[],"","423999","https://caroleasylife.blogspot.com/2009/08/blog-post_3.html"],
-["干锅花菜",null,"","家常菜","五花肉 有机花菜 青蒜","","","","美食天下","不限",0,[],"","426605"],
-["口水鸡",null,"","家常菜","三黄鸡 盐 生抽 白糖 红油 花椒油 白胡椒粉 芝麻油 葱 小米椒 熟芝麻 熟花生碎 冰水 姜 蒜","","","","美食天下","不限",0,[],"","423786"],
-["南瓜汤",null,"","煮","南瓜 洋葱","","","","简易食谱","咸鲜",2,[],"煮","413985","https://www.christinesrecipes.com/2008/03/traditional-pumpkin-soup.html"],
-["皮蛋瘦肉粥",null,"","","瘦肉 皮蛋 大米","","","","Carol 自在生活","咸鲜",3,[],"","426636","https://caroleasylife.blogspot.com/2009/04/blog-post_24.html"],
-["豆豉鱼小白菜",null,"","家常菜","小白菜 豆豉鱼 大蒜 植物油","","","","美食天下","不限",0,[],"","424847"],
-["酱牛肉",null,"","家常菜","金钱腱 八角 桂皮 草果 酱青 老抽 冰糖 丁香 小茴香 花椒 姜片 葱段 大蒜","","","","美食天下","不限",0,[],"","376990"],
-["胡椒猪肚鸡汤",null,"","煮","猪肚 鸡肉 红枣","","","","Carol 自在生活","咸鲜",2,[],"煮","423391","https://caroleasylife.blogspot.com/2022/02/blog-post_7.html"],
-["排骨焖饭",null,"","焖","排骨 米饭","","","","Carol 自在生活","咸鲜",3,[],"焖","422304","https://caroleasylife.blogspot.com/2021/07/blog-post_6.html"],
-["青椒炒鱿鱼",null,"","炒","青椒 鱿鱼","","","","Carol 自在生活","咸鲜",0,[],"炒","424187","https://caroleasylife.blogspot.com/2020/01/blog-post.html"],
-["番茄炒包菜",null,"","炒","包菜 番茄","","","","Carol 自在生活","咸鲜",1,[],"炒","417616","https://caroleasylife.blogspot.com/2010/11/blog-post_29.html"],
-["丝瓜丸子汤",null,"","煮","丝瓜 虾米 绞肉","","","","Carol 自在生活","咸鲜",2,[],"煮","417244","https://caroleasylife.blogspot.com/2018/06/blog-post_24.html"],
-["南瓜馒头",null,"","","南瓜 面粉","","","","Carol 自在生活","咸鲜",3,[],"","416286","https://caroleasylife.blogspot.com/2009/07/blog-post_3.html"],
-["肉末蒸鸡蛋",null,"","蒸","鸡蛋 肉末","","","","Carol 自在生活","咸鲜",0,[],"蒸","418197","https://caroleasylife.blogspot.com/2022/07/blog-post_19.html"],
-["凉拌酸辣海带丝",null,"","凉拌","海带 萝卜 芝麻","","","","Carol 自在生活","香辣",1,[],"凉拌","406079","https://caroleasylife.blogspot.com/2023/04/blog-post_21.html"],
-["丝瓜蛋花汤",null,"","煮","丝瓜 鸡蛋","","","","Carol 自在生活","咸鲜",2,[],"煮","409521","https://caroleasylife.blogspot.com/2012/10/blog-post_6.html"],
-["什锦炒米粉",null,"","炒","米粉 肉丝 香菇 虾米 萝卜 木耳 包菜 芹菜 豆芽 韭菜","","","","Carol 自在生活","咸鲜",3,[],"炒","379953","https://caroleasylife.blogspot.com/2010/04/blog-post_15.html"],
-["蒜苔炒肉丝",null,"","炒","蒜苔 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","420505","https://caroleasylife.blogspot.com/2010/03/blog-post_4.html"],
-["芹菜叶鸡蛋饼",null,"","","芹菜叶 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",1,[],"","426310","https://caroleasylife.blogspot.com/2020/03/blog-post_3.html"],
-["奶油蘑菇浓汤",null,"","煮","奶油 蘑菇 土豆 面粉 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","270711","https://caroleasylife.blogspot.com/2010/03/blog-post_28.html"],
-["韭菜蛋饼",null,"","","韭菜 面粉 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"","411580","https://caroleasylife.blogspot.com/2019/11/blog-post_30.html"],
-["韭菜虾仁炒蛋",null,"","炒","虾仁 韭菜 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","426747","https://caroleasylife.blogspot.com/2022/09/blog-post_2.html"],
-["芝麻菠菜",null,"","","芝麻 菠菜","","","","Carol 自在生活","咸鲜",1,[],"","366051","https://caroleasylife.blogspot.com/2011/04/blog-post_7.html"],
-["无油蔬菜汤",null,"","煮","番茄 萝卜 香菇 白菜 包菜 海带","","","","Carol 自在生活","清淡",2,[],"煮","","https://caroleasylife.blogspot.com/2021/06/blog-post_16.html"],
-["白馒头",null,"","","面粉","","","","Carol 自在生活","咸鲜",3,[],"","394926","https://caroleasylife.blogspot.com/2022/03/blog-post_8.html"],
-["糖醋排骨",null,"","糖醋","排骨 芝麻","","","","Carol 自在生活","酸甜",0,[],"糖醋","423715","https://caroleasylife.blogspot.com/2021/08/blog-post_30.html"],
-["椒盐豆腐",null,"","","豆腐 洋葱","","","","简易食谱","咸鲜",1,[],"","426794","https://www.christinesrecipes.com/2014/12/salt-pepper-tofu.html"],
-["田园蔬菜汤",null,"","煮","萝卜 洋葱 番茄 包菜 杏鲍菇 培根","","","","Carol 自在生活","清淡",2,[],"煮","","https://caroleasylife.blogspot.com/2012/02/blog-post_3.html"],
-["三文鱼饭团",null,"","","三文鱼 米饭","","","","Carol 自在生活","咸鲜",3,[],"","396309","https://caroleasylife.blogspot.com/2020/01/blog-post_6.html"],
-["干炸丸子",null,"","炸","绞肉 鸡蛋 虾米","","","","Carol 自在生活","咸鲜",0,[],"炸","377534","https://caroleasylife.blogspot.com/2021/01/blog-post_16.html"],
-["凉拌海带丝",null,"","凉拌","海带","","","","Carol 自在生活","清淡",1,[],"凉拌","402291","https://caroleasylife.blogspot.com/2018/08/blog-post_15.html"],
-["清炖牛杂汤",null,"","炖","牛杂","","","","Carol 自在生活","清淡",2,[],"炖","","https://caroleasylife.blogspot.com/2023/11/blog-post_18.html"],
-["麻酱凉粉",null,"","","黄瓜 芝麻","","","","Carol 自在生活","咸鲜",3,[],"","416192","https://caroleasylife.blogspot.com/2019/07/blog-post_28.html"],
-["蚂蚁上树",null,"","","粉丝 肉末","","","","Carol 自在生活","咸鲜",0,[],"","328221","https://caroleasylife.blogspot.com/2020/10/blog-post_28.html"],
-["糖醋藕片",null,"","糖醋","莲藕","","","","Carol 自在生活","酸甜",1,[],"糖醋","365965","https://caroleasylife.blogspot.com/2018/07/blog-post_59.html"],
-["鲜菇云吞汤",null,"","煮","肉末 韭菜 虾 青菜 玉米","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2017/07/wonton-mushroom-soup.html"],
-["煎饼果子",null,"","煎","鸡蛋 生菜 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","426221","https://caroleasylife.blogspot.com/2019/02/blog-post_27.html"],
-["香煎秋刀鱼",null,"","香煎","秋刀鱼","","","","Carol 自在生活","咸鲜",0,[],"香煎","252964","https://caroleasylife.blogspot.com/2020/04/blog-post_17.html"],
-["西葫芦煎饼",null,"","煎","西葫芦 萝卜 面粉","","","","Carol 自在生活","咸鲜",1,[],"煎","406422","https://caroleasylife.blogspot.com/2021/07/blog-post_54.html"],
-["日式火锅",null,"","煮","牛肉 洋葱 豆腐 白菜 萝卜 香菇","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/11/sukiyaki.html"],
-["肉龙",null,"","","绞肉 面皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"","405174","https://caroleasylife.blogspot.com/2019/02/blog-post.html"],
-["赛螃蟹",null,"","","蟹 鸭蛋","","","","Carol 自在生活","咸鲜",1,[],"","423488","https://caroleasylife.blogspot.com/2019/11/blog-post_10.html"],
-["锅塌豆腐",null,"","","豆腐 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"","426768","https://caroleasylife.blogspot.com/2017/05/blog-post_31.html"],
-["味噌汤",null,"","煮","豆腐 海带","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2009/08/salmon-miso-soup.html"],
-["珍珠丸子",null,"","","虾米 香菇 绞肉 鸡蛋 糯米","","","","Carol 自在生活","咸鲜",3,[],"","219277","https://caroleasylife.blogspot.com/2017/09/pearl-balls.html"],
-["手工鱼丸",null,"","","鱼肉","","","","Carol 自在生活","咸鲜",0,[],"","210711","https://caroleasylife.blogspot.com/2019/08/homemade-fish-ball.html"],
-["孜然土豆",null,"","","土豆 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","390711","https://caroleasylife.blogspot.com/2022/08/blog-post_26.html"],
-["芥菜咸蛋肉片汤",null,"","煮","咸蛋 芥菜 肉片 猪肉 玉米","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/09/mustard-green-with-salted-egg-and-pork.html"],
-["八宝粥",null,"","","红豆 花生 莲子 糯米 红枣","","","","Carol 自在生活","咸鲜",3,[],"","425074","https://caroleasylife.blogspot.com/2014/01/blog-post_16.html"],
-["黄焖鸡",null,"","焖","香菇 木耳 竹笋 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"焖","420507","https://caroleasylife.blogspot.com/2017/08/blog-post_18.html"],
-["凉拌毛豆",null,"","凉拌","毛豆","","","","Carol 自在生活","清淡",1,[],"凉拌","400011","https://caroleasylife.blogspot.com/2014/08/blog-post_27.html"],
-["虾皮紫菜冬瓜汤",null,"","煮","紫菜 虾皮 冬瓜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2023/06/blog-post_3.html"],
-["花卷",null,"","","面粉","","","","Carol 自在生活","咸鲜",3,[],"","420128","https://caroleasylife.blogspot.com/2011/04/blog-post.html"],
-["脆皮鸡翅",null,"","","鸡翅 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","392995","https://caroleasylife.blogspot.com/2024/12/blog-post_8.html"],
-["蒜茄子",null,"","","茄子","","","","Carol 自在生活","咸鲜",1,[],"","354764","https://caroleasylife.blogspot.com/2020/01/blog-post_9.html"],
-["腊肠虾仁冬瓜蓉汤",null,"","煮","虾仁 冬瓜 腊肠","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2013/12/winter-melon-prawn-lap-chang-soup.html"],
-["红油抄手",null,"","","榨菜 花生","","","","Carol 自在生活","咸鲜",3,[],"","400319","https://caroleasylife.blogspot.com/2010/01/blog-post_26.html"],
-["爆炒猪肝",null,"","爆炒","猪肝 青椒 甜椒 洋葱","","","","Carol 自在生活","咸鲜",0,[],"爆炒","423525","https://caroleasylife.blogspot.com/2020/11/blog-post_26.html"],
-["炸洋葱圈",null,"","炸","洋葱 面粉 玉米","","","","Carol 自在生活","咸鲜",1,[],"炸","311841","https://caroleasylife.blogspot.com/2011/02/blog-post_17.html"],
-["章鱼莲藕莲子猪骨汤",null,"","煮","猪骨 章鱼 莲藕 莲子","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2017/07/lotus-and-dried-octopus-soup.html"],
-["韭菜盒子",null,"","","韭菜 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"","423276","https://caroleasylife.blogspot.com/2009/10/blog-post_5.html"],
-["香煎猪排",null,"","香煎","猪排 肉片 红薯","","","","Carol 自在生活","咸鲜",0,[],"香煎","371748","https://caroleasylife.blogspot.com/2024/10/blog-post_23.html"],
-["凉拌杏鲍菇",null,"","凉拌","杏鲍菇","","","","Carol 自在生活","清淡",1,[],"凉拌","353897","https://caroleasylife.blogspot.com/2016/10/blog-post_4.html"],
-["三文鱼头南瓜豆腐汤",null,"","煮","三文鱼 南瓜 豆腐","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/11/blog-post_6.html"],
-["卤肉饭",null,"","卤","五花肉 米饭","","","","Carol 自在生活","咸鲜",3,[],"卤","420673","https://caroleasylife.blogspot.com/2009/08/blog-post_5.html"],
-["东坡肉",null,"","","五花肉","","","","Carol 自在生活","咸鲜",0,[],"","426431","https://caroleasylife.blogspot.com/2015/02/blog-post_12.html"],
-["五香鹌鹑蛋",null,"","","鹌鹑蛋","","","","Carol 自在生活","咸鲜",1,[],"","399161","https://caroleasylife.blogspot.com/2021/03/blog-post_3.html"],
-["黄豆芽排骨汤",null,"","煮","排骨 黄豆 豆芽","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/05/blog-post_14.html"],
-["蛋包饭",null,"","","培根 萝卜 洋葱 牛肉 番茄 米饭","","","","Carol 自在生活","咸鲜",3,[],"","419802","https://caroleasylife.blogspot.com/2008/12/blog-post_10.html"],
-["糯米肠",null,"","","糯米 香菇 虾米","","","","Carol 自在生活","咸鲜",0,[],"","211594","https://caroleasylife.blogspot.com/2012/11/blog-post.html"],
-["萝卜丸子",null,"","","萝卜 面粉 玉米","","","","Carol 自在生活","咸鲜",1,[],"","55277","https://caroleasylife.blogspot.com/2022/04/blog-post_1.html"],
-["白切鸡酸菜萝卜汤",null,"","煮","鸡 酸菜 萝卜","","","","Carol 自在生活","清淡",2,[],"煮","","https://caroleasylife.blogspot.com/2016/02/blog-post_11.html"],
-["西班牙海鲜饭",null,"","","海鲜 洋葱 大蒜 甜椒 番茄 蛤 虾 鱿鱼 鸡腿 青豆 米饭","","","","Carol 自在生活","咸鲜",3,[],"","377879","https://caroleasylife.blogspot.com/2008/09/blog-post_12.html"],
-["白灼虾",null,"","白灼","鲜虾 姜","","","","Carol 自在生活","清淡",0,[],"白灼","416075","https://caroleasylife.blogspot.com/2012/06/blog-post_22.html"],
-["素炒三丝",null,"","炒","萝卜 青椒 土豆","","","","Carol 自在生活","咸鲜",1,[],"炒","426093","https://caroleasylife.blogspot.com/2021/10/blog-post_11.html"],
-["鸡丝火腿杂菜番茄汤",null,"","煮","鸡丝 火腿 番茄 洋葱 萝卜 鸡胸","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2016/12/chicken-and-tomato-soup.html"],
-["葱花卷",null,"","","面粉","","","","Carol 自在生活","咸鲜",3,[],"","417452","https://caroleasylife.blogspot.com/2008/08/blog-post.html"],
-["脆皮炸鸡",null,"","炸","鸡腿 鸡翅 红薯","","","","Carol 自在生活","咸鲜",0,[],"炸","393117","https://caroleasylife.blogspot.com/2009/11/blog-post_2.html"],
-["香葱炒蛋",null,"","炒","香葱 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","426008","https://caroleasylife.blogspot.com/2021/02/blog-post_16.html"],
-["胡萝卜玉米鸡汤",null,"","煮","鸡肉 胡萝卜 玉米 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2026/03/blog-post_25.html"],
-["小笼包",null,"","","绞肉 虾","","","","Carol 自在生活","咸鲜",3,[],"","423182","https://caroleasylife.blogspot.com/2008/01/blog-post_8.html"],
-["卤牛腱",null,"","卤","牛腱 大蒜","","","","Carol 自在生活","咸鲜",0,[],"卤","422383","https://caroleasylife.blogspot.com/2009/05/blog-post_7.html"],
-["凉拌西葫芦丝",null,"","凉拌","西葫芦","","","","Carol 自在生活","清淡",1,[],"凉拌","344408","https://caroleasylife.blogspot.com/2020/06/blog-post_29.html"],
-["萝卜海带排骨汤",null,"","煮","排骨 萝卜 海带","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2011/01/blog-post_5.html"],
-["鲜肉包子",null,"","","猪肉馅 面粉","","","","Carol 自在生活","咸鲜",3,[],"","419976","https://caroleasylife.blogspot.com/2007/08/blog-post.html"],
-["荷塘小炒",null,"","炒","腐竹 木耳 萝卜 莲藕","","","","Carol 自在生活","咸鲜",1,[],"炒","418030","https://caroleasylife.blogspot.com/2022/01/blog-post_22.html"],
-["香辣豆腐",null,"","","豆腐 鸡蛋","","","","Carol 自在生活","香辣",1,[],"","426413","https://caroleasylife.blogspot.com/2019/12/blog-post_11.html"],
-["南瓜豆腐海鲜羹",null,"","煮","海鲜 南瓜 豆腐 蟹 虾","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/01/blog-post_22.html"],
-["烫面葱油饼",null,"","烫","面粉","","","","Carol 自在生活","咸鲜",3,[],"烫","410973","https://caroleasylife.blogspot.com/2023/05/blog-post_15.html"],
-["柠檬鸡排",null,"","","鸡排 鸡胸 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",0,[],"","300320","https://caroleasylife.blogspot.com/2009/03/blog-post_28.html"],
-["炸春卷",null,"","炸","肉丝 香菇 面粉","","","","Carol 自在生活","咸鲜",3,[],"炸","375594","https://caroleasylife.blogspot.com/2019/10/deep-fried-spring-roll.html"],
-["萝卜丝鱼丸汤",null,"","煮","鱼丸 萝卜 虾皮 芹菜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/04/blog-post_4.html"],
-["千层肉饼",null,"","","肉馅 面粉","","","","Carol 自在生活","咸鲜",3,[],"","427034","https://caroleasylife.blogspot.com/2022/07/blog-post_2.html"],
-["白切鸡",null,"","","整鸡 姜 葱","","","","Carol 自在生活","清淡",0,[],"","358292","https://caroleasylife.blogspot.com/2023/01/blog-post_4.html"],
-["佛手瓜炒蛋",null,"","炒","佛手瓜 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","421997","https://caroleasylife.blogspot.com/2019/07/blog-post_2.html"],
-["金针菇文蛤汤",null,"","煮","文蛤 金针菇","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/07/blog-post_98.html"],
-["番茄肉酱意大利面",null,"","","意大利面 番茄 绞肉 培根 洋葱 萝卜","","","","Carol 自在生活","咸鲜",3,[],"","401126","https://caroleasylife.blogspot.com/2010/06/blog-post.html"],
-["碗仔翅",null,"","","鸡胸 猪肉 香菇 粉丝 木耳 鸡蛋","","","","简易食谱","咸鲜",0,[],"","313826","https://www.christinesrecipes.com/2008/07/blog-post.html"],
-["凉拌苦瓜",null,"","凉拌","苦瓜 芝麻","","","","Carol 自在生活","清淡",1,[],"凉拌","405639","https://caroleasylife.blogspot.com/2025/06/blog-post.html"],
-["培根番茄蔬菜汤",null,"","煮","培根 番茄 包菜 洋葱","","","","Carol 自在生活","清淡",2,[],"煮","","https://caroleasylife.blogspot.com/2013/03/blog-post_15.html"],
-["鲜虾意大利面",null,"","","意大利面 鲜虾","","","","Carol 自在生活","咸鲜",3,[],"","313016","https://caroleasylife.blogspot.com/2007/07/blog-post_23.html"],
-["三文鱼饼",null,"","","三文鱼 土豆 鸡蛋","","","","简易食谱","咸鲜",0,[],"","230052","https://www.christinesrecipes.com/2014/09/salmon-fish-cakes.html"],
-["凉拌莴笋",null,"","凉拌","莴笋","","","","Carol 自在生活","清淡",1,[],"凉拌","399304","https://caroleasylife.blogspot.com/2019/01/blog-post.html"],
-["山药排骨杞子汤",null,"","煮","排骨 山药 玉米 红枣","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2015/11/chinese-yam-goji-pork-ribs-soup.html"],
-["香葱烙饼",null,"","烙","香葱 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"烙","","https://caroleasylife.blogspot.com/2026/06/blog-post_21.html"],
-["蒜蓉蒸虾",null,"","蒸","鲜虾 大蒜","","","","简易食谱","咸鲜",0,[],"蒸","423204","https://www.christinesrecipes.com/2008/11/steamed-shrimps-with-garlic-and.html"],
-["香辣土豆丝",null,"","","土豆","","","","Carol 自在生活","香辣",1,[],"","420467","https://caroleasylife.blogspot.com/2018/09/blog-post_71.html"],
-["番茄土豆鱼汤",null,"","煮","番茄 鱼 土豆 萝卜","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/04/fish-tomato-and-potato-soup.html"],
-["家常打卤面",null,"","卤","肉丝 香菇 萝卜 木耳 鸡蛋 面条","","","","Carol 自在生活","咸鲜",3,[],"卤","","https://caroleasylife.blogspot.com/2021/12/blog-post_3.html"],
-["椒盐虾",null,"","","虾 生菜","","","","简易食谱","咸鲜",0,[],"","423614","https://www.christinesrecipes.com/2009/09/salt-and-pepper-prawns.html"],
-["茶叶蛋",null,"","","茶叶 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"","427023","https://caroleasylife.blogspot.com/2018/09/blog-post_3.html"],
-["南瓜玉米浓汤",null,"","煮","玉米 南瓜 洋葱 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/02/blog-post_14.html"],
-["花生酱拌面",null,"","拌","花生 面条","","","","Carol 自在生活","咸鲜",3,[],"拌","","https://caroleasylife.blogspot.com/2021/09/blog-post_23.html"],
-["豉油鸡",null,"","","鸡","","","","简易食谱","咸鲜",0,[],"","426923","https://www.christinesrecipes.com/2009/07/soy-sauce-chicken.html"],
-["红烧土豆",null,"","红烧","土豆 萝卜","","","","Carol 自在生活","咸鲜",1,[],"红烧","423928","https://caroleasylife.blogspot.com/2018/08/4-3400g-12150g-3-4-150-200cc-2-12-1.html"],
-["番茄豆腐蛋花汤",null,"","煮","番茄 豆腐 鸡蛋","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2011/04/tomato-tofu-egg-drop-soup.html"],
-["生菜蛋炒饭",null,"","炒","生菜 萝卜 鸡蛋 米饭","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2021/09/blog-post_3.html"],
-["黑椒牛仔骨",null,"","","牛仔骨 洋葱 玉米","","","","简易食谱","咸鲜",0,[],"","297796","https://www.christinesrecipes.com/2009/06/stir-fried-beef-short-ribs-with-black.html"],
-["凉拌干丝",null,"","凉拌","豆干 芹菜 萝卜","","","","Carol 自在生活","清淡",1,[],"凉拌","409504","https://caroleasylife.blogspot.com/2018/08/blog-post_13.html"],
-["莲子排骨汤",null,"","煮","排骨 莲子","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2013/07/blog-post_5.html"],
-["酸汤饺子",null,"","","芝麻","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/08/blog-post_27.html"],
-["红酒炖牛肉",null,"","炖","牛肉 洋葱","","","","Carol 自在生活","咸鲜",0,[],"炖","245290","https://caroleasylife.blogspot.com/2010/12/blog-post_24.html"],
-["老虎菜",null,"","","黄瓜","","","","Carol 自在生活","咸鲜",1,[],"","404020","https://caroleasylife.blogspot.com/2018/05/blog-post_28.html"],
-["猴头菇红枣鸡汤",null,"","煮","鸡肉 红枣","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2021/11/blog-post_9.html"],
-["香菇卤肉饭",null,"","卤","香菇 五花肉 鸡蛋 米饭","","","","Carol 自在生活","咸鲜",3,[],"卤","413620","https://caroleasylife.blogspot.com/2019/08/blog-post_26.html"],
-["蜜汁烤鸡腿",null,"","烤","鸡腿 番茄","","","","Carol 自在生活","清甜",0,[],"烤","266567","https://caroleasylife.blogspot.com/2009/10/blog-post.html"],
-["凉拌黑木耳",null,"","凉拌","木耳","","","","Carol 自在生活","清淡",1,[],"凉拌","398001","https://caroleasylife.blogspot.com/2016/10/blog-post_20.html"],
-["酸菜鸡汤",null,"","煮","鸡肉 酸菜 香菇","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/12/blog-post_5.html"],
-["酸辣香蒜拌面",null,"","拌","黄瓜 萝卜 花生 芝麻 面条","","","","Carol 自在生活","香辣",3,[],"拌","","https://caroleasylife.blogspot.com/2021/05/blog-post_25.html"],
-["干煎香草鸡柳",null,"","煎","鸡柳 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"煎","","https://caroleasylife.blogspot.com/2026/11/blog-post_20.html"],
-["苏格兰蛋",null,"","","萝卜 洋葱","","","","Carol 自在生活","咸鲜",1,[],"","375294","https://caroleasylife.blogspot.com/2015/04/scotch-egg.html"],
-["竹笋排骨汤",null,"","煮","排骨 竹笋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2012/07/blog-post_5.html"],
-["香葱蛋炒饭",null,"","炒","香葱 鸡蛋 米饭","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2021/04/blog-post_30.html"],
-["海皇粉丝煲",null,"","煲","粉丝 鱿鱼 虾米 芹菜","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2026/05/stir-fried-glass-noodles-with-seafood.html"],
-["鲜奶蒸蛋",null,"","蒸","鸡蛋","","","","Carol 自在生活","清淡",1,[],"蒸","413075","https://caroleasylife.blogspot.com/2015/03/blog-post.html"],
-["鸡绒玉米浓汤",null,"","煮","玉米 面粉 鸡胸","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2015/04/blog-post_7.html"],
-["麻酱面",null,"","","芝麻 花生 面条","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/03/blog-post_90.html"],
-["云南腌菜炒肉末",null,"","炒","肉末 洋葱 番茄","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/02/blog-post_58.html"],
-["苦瓜炒蛋",null,"","炒","苦瓜 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","423568","https://caroleasylife.blogspot.com/2023/12/blog-post_13.html"],
-["番茄金针排骨汤",null,"","煮","排骨 番茄","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2011/05/blog-post_18.html"],
-["上海菜饭",null,"","","腊肉 虾米 上海青","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/01/blog-post_18.html"],
-["盐水鸡胗",null,"","","鸡胗","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2022/02/blog-post_21.html"],
-["凉拌西兰花",null,"","凉拌","西兰花","","","","Carol 自在生活","清淡",1,[],"凉拌","422318","https://caroleasylife.blogspot.com/2009/12/blog-post_5.html"],
-["土豆紫菜蛋花汤",null,"","煮","紫菜 土豆 虾皮 鸡蛋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2026/11/blog-post_07.html"],
-["鱼片蔬菜粥",null,"","","鱼片 萝卜 香菇 上海青 鲷 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2020/12/blog-post_3.html"],
-["香酥炸鸡排",null,"","炸","鸡排 鸡胸 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炸","","https://caroleasylife.blogspot.com/2026/04/crispy-fried-chicken-cutlets.html"],
-["香椿拌豆腐",null,"","拌","豆腐","","","","Carol 自在生活","咸鲜",1,[],"拌","387799","https://caroleasylife.blogspot.com/2009/04/blog-post_12.html"],
-["番茄鸡汤",null,"","煮","鸡肉 番茄 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2015/04/blog-post_5.html"],
-["红烧牛肉面",null,"","红烧","牛腩 番茄 洋葱 萝卜 面条","","","","Carol 自在生活","咸鲜",3,[],"红烧","414028","https://caroleasylife.blogspot.com/2007/06/blog-post_6.html"],
-["什蔬炒猪肚",null,"","炒","猪肚 玉米 笋 萝卜 青椒","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2021/11/blog-post_2.html"],
-["蓑衣黄瓜",null,"","","黄瓜","","","","Carol 自在生活","咸鲜",1,[],"","414216","https://caroleasylife.blogspot.com/2023/05/chinese-cucumber-salad.html"],
-["木耳山药煲鸡汤",null,"","煲","木耳 鸡肉 红枣 莲子","","","","简易食谱","咸鲜",2,[],"煲","","https://www.christinesrecipes.com/2016/07/wood-ear-and-chicken-soup.html"],
-["芹菜叶鲜肉水饺",null,"","","鲜肉 芹菜叶 萝卜 绞肉 鸡蛋 饺子皮","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2020/11/blog-post_15.html"],
-["茄汁鸡翅",null,"","","鸡翅 番茄","","","","Carol 自在生活","酸甜",0,[],"","","https://caroleasylife.blogspot.com/2021/10/blog-post_30.html"],
-["蒸水蛋",null,"","蒸","鸡蛋","","","","简易食谱","咸鲜",1,[],"蒸","301011","https://www.christinesrecipes.com/2017/03/steamed-silky-eggs-instant-pot.html"],
-["白萝卜鸡汤",null,"","煮","鸡肉 白萝卜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/11/blog-post_4.html"],
-["小米粥",null,"","","小米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2020/09/blog-post_16.html"],
-["脆皮鸡腿",null,"","","鸡腿","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/09/blog-post_5.html"],
-["凯撒沙拉",null,"","","生菜 鸡蛋 培根","","","","Carol 自在生活","咸鲜",0,[],"","320659","https://caroleasylife.blogspot.com/2025/04/blog-post_8.html"],
-["青木瓜红枣鸡汤",null,"","煮","鸡肉 红枣","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2010/10/blog-post_15.html"],
-["大阪烧",null,"","烧","猪肉 肉片 包菜 山药 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",3,[],"烧","409060","https://caroleasylife.blogspot.com/2010/03/blog-post_22.html"],
-["豆皮蒸肉卷",null,"","蒸","豆皮 绞肉","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2021/06/blog-post_14.html"],
-["盐水煮花生",null,"","煮","花生","","","","Carol 自在生活","咸鲜",1,[],"煮","","https://caroleasylife.blogspot.com/2026/11/blog-post_27.html"],
-["韭葱番茄鸡汤",null,"","煮","鸡肉 番茄 鸡胸","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/06/chicken-leek-tomato-soup.html"],
-["香芋腊味饭",null,"","","腊肠 芋头 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/08/blog-post_30.html"],
-["清蒸巴沙鱼",null,"","清蒸","巴沙鱼","","","","Carol 自在生活","清淡",0,[],"清蒸","","https://caroleasylife.blogspot.com/2021/06/blog-post_7.html"],
-["蒜拌包菜",null,"","拌","包菜 芝麻","","","","Carol 自在生活","咸鲜",1,[],"拌","","https://caroleasylife.blogspot.com/2026/05/blog-post_27.html"],
-["水果玉米排骨汤",null,"","煮","排骨 玉米","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2025/04/blog-post_10.html"],
-["干炒牛河",null,"","炒","河粉 牛肉 洋葱 豆芽 玉米","","","","简易食谱","咸鲜",3,[],"炒","401946","https://www.christinesrecipes.com/2009/04/beef-stir-fry-with-rice-noodles.html"],
-["椒盐蒸鸡",null,"","蒸","鸡腿","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2021/05/blog-post_21.html"],
-["气炸锅炸豆腐",null,"","炸","豆腐","","","","Carol 自在生活","咸鲜",1,[],"炸","","https://caroleasylife.blogspot.com/2022/03/blog-post_9.html"],
-["豆角干排骨汤",null,"","煮","排骨 豆角","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/08/blog-post_29.html"],
-["葱开拌面",null,"","拌","虾米 面条","","","","Carol 自在生活","咸鲜",3,[],"拌","","https://caroleasylife.blogspot.com/2019/07/blog-post_52.html"],
-["角椒炒鸡丁",null,"","炒","鸡丁 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2021/04/blog-post_28.html"],
-["凉拌手撕蒜苔",null,"","凉拌","蒜苔 芝麻","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2022/02/blog-post_25.html"],
-["紫菜豆腐肉松汤",null,"","煮","紫菜 豆腐 猪肉 绞肉 玉米","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/04/seaweed-tofu-pork-mince-soup.html"],
-["芝麻烧饼",null,"","烧","芝麻 面皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"烧","","https://caroleasylife.blogspot.com/2019/07/sesame-pastry.html"],
-["白菜狮子头",null,"","","白菜 绞肉 莲藕 豆腐 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/02/braised-meat-ball-with-chinese-cabbage.html"],
-["糖醋杏鲍菇",null,"","糖醋","杏鲍菇 玉米 番茄","","","","Carol 自在生活","酸甜",1,[],"糖醋","","https://caroleasylife.blogspot.com/2022/01/blog-post_27.html"],
-["紫山药鸡汤",null,"","煮","鸡肉 山药 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/11/blog-post.html"],
-["香菜玉米煎饼",null,"","煎","香菜 玉米 面粉 鸡蛋 牛奶","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2019/04/blog-post_4.html"],
-["鲜肉蛋卷",null,"","","鲜肉 肉馅 鸡蛋 虾米","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/01/blog-post_26.html"],
-["葱爆鸡蛋",null,"","葱爆","鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"葱爆","","https://caroleasylife.blogspot.com/2026/03/blog-post.html"],
-["蛤蜊冬瓜汤",null,"","煮","蛤蜊 冬瓜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2009/09/blog-post_6.html"],
-["韩国年糕火锅",null,"","","洋葱 白菜 金针菇 泡菜 猪肉 肉片 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/12/blog-post_19.html"],
-["葱爆羊肉",null,"","葱爆","羊肉 肉片","","","","Carol 自在生活","咸鲜",0,[],"葱爆","","https://caroleasylife.blogspot.com/2021/01/blog-post_8.html"],
-["荠菜烘蛋",null,"","","鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2026/02/blog-post_5.html"],
-["莲藕排骨薏仁汤",null,"","煮","排骨 莲藕 红枣","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2011/07/blog-post_15.html"],
-["雪菜素饺",null,"","","雪菜 香菇 萝卜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/12/blog-post_17.html"],
-["孜然炒羊肉",null,"","炒","羊肉 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/11/blog-post.html"],
-["麻酱白菜",null,"","","白菜 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2025/12/blog-post_12.html"],
-["黑木耳排骨汤",null,"","煮","排骨 木耳","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2016/11/blog-post_33.html"],
-["蛋黄鲜肉粽",null,"","","鲜肉 蛋黄 咸蛋 糯米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/06/blog-post_8.html"],
-["剁椒香蒜蒸排骨",null,"","蒸","排骨 土豆","","","","Carol 自在生活","香辣",0,[],"蒸","","https://caroleasylife.blogspot.com/2020/08/blog-post_21.html"],
-["油面筋烧长豆",null,"","烧","面筋","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2021/10/blog-post_22.html"],
-["海瓜子南瓜浓汤",null,"","煮","南瓜 洋葱","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2017/10/blog-post_82.html"],
-["韩式辣白菜拌面",null,"","拌","白菜 玉米 苹果 黄瓜 鸡蛋 芝麻 面条","","","","Carol 自在生活","香辣",3,[],"拌","","https://caroleasylife.blogspot.com/2025/07/blog-post_16.html"],
-["凉拌柠檬鸡",null,"","凉拌","鸡腿","","","","Carol 自在生活","清淡",0,[],"凉拌","","https://caroleasylife.blogspot.com/2020/08/lemon-chicken-salad.html"],
-["茄汁荷包蛋",null,"","","鸡蛋 番茄","","","","Carol 自在生活","酸甜",1,[],"","","https://caroleasylife.blogspot.com/2021/08/blog-post_4.html"],
-["皇帝豆排骨汤",null,"","煮","排骨 猪排","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/03/blog-post_6.html"],
-["炸韭菜虾米萝卜丝饼",null,"","炸","虾米 韭菜 萝卜 面粉 玉米 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"炸","","https://caroleasylife.blogspot.com/2023/01/blog-post_13.html"],
-["香蒜蒸鳕鱼",null,"","蒸","鳕鱼","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2020/07/blog-post_5.html"],
-["佛手瓜炒鲜香菇",null,"","炒","佛手瓜 香菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2021/07/blog-post_3.html"],
-["土豆龙骨汤",null,"","煮","土豆 萝卜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/10/blog-post_10.html"],
-["荷叶糯米鸡",null,"","","糯米 鸡腿 香菇 咸蛋 米饭 虾米 腊肠","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2016/06/blog-post_8.html"],
-["雪菜炒猪肚",null,"","炒","猪肚 雪菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/05/blog-post_6.html"],
-["白灼生菜",null,"","白灼","生菜","","","","Carol 自在生活","清淡",1,[],"白灼","","https://caroleasylife.blogspot.com/2021/05/blog-post_9.html"],
-["菇菇鸡汤",null,"","煮","鸡肉 香菇","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2010/11/blog-post_20.html"],
-["鲜鱼米粉锅",null,"","","米粉 鱼 芹菜 虾","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2017/01/blog-post_26.html"],
-["葱油鸡",null,"","","鸡","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2020/04/blog-post_22.html"],
-["素炒三鲜",null,"","炒","香菇 木耳","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2021/01/blog-post_17.html"],
-["松菇鸡汤",null,"","煮","鸡肉 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2015/04/blog-post_13.html"],
-["青蒜乌鱼米粉",null,"","","米粉 鱼 萝卜 香菇 芋头 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2017/12/blog-post_0.html"],
-["韩式辣炒猪肉",null,"","炒","猪肉 肉片 洋葱 萝卜 芝麻","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2026/11/blog-post_29.html"],
-["家常蒸蛋",null,"","蒸","鸡蛋","","","","Carol 自在生活","清淡",1,[],"蒸","","https://caroleasylife.blogspot.com/2021/01/chinese-steamed-eggs.html"],
-["玉米鸡粒蛋花汤",null,"","煮","玉米 鸡蛋 鸡胸","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2009/01/chicken-and-corn-soup.html"],
-["生煎包",null,"","煎","猪肉 韭菜 玉米","","","","简易食谱","咸鲜",3,[],"煎","426621","https://www.christinesrecipes.com/2011/01/pan-fried-pork-buns.html"],
-["椒盐烤鸭",null,"","烤","鸭","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2026/09/blog-post_16.html"],
-["香蒜拌豆芽",null,"","拌","豆芽","","","","Carol 自在生活","咸鲜",1,[],"拌","","https://caroleasylife.blogspot.com/2020/11/blog-post_28.html"],
-["泰式南瓜汤",null,"","煮","南瓜 洋葱","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2016/12/thai-pumpkin-soup-instant-pot.html"],
-["番茄葱烧猪肉面",null,"","烧","猪肉 番茄 面条","","","","Carol 自在生活","咸鲜",3,[],"烧","","https://caroleasylife.blogspot.com/2015/03/blog-post_28.html"],
-["椒盐脆皮烤鸡",null,"","烤","鸡","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2021/09/crispy-salt-and-pepper-roast-chicken.html"],
-["彩椒炒茄丝",null,"","炒","彩椒 茄子","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/11/blog-post_97.html"],
-["百合牛肉汤",null,"","煮","百合 牛肉 萝卜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/06/blog-post_19.html"],
-["白菜肉丝炒年糕",null,"","炒","白菜 肉丝","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2021/11/blog-post_17.html"],
-["茭白炒肉丝",null,"","炒","茭白 笋 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","420472","https://caroleasylife.blogspot.com/2010/11/blog-post_2932.html"],
-["炒合菜",null,"","炒","豆芽 萝卜 韭菜 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/08/blog-post_27.html"],
-["笋片草菇汤",null,"","煮","草菇 笋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2016/07/blog-post_18.html"],
-["泡菜鸡肉汤乌冬",null,"","","乌冬 鸡肉 泡菜 韭菜 米粉","","","","简易食谱","香辣",3,[],"","","https://www.christinesrecipes.com/2021/07/kimchi-chicken-udon-soup.html"],
-["番茄猪肉烧豆腐",null,"","烧","猪肉 番茄 豆腐 肉片","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2008/09/blog-post_17.html"],
-["香蒜烤茄子",null,"","烤","茄子","","","","Carol 自在生活","咸鲜",1,[],"烤","","https://caroleasylife.blogspot.com/2021/12/blog-post_4.html"],
-["南瓜蔬菜浓汤",null,"","煮","南瓜 萝卜 洋葱 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2010/10/blog-post.html"],
-["腐乳排骨糯米饭",null,"","","排骨 糯米 米饭 豆腐","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/11/blog-post_18.html"],
-["韭菜花豆干炒肉丝",null,"","炒","韭菜 豆干 肉丝 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2009/05/blog-post_21.html"],
-["鱼香豆腐",null,"","","豆腐 肉末 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2017/03/tofu-and-pork-in-chilli-bean-sauce.html"],
-["萝卜丝丸子汤",null,"","煮","萝卜 虾米 绞肉 芹菜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/11/blog-post_11.html"],
-["包菜糯米饭",null,"","","包菜 糯米 米饭 肉丝 香菇 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/05/blog-post_15.html"],
-["虾米烧冬瓜",null,"","烧","虾米 冬瓜","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2019/05/blog-post_21.html"],
-["鱼香鲜菇",null,"","","香菇 猪肉 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2009/11/fresh-shitake-mushroom-in-hot-bean.html"],
-["鸡蛋肉饼汤",null,"","煮","鸡蛋 绞肉 皮蛋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2024/03/blog-post_12.html"],
-["西葫芦虾皮煎饼",null,"","煎","虾皮 西葫芦 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2022/12/blog-post_29.html"],
-["韩式部队火锅",null,"","煮","泡菜 大葱 洋葱 香菇 豆腐 包菜","","","","Carol 自在生活","咸鲜",2,[],"煮","424217","https://caroleasylife.blogspot.com/2021/04/blog-post_4.html"],
-["酸菜心烧豆腐",null,"","烧","酸菜 菜心 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2020/09/blog-post.html"],
-["冬瓜粒汤",null,"","煮","冬瓜 香菇 猪肉","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2008/07/white-gourd-black-mushroom-soup.html"],
-["茄子番茄宽面条",null,"","","茄子 番茄 面条","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2012/08/eggplant-tomato-fettuccine.html"],
-["辣炒青椒茄子肉片",null,"","炒","青椒 茄子 肉片 猪肉","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2017/06/blog-post_7.html"],
-["凉拌豆干白菜心",null,"","凉拌","豆干 白菜 菜心 虾米","","","","Carol 自在生活","清淡",0,[],"凉拌","","https://caroleasylife.blogspot.com/2008/09/blog-post_23.html"],
-["香辣南瓜汤",null,"","煮","南瓜 洋葱","","","","简易食谱","香辣",2,[],"煮","","https://www.christinesrecipes.com/2014/08/spiced-pumpkin-soup.html"],
-["泡菜肉末虾仁炒饭",null,"","炒","虾仁 泡菜 肉末 鸡肉 牛肉 鸡蛋 米饭","","","","简易食谱","香辣",3,[],"炒","","https://www.christinesrecipes.com/2016/11/kimchi-prawn-fried-rice.html"],
-["香葱虾米烩丝瓜",null,"","烩","香葱 虾米 丝瓜 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"烩","","https://caroleasylife.blogspot.com/2011/08/blog-post_15.html"],
-["腐竹炒黄瓜木耳",null,"","炒","木耳 黄瓜 腐竹","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2021/06/blog-post_23.html"],
-["薏仁莲子猪肚汤",null,"","煮","猪肚 莲子","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2013/11/blog-post_28.html"],
-["鲜肉馄饨",null,"","","鲜肉 绞肉","","","","Carol 自在生活","咸鲜",3,[],"","425611","https://caroleasylife.blogspot.com/2010/01/blog-post_5.html"],
-["白菜粉丝焖鱼饼",null,"","焖","粉丝 白菜 鱼 香菇 虾米 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2010/04/fish-cakes-with-stir-fried-bok-choy.html"],
-["白菜豆皮香菇卤",null,"","卤","香菇 白菜 豆皮","","","","Carol 自在生活","咸鲜",1,[],"卤","","https://caroleasylife.blogspot.com/2017/02/blog-post_30.html"],
-["番茄海鲜浓汤",null,"","煮","海鲜 番茄","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2011/06/blog-post_17.html"],
-["排骨糯米饭",null,"","","排骨 糯米 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2024/01/blog-post_11.html"],
-["鱼香豆干鸡丝",null,"","","鸡丝 豆干 鸡胸 木耳 豆腐 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2017/03/spicy-tofu-chicken-and-woodear.html"],
-["青椒炒杏鲍菇",null,"","炒","青椒 杏鲍菇 虾皮 虾米","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2024/07/blog-post_13.html"],
-["剥皮辣椒鸡汤",null,"","煮","鸡肉","","","","Carol 自在生活","香辣",2,[],"煮","","https://caroleasylife.blogspot.com/2017/08/blog-post_31.html"],
-["雪菜豆皮蛋炒饭",null,"","炒","雪菜 豆皮 皮蛋 豆腐 鸡蛋 米饭","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2012/03/blog-post_9.html"],
-["青椒炒牛肉片",null,"","炒","青椒 牛肉 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/03/blog-post_29.html"],
-["雪菜炒笋片",null,"","炒","雪菜 笋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/05/blog-post_15.html"],
-["清汤牛腩",null,"","煮","牛腩 萝卜","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2013/12/beef-brisket-clear-broth.html"],
-["豆腐猪肉末滑蛋饭",null,"","","豆腐 肉末 毛豆 鸡蛋 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2015/10/pork-mince-tofu-egg-rice.html"],
-["包菜干炒木耳肉片",null,"","炒","木耳 包菜 肉片 猪肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2010/02/blog-post_24.html"],
-["韩国泡菜烧豆腐",null,"","烧","泡菜 豆腐","","","","Carol 自在生活","香辣",1,[],"烧","","https://caroleasylife.blogspot.com/2020/02/blog-post_55.html"],
-["鸭肉羹",null,"","煮","鸭 竹笋 洋葱","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2026/06/blog-post_26.html"],
-["麻油鸡糯米饭",null,"","","糯米 米饭 鸡腿 鸡肉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2013/03/blog-post_5.html"],
-["番茄洋葱炖牛肉",null,"","炖","洋葱 番茄 牛肉 五花肉","","","","Carol 自在生活","咸鲜",0,[],"炖","","https://caroleasylife.blogspot.com/2018/03/blog-post_12.html"],
-["芦笋炒时蔬",null,"","炒","芦笋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/05/blog-post_24.html"],
-["佛手瓜排骨汤",null,"","煮","排骨 佛手瓜 猪排","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/01/blog-post_54.html"],
-["鱼香茄子焖米粉",null,"","焖","米粉 茄子 猪肉 绞肉 玉米","","","","简易食谱","咸鲜",3,[],"焖","","https://www.christinesrecipes.com/2009/12/fried-rice-noodles-with-spicy-eggplant.html"],
-["节瓜粉丝虾米",null,"","","粉丝 虾米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2018/10/hairy-gourd-vermicelli-and-dried-shrimps.html"],
-["土豆炒青椒丝",null,"","炒","土豆 青椒","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2023/01/blog-post_23.html"],
-["罗宋汤",null,"","煮","牛腩 洋葱 萝卜 番茄 包菜","","","","Carol 自在生活","咸鲜",2,[],"煮","424566","https://caroleasylife.blogspot.com/2010/01/blog-post_9.html"],
-["胡萝卜鸡肉燕麦粥",null,"","","鸡肉 胡萝卜 燕麦 鸡胸 大米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2023/10/blog-post_27.html"],
-["泡菜萝卜焖排骨",null,"","焖","排骨 泡菜 萝卜","","","","简易食谱","香辣",0,[],"焖","","https://www.christinesrecipes.com/2016/12/braised-kimchi-radish-pork-ribs-instant-pot.html"],
-["凉拌黄豆芽",null,"","凉拌","黄豆 豆芽","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2011/12/blog-post_12.html"],
-["英伦蛤蜊浓汤",null,"","煮","蛤蜊 土豆 牛奶 面粉","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2012/11/blog-post_4.html"],
-["雪菜肉丝鸡丝汤米粉",null,"","","米粉 鸡丝 雪菜 肉丝 鸡胸 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2010/06/shredded-pork-with-salted-vegetables.html"],
-["笋丝豆干炒小鱼",null,"","炒","笋 豆干 鱼 豆腐","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2023/07/blog-post_5.html"],
-["鱼香油豆腐",null,"","","豆腐 绞肉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2011/09/blog-post_21.html"],
-["山药豆奶蔬菜浓汤",null,"","煮","山药 洋葱 萝卜 玉米 包菜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2012/05/blog-post.html"],
-["包菜肉丝炒乌冬",null,"","炒","包菜 乌冬 肉丝 香菇 玉米","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2016/03/pan-fried-udon-pork-cabbage.html"],
-["萝卜茎雪菜炒肉末",null,"","炒","萝卜 雪菜 肉末","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2013/12/blog-post_18.html"],
-["凉拌花生萝卜丝",null,"","凉拌","花生 萝卜","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2018/11/blog-post_22.html"],
-["海鲜豆腐汤",null,"","煮","海鲜 豆腐 虾 鱿鱼","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2009/12/seafood-tofu-soup.html"],
-["香菇焖鸡饭",null,"","焖","香菇 玉米 鸡腿","","","","简易食谱","咸鲜",3,[],"焖","","https://www.christinesrecipes.com/2017/03/shiitake-mushroom-chicken-rice-instant-pot.html"],
-["虾米炒白花菜",null,"","炒","虾米 花菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/11/blog-post_23.html"],
-["白萝卜烧香菇",null,"","烧","白萝卜 香菇","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2018/11/blog-post_17.html"],
-["菜心丸子汤",null,"","煮","菜心 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2010/12/blog-post_29.html"],
-["火腿蛋丝炒米粉",null,"","炒","米粉 火腿 洋葱","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2009/03/fried-rice-noodle-with-ham-and-egg.html"],
-["蒜苗炒鱿鱼豆干丝",null,"","炒","鱿鱼 豆干 豆腐 萝卜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/10/blog-post_10.html"],
-["四季豆炒香菇",null,"","炒","香菇 四季豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/11/blog-post_19.html"],
-["番茄乡村蔬菜汤",null,"","煮","番茄 包菜 杏鲍菇","","","","Carol 自在生活","清淡",2,[],"煮","","https://caroleasylife.blogspot.com/2014/12/blog-post_19.html"],
-["生炒糯米饭",null,"","炒","糯米 米饭 腊肠 虾 香菇 鸡蛋","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2010/06/fried-glutinous-rice.html"],
-["虾皮土豆",null,"","","虾皮 土豆","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2025/09/blog-post_13.html"],
-["照烧洋葱炒豆皮",null,"","照烧","洋葱 豆皮 豆腐","","","","Carol 自在生活","咸鲜",1,[],"照烧","","https://caroleasylife.blogspot.com/2010/12/blog-post_13.html"],
-["节瓜蚝豉排骨汤",null,"","煮","排骨 莲子","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2013/07/hairy-melon-dried-oyster-pork-soup.html"],
-["柴鱼花生猪骨粥",null,"","","猪骨 鱼 花生 大米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2011/07/dried-stockfish-pork-bone-and-peanut.html"],
-["芦笋炒核桃鸡柳",null,"","炒","芦笋 鸡柳 鸡胸 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2013/03/stir-fried-asparagus-walnut-chicken.html"],
-["豆腐泡焖萝卜",null,"","焖","豆腐 萝卜 芹菜","","","","简易食谱","咸鲜",1,[],"焖","","https://www.christinesrecipes.com/2010/03/stewed-beancurd-puffs-with-daikon.html"],
-["番茄海鲜汤",null,"","煮","海鲜 番茄 洋葱 蛤 虾","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/04/blog-post_15.html"],
-["白萝卜鸡蛋煎饼",null,"","煎","鸡蛋 白萝卜 韭菜 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2022/01/blog-post.html"],
-["香煎火腿鸡扒蘑菇杯",null,"","香煎","鸡扒 火腿 蘑菇","","","","简易食谱","咸鲜",0,[],"香煎","","https://www.christinesrecipes.com/2011/05/pan-fried-chicken-and-ham-in-creamy.html"],
-["凉拌腐竹黄瓜",null,"","凉拌","黄瓜 腐竹","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2021/09/blog-post_9.html"],
-["苦瓜丸子汤",null,"","煮","苦瓜 虾米 绞肉","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/07/blog-post_6.html"],
-["南瓜鲜菇鸡丝饭",null,"","","鸡丝 南瓜 鸡肉 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2016/07/pumpkin-mushroom-and-chicken-rice.html"],
-["虾米炒脆黄瓜",null,"","炒","虾米 黄瓜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2024/06/blog-post_14.html"],
-["香辣青椒烧豆腐",null,"","烧","青椒 豆腐","","","","Carol 自在生活","香辣",1,[],"烧","","https://caroleasylife.blogspot.com/2021/06/blog-post_3.html"],
-["猪骨萝卜汤",null,"","煮","猪骨 萝卜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/09/blog-post_4.html"],
-["牛腩汤米粉",null,"","","米粉 牛腩 萝卜 青菜","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2010/01/beef-brisket-rice-vermicelli-soup.html"],
-["韭黄豆干炒肉丝",null,"","炒","黄豆 豆干 肉丝 豆腐","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/10/blog-post_11.html"],
-["四季豆炒土豆",null,"","炒","四季豆 土豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2021/05/blog-post_28.html"],
-["西洋菜罗汉果猪骨汤",null,"","煮","猪骨 西洋菜 萝卜","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2016/08/watercress-and-monk-fruit-soup.html"],
-["紫米红枣芝麻馒头",null,"","","芝麻 红枣 糯米 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2026/04/blog-post_9.html"],
-["大蒜乌鱼烧豆腐",null,"","烧","大蒜 鱼 豆腐","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2019/12/blog-post_5.html"],
-["酸菜炒豆皮",null,"","炒","酸菜 豆皮","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/09/blog-post_18.html"],
-["云南酸扒菜汤",null,"","煮","芥菜 番茄","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2024/02/blog-post_19.html"],
-["照烧鸡炒乌冬",null,"","照烧","乌冬 鸡胸 鸡腿 洋葱","","","","简易食谱","咸鲜",3,[],"照烧","","https://www.christinesrecipes.com/2014/10/teriyaki-chicken-udon.html"],
-["韭菜花炒鱿鱼",null,"","炒","韭菜 鱿鱼","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/05/blog-post_24.html"],
-["白菜烧豆腐",null,"","烧","白菜 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2021/03/blog-post_12.html"],
-["芋头米粉汤",null,"","煮","米粉 芋头 虾皮 芹菜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2025/10/blog-post_7.html"],
-["番茄红烧牛肉面",null,"","红烧","番茄 牛肉 面条","","","","Carol 自在生活","咸鲜",3,[],"红烧","","https://caroleasylife.blogspot.com/2009/06/beef-noodles-soup.html"],
-["虾米炒萝卜丝",null,"","炒","虾米 萝卜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/03/blog-post_10.html"],
-["面筋烧白菜",null,"","烧","面筋 白菜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2011/04/blog-post_18.html"],
-["韩式文蛤辣豆腐汤",null,"","煮","文蛤 豆腐 绞肉 洋葱 西葫芦 鸡蛋","","","","Carol 自在生活","香辣",2,[],"煮","","https://caroleasylife.blogspot.com/2024/11/blog-post_6.html"],
-["南瓜豆沙糯米饼",null,"","","南瓜 糯米 米粉 燕麦","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2023/08/blog-post_2.html"],
-["芦笋炒鸡丁培根",null,"","炒","芦笋 鸡丁 鸡腿 鸡胸 培根 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2008/11/stir-fried-asparagus-with-chicken-bacon.html"],
-["毛豆烧豆腐",null,"","烧","毛豆 豆腐 香菇","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2026/11/blog-post_24.html"],
-["蘑菇奶油鸡汤",null,"","煮","奶油 鸡肉 蘑菇 鸡胸 萝卜 洋葱 面粉 玉米","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2009/03/chunky-chicken-mushroom-soup.html"],
-["紫米红豆莲子粥",null,"","","红豆 莲子 糯米","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2011/10/blog-post.html"],
-["洋葱猪肉烧豆腐",null,"","烧","猪肉 洋葱 豆腐 肉片","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2022/03/blog-post_24.html"],
-["炒酸菜心",null,"","炒","酸菜 菜心","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2017/02/blog-post_20.html"],
-["红薯牛奶浓汤",null,"","煮","红薯 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/04/blog-post_18.html"],
-["香芋糯米饭",null,"","","糯米 米饭 肉丝 香菇 芋头","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/11/blog-post.html"],
-["香菇培根烧白菜",null,"","烧","香菇 培根 白菜","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2020/12/blog-post_13.html"],
-["南瓜烩豆腐",null,"","烩","南瓜 豆腐 香菇 豌豆","","","","Carol 自在生活","咸鲜",1,[],"烩","","https://caroleasylife.blogspot.com/2008/07/blog-post_2374.html"],
-["山药黑枣鸡汤",null,"","煮","鸡肉 山药","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/12/blog-post_17.html"],
-["咸鱼鸡粒炒饭",null,"","炒","鱼 鸡胸 鸡蛋 生菜 鸡肉 米饭","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2011/04/blog-post_6.html"],
-["雪菜鸡丝炒百叶豆腐",null,"","炒","鸡丝 雪菜 豆腐 鸡胸 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2010/09/stir-fried-chicken-with-tofu-and-salted.html"],
-["咸蛋炒四季豆",null,"","炒","咸蛋 四季豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2012/02/blog-post_29.html"],
-["桂竹笋鸡翅汤",null,"","煮","竹笋 鸡翅","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/05/blog-post_66.html"],
-["香菇鲜肉糯米烧卖",null,"","烧","鲜肉 香菇 糯米 洋葱 萝卜 绞肉","","","","Carol 自在生活","咸鲜",3,[],"烧","","https://caroleasylife.blogspot.com/2019/03/blog-post_4.html"],
-["泡菜豆腐粉丝猪肉煲",null,"","煲","猪肉 粉丝 泡菜 豆腐 洋葱 肉片","","","","简易食谱","香辣",0,[],"煲","","https://www.christinesrecipes.com/2016/08/kimchi-pork-tofu-with-vermicelli-noodles.html"],
-["茄子洋葱炖煮",null,"","炖","洋葱 茄子","","","","Carol 自在生活","咸鲜",1,[],"炖","","https://caroleasylife.blogspot.com/2012/08/blog-post_6.html"],
-["牛蒡排骨蛤蜊汤",null,"","煮","排骨 蛤蜊 猪排","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/01/blog-post_5.html"],
-["牛肉玉米粥",null,"","","玉米 牛腩","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2011/10/blog-post_16.html"],
-["黄瓜炒鸡肉片",null,"","炒","鸡肉 黄瓜 肉片 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/09/blog-post_8.html"],
-["豆腐鸡蛋丸子",null,"","","鸡蛋 豆腐","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2019/01/blog-post_15.html"],
-["韩式蛤蜊海带汤",null,"","煮","蛤蜊 海带","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/10/blog-post_14.html"],
-["番茄芹菜瘦肉粥",null,"","","瘦肉 芹菜 番茄 肉丝 糙米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/10/blog-post_23.html"],
-["焗酿鸡肉番茄",null,"","酿","鸡肉 番茄 洋葱 肉末","","","","简易食谱","咸鲜",0,[],"酿","","https://www.christinesrecipes.com/2015/12/stuffed-tomatoes-chicken.html"],
-["苦瓜甘烧油豆腐",null,"","烧","苦瓜 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2017/06/blog-post_30.html"],
-["南瓜牛奶浓汤",null,"","煮","南瓜 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2013/10/blog-post_25.html"],
-["芝麻红豆馒头",null,"","","红豆 芝麻 面粉","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2016/03/blog-post_25.html"],
-["韭菜花炒肉丝",null,"","炒","韭菜 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/06/blog-post_25.html"],
-["韭菜花炒皮蛋",null,"","炒","韭菜 皮蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/06/blog-post_1.html"],
-["土豆牛奶浓汤",null,"","煮","土豆 牛奶","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2021/10/potato-milk-chowder.html"],
-["山药白果鸡肉粥",null,"","","鸡肉 山药 鸡腿 红枣 糯米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2016/12/blog-post_11.html"],
-["豆腐蒸鱼肉",null,"","蒸","豆腐 鱼 玉米","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2010/10/steamed-tofu-with-fish-paste.html"],
-["蒸玉米豆腐蓉蘑菇杯",null,"","蒸","玉米 豆腐 蘑菇","","","","简易食谱","咸鲜",1,[],"蒸","","https://www.christinesrecipes.com/2010/10/stuffed-mushrooms-with-tofu-and-prawns.html"],
-["牛蒡香菇鸡翅汤",null,"","煮","鸡翅 香菇","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/12/blog-post_9.html"],
-["绿豆芽鸡蛋煎饼",null,"","煎","鸡蛋 豆芽 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2020/03/blog-post_23.html"],
-["炸土豆鱼饼",null,"","炸","土豆 鱼 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",0,[],"炸","","https://caroleasylife.blogspot.com/2017/10/blog-post_7.html"],
-["凉拌海蜇",null,"","凉拌","萝卜 芝麻","","","","简易食谱","清淡",0,[],"凉拌","378502","https://www.christinesrecipes.com/2009/02/jelly-fish-salad.html"],
-["鸡脚竹笋汤",null,"","煮","鸡脚 竹笋","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/07/blog-post_19.html"],
-["日式炒面",null,"","炒","鸡肉 猪肉 肉片 洋葱 萝卜 西兰花 香菇 紫菜 面条","","","","简易食谱","咸鲜",3,[],"炒","406820","https://www.christinesrecipes.com/2018/08/yakisoba.html"],
-["丝瓜木耳炒牛肉",null,"","炒","木耳 丝瓜 牛肉 萝卜 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2009/12/stir-fried-loofah-with-beef-and-black.html"],
-["素烧笋丝面轮海带",null,"","烧","笋 海带","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2015/09/blog-post_9.html"],
-["香菇蒜头鸡汤",null,"","煮","鸡肉 香菇 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/11/blog-post_26.html"],
-["家常鸡蛋炒河粉",null,"","炒","鸡蛋 河粉 韭菜 萝卜 洋葱","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2026/08/blog-post.html"],
-["苦瓜焖排骨",null,"","焖","排骨 苦瓜 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2016/06/braised-pork-ribs-with-bitter-melon.html"],
-["豆干香菜木耳小炒",null,"","炒","香菜 木耳 豆干 豆腐","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2016/03/blog-post_5.html"],
-["紫薯牛奶浓汤",null,"","煮","紫薯 牛奶 面粉","","","","Carol 自在生活","清甜",2,[],"煮","","https://caroleasylife.blogspot.com/2012/08/blog-post_24.html"],
-["丝瓜鸡蛋粉丝饺子",null,"","","粉丝 鸡蛋 丝瓜 饺子皮 红薯 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2022/07/blog-post_30.html"],
-["酱炒黄瓜鸡丁",null,"","炒","鸡丁 黄瓜 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/07/blog-post_28.html"],
-["红枣蒸南瓜",null,"","蒸","南瓜 红枣","","","","Carol 自在生活","咸鲜",1,[],"蒸","","https://caroleasylife.blogspot.com/2014/03/blog-post_20.html"],
-["姜黄菌菇鸡汤",null,"","煮","鸡肉 鸡腿 香菇 木耳","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/09/blog-post_23.html"],
-["香菇鸡肉焖饭",null,"","焖","鸡肉 香菇 洋葱 甜椒 米饭","","","","Carol 自在生活","咸鲜",3,[],"焖","","https://caroleasylife.blogspot.com/2019/10/blog-post_13.html"],
-["香辣肉松粉丝生菜包",null,"","","粉丝 生菜 猪肉 玉米","","","","简易食谱","香辣",0,[],"","","https://www.christinesrecipes.com/2010/07/spicy-pork-mince-and-noodles-in-crisp.html"],
-["凉拌洋葱黑木耳",null,"","凉拌","木耳 洋葱 苹果","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2019/09/blog-post_14.html"],
-["韩式土豆丸子汤",null,"","煮","土豆 萝卜 西葫芦 海带","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/09/blog-post_21.html"],
-["桂花南瓜包子",null,"","","南瓜 面粉","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2009/08/blog-post_2227.html"],
-["冬瓜烩虾仁",null,"","烩","虾仁 冬瓜","","","","Carol 自在生活","咸鲜",0,[],"烩","","https://caroleasylife.blogspot.com/2017/04/blog-post_29.html"],
-["咸蛋蒜茸炒杏鲍菇",null,"","炒","咸蛋 杏鲍菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2009/08/blog-post_18.html"],
-["无油豆浆土豆浓汤",null,"","煮","豆浆 土豆","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2015/10/blog-post_2.html"],
-["豆角焖面",null,"","焖","豆角 肉丝 香菇 面条","","","","Carol 自在生活","咸鲜",3,[],"焖","424213","https://caroleasylife.blogspot.com/2018/10/blog-post_72.html"],
-["香煎鲷鱼片",null,"","香煎","鱼片 鲷","","","","Carol 自在生活","咸鲜",0,[],"香煎","","https://caroleasylife.blogspot.com/2023/06/blog-post_10.html"],
-["香菇烧白萝卜",null,"","烧","白萝卜 香菇","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2026/03/blog-post_20.html"],
-["蒜头酒排骨汤",null,"","煮","排骨","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2013/12/blog-post_26.html"],
-["泡菜饺子",null,"","","泡菜 肉末 饺子皮 玉米","","","","简易食谱","香辣",3,[],"","","https://www.christinesrecipes.com/2015/10/kimchi-dumplings.html"],
-["蘑菇白汁焗鸡",null,"","焗","蘑菇 鸡腿 洋葱","","","","简易食谱","咸鲜",0,[],"焗","","https://www.christinesrecipes.com/2008/03/baked-chicken-with-mushroom-cream-sauce.html"],
-["黄瓜炒豆皮",null,"","炒","黄瓜 豆皮 香菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/02/blog-post_15.html"],
-["韩式泡菜火锅",null,"","煮","泡菜 番茄 白菜 豆腐 玉米 金针菇 肉片","","","","Carol 自在生活","香辣",2,[],"煮","","https://caroleasylife.blogspot.com/2009/11/blog-post_22.html"],
-["茄子肉末蛋炒饭",null,"","炒","茄子 绞肉 鸡蛋 米饭","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2023/02/blog-post_8.html"],
-["鲜虾豆腐煲",null,"","煲","鲜虾 豆腐","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2022/02/blog-post.html"],
-["蒸豆腐香菇饼",null,"","蒸","香菇 豆腐 榨菜","","","","Carol 自在生活","咸鲜",1,[],"蒸","","https://caroleasylife.blogspot.com/2024/04/blog-post_21.html"],
-["南瓜甜薯汤",null,"","煮","南瓜 洋葱","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2010/07/pumpkin-and-sweet-potato-soup.html"],
-["什锦素炒米粉",null,"","炒","米粉 香菇 芹菜 木耳 萝卜 包菜","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2020/06/blog-post_22.html"],
-["韭菜肉丝炒粉条",null,"","炒","韭菜 肉丝 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/06/blog-post_10.html"],
-["糯米椒豆皮卷",null,"","","糯米 豆皮","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2014/02/blog-post_24.html"],
-["奶油杂菜鱼汤",null,"","煮","奶油 鱼 洋葱 培根 土豆 萝卜 面粉","","","","简易食谱","咸鲜",2,[],"煮","","https://www.christinesrecipes.com/2012/09/creamy-fish-vegetable-soup.html"],
-["南瓜百合粥",null,"","","百合 南瓜 大米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2015/02/pumpkin-lily-bulbs-congee.html"],
-["腊肉炒包菜芽",null,"","炒","包菜 腊肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2009/02/blog-post_15.html"],
-["冬瓜香菇煮",null,"","煮","冬瓜 香菇","","","","Carol 自在生活","咸鲜",1,[],"煮","","https://caroleasylife.blogspot.com/2016/08/blog-post_29.html"],
-["韩式清炖鸡汤",null,"","炖","鸡肉 洋葱 大蒜","","","","Carol 自在生活","清淡",2,[],"炖","","https://caroleasylife.blogspot.com/2025/03/blog-post_15.html"],
-["芝麻香葱烧饼",null,"","烧","香葱 芝麻 面粉 面皮","","","","Carol 自在生活","咸鲜",3,[],"烧","","https://caroleasylife.blogspot.com/2026/10/blog-post_05.html"],
-["南瓜焖排骨",null,"","焖","排骨 南瓜","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2008/10/braised-pork-ribs-with-pumpkin.html"],
-["麻酱茭白",null,"","","茭白 笋 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2012/05/blog-post_24.html"],
-["花菜奶油浓汤",null,"","煮","奶油 花菜 牛奶 面粉","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2020/05/blog-post_11.html"],
-["生炒牛肉饭",null,"","炒","牛肉 生菜 鸡蛋 玉米","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2009/09/fried-rice-with-minced-beef.html"],
-["肉末酸菜炒粉丝",null,"","炒","粉丝 肉末 酸菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/11/blog-post_19.html"],
-["凉拌包菜豆干",null,"","凉拌","包菜 豆干","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2017/01/blog-post_16.html"],
-["奶油玉米浓汤",null,"","煮","奶油 玉米 面粉","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2016/07/blog-post_25.html"],
-["蒲瓜肉丝焖面",null,"","焖","蒲瓜 肉丝 虾米 面条","","","","Carol 自在生活","咸鲜",3,[],"焖","","https://caroleasylife.blogspot.com/2018/12/blog-post_7.html"],
-["虾皮蒸蛋",null,"","蒸","虾皮 鸡蛋","","","","Carol 自在生活","清淡",0,[],"蒸","","https://caroleasylife.blogspot.com/2022/12/blog-post_12.html"],
-["香蒜粉丝蒸娃娃菜",null,"","蒸","粉丝 娃娃菜","","","","Carol 自在生活","咸鲜",1,[],"蒸","","https://caroleasylife.blogspot.com/2019/08/blog-post.html"],
-["蒜头鸡汤",null,"","煮","鸡肉 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2012/10/blog-post_22.html"],
-["土豆起士青葱煎饼",null,"","煎","土豆 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2010/10/blog-post_11.html"],
-["白萝卜烧鸡",null,"","烧","白萝卜 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2016/12/blog-post_77.html"],
-["番茄烧豆腐",null,"","烧","番茄 豆腐 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2022/01/blog-post_7.html"],
-["黑蒜头鸡汤",null,"","煮","鸡肉 鸡腿","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2019/03/blog-post_17.html"],
-["酸白菜鲜肉饺子",null,"","","鲜肉 白菜 绞肉 鸡蛋 饺子皮","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/09/blog-post_25.html"],
-["蚝油烧豆腐肉片",null,"","烧","豆腐 肉片 猪肉","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2018/07/blog-post_11.html"],
-["番茄炒金针菇",null,"","炒","番茄 金针菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2019/04/blog-post_23.html"],
-["奶油南瓜浓汤",null,"","煮","奶油 南瓜 洋葱 大蒜","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2009/05/blog-post_27.html"],
-["家常牛肉卷饼",null,"","","牛肉 面粉 黄瓜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2009/05/blog-post_8.html"],
-["豉汁蒸鲳鱼",null,"","蒸","鲳鱼","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2013/01/steamed-pomfret-with-black-bean-sauce.html"],
-["豆瓣茄子青椒",null,"","","茄子 青椒","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2014/11/blog-post_5.html"],
-["韩式土豆猪骨汤",null,"","煮","猪骨 土豆 猪排 排骨 黄豆","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2018/01/blog-post_5.html"],
-["南瓜炖饭",null,"","炖","南瓜 洋葱 米饭","","","","Carol 自在生活","咸鲜",3,[],"炖","","https://caroleasylife.blogspot.com/2016/10/pumpkin-risotto.html"],
-["洋葱炒鸡丁",null,"","炒","鸡丁 洋葱 木耳 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/09/blog-post_28.html"],
-["咸蛋白炒丝瓜",null,"","炒","咸蛋 丝瓜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/08/blog-post_11.html"],
-["韩式牛肉大酱汤",null,"","煮","牛肉 海带 豆腐 土豆 西葫芦 洋葱 香菇","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2022/10/blog-post_9.html"],
-["萝卜丝鲜肉水煎包",null,"","煎","鲜肉 萝卜 肉馅 虾米 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2021/11/blog-post_28.html"],
-["培根炒青豌豆",null,"","炒","豌豆 培根","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/02/blog-post_61.html"],
-["胡萝卜炒香菇",null,"","炒","胡萝卜 香菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/03/blog-post_21.html"],
-["奶油菠菜浓汤",null,"","煮","奶油 菠菜 面粉","","","","Carol 自在生活","咸鲜",2,[],"煮","","https://caroleasylife.blogspot.com/2014/02/blog-post_26.html"],
-["芝麻酱烧饼",null,"","酱烧","芝麻 面粉","","","","Carol 自在生活","咸鲜",3,[],"酱烧","","https://caroleasylife.blogspot.com/2007/02/blog-post_14.html"],
-["绍菜木耳鸡片",null,"","","木耳 白菜 鸡胸 萝卜 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2015/09/chinese-cabbage-wood-ear-chicken.html"],
-["杂菇豆腐配芝麻汁",null,"","","芝麻 豆腐","","","","简易食谱","咸鲜",1,[],"","","https://www.christinesrecipes.com/2017/07/mushrooms-fried-tofu-in-sesame-sauce.html"],
-["香菇蒸鱼扒",null,"","蒸","香菇 鱼 玉米","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2011/07/steamed-king-salmon-with-shiitake.html"],
-["包菜饭",null,"","","包菜 萝卜 肉丝 香菇 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/12/blog-post_26.html"],
-["翠玉瓜秀珍菇炒鸡片",null,"","炒","秀珍菇 鸡胸 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2012/08/stir-fried-zucchini-oyster-mushroom-chicken.html"],
-["雪菜炒豆皮",null,"","炒","雪菜 豆皮","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2009/09/blog-post_270.html"],
-["青豆炒虾仁",null,"","炒","虾仁 青豆","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/08/blog-post.html"],
-["蒸玉米面饼",null,"","蒸","玉米 面粉","","","","Carol 自在生活","咸鲜",3,[],"蒸","","https://caroleasylife.blogspot.com/2023/06/blog-post_14.html"],
-["辣炒秋葵鸡丁",null,"","炒","鸡丁 秋葵 鸡腿 鸡肉","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2017/07/blog-post_18.html"],
-["香菇面轮烧白菜",null,"","烧","香菇 白菜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2015/04/blog-post_20.html"],
-["小鱼炒豆干",null,"","炒","鱼 豆干","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2009/10/blog-post_6.html"],
-["河粉香葱蛋饼",null,"","","香葱 河粉 玉米 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/04/blog-post_24.html"],
-["蘑菇牛肉饼",null,"","","蘑菇 牛肉 洋葱 肉末 鸡蛋","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2017/02/mushroom-and-beef-patties.html"],
-["雪菜炒豆干",null,"","炒","雪菜 豆干 萝卜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2012/12/blog-post_16.html"],
-["鲜辣黄瓜炒鸡丁",null,"","炒","鸡丁 黄瓜 鸡胸","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2021/03/blog-post_27.html"],
-["椰奶紫米红豆粥",null,"","","红豆 糯米","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2022/05/blog-post_16.html"],
-["虾米炒大头菜",null,"","炒","大头菜 虾米","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2024/02/blog-post_27.html"],
-["鱼香鸡蛋",null,"","","鸡蛋 木耳 萝卜","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2026/03/blog-post_16.html"],
-["大蒜黄鱼",null,"","","大蒜 鱼 香菇 豆腐","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2016/01/blog-post_25.html"],
-["韭菜煎饼",null,"","煎","韭菜 面粉 玉米 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2011/08/blog-post_23.html"],
-["糯米椒炒肉片",null,"","炒","糯米 肉片 猪肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/04/blog-post_22.html"],
-["韭菜炒豆腐",null,"","炒","韭菜 豆腐","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2019/06/blog-post_56.html"],
-["猪肉松蒸豆腐",null,"","蒸","猪肉 豆腐","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2010/06/steamed-tofu-with-pork-floss.html"],
-["西葫芦鸡蛋煎饼",null,"","煎","鸡蛋 西葫芦 萝卜 虾皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","416221","https://caroleasylife.blogspot.com/2021/11/blog-post_7.html"],
-["培根炒南瓜",null,"","炒","南瓜 培根 洋葱","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/09/blog-post_13.html"],
-["香菇烧笋",null,"","烧","香菇 竹笋","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2017/06/blog-post_67.html"],
-["清蒸三文鱼豆腐",null,"","清蒸","三文鱼 豆腐","","","","简易食谱","清淡",0,[],"清蒸","","https://www.christinesrecipes.com/2026/11/steamed-salmon-with-tofu.html"],
-["免揉蔬菜鸡蛋发面饼",null,"","","鸡蛋 面粉 萝卜 香菇 木耳","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2025/05/blog-post_17.html"],
-["咸蛋蒸猪肉",null,"","蒸","咸蛋 肉末 鸡蛋 玉米","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2010/09/steamed-pork-mince-with-salted-egg.html"],
-["番茄炒菠菜",null,"","炒","番茄 菠菜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2017/03/blog-post_31.html"],
-["玉米鸡翅煲",null,"","煲","鸡翅 玉米 土豆","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2025/11/blog-post_16.html"],
-["饺子皮葱油饼",null,"","","饺子皮","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/04/blog-post.html"],
-["家常牛肉豆干丝",null,"","","牛肉 豆干 肉丝","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2008/10/blog-post_6.html"],
-["韭菜炒蛋豆腐",null,"","炒","韭菜 豆腐 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2023/11/blog-post_29.html"],
-["火鸭丝生菜包",null,"","","鸭 生菜 木耳 香菇 青椒 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2013/07/duck-san-choy-bao.html"],
-["紫菜炒饭",null,"","炒","紫菜 虾米 香菇 萝卜 芹菜 洋葱 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2022/09/blog-post_30.html"],
-["鱼肉腊肠炒芥兰",null,"","炒","鱼 腊肠 香菇 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2011/02/stir-fried-gai-lan-with-fish-cake-lap.html"],
-["糯米椒炒豆腐干",null,"","炒","豆腐干 糯米","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2022/05/blog-post_29.html"],
-["香草蘑菇焖鸡扒",null,"","焖","鸡扒 蘑菇 鸡腿 洋葱 面粉 番茄","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2010/05/braised-chicken-thighs-with-button.html"],
-["冬瓜粒泡饭",null,"","","冬瓜 猪肉 香菇 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2011/04/rice-in-winter-melon-soup.html"],
-["凤梨苦瓜鸡",null,"","","苦瓜 鸡 黄豆","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2010/08/blog-post_19.html"],
-["苦瓜炒咸蛋",null,"","炒","咸蛋 苦瓜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2017/11/blog-post_19.html"],
-["萝卜海带炖肉",null,"","炖","萝卜 海带","","","","Carol 自在生活","咸鲜",0,[],"炖","","https://caroleasylife.blogspot.com/2011/03/blog-post_16.html"],
-["韭黄牛肉水饺",null,"","","牛肉 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2009/07/blog-post_2.html"],
-["酸萝卜炒肉末",null,"","炒","萝卜 肉末 泡菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2017/02/blog-post_25.html"],
-["韭菜鸡蛋炒粉条",null,"","炒","鸡蛋 韭菜 红薯","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2022/08/blog-post_18.html"],
-["小鱼豆豉炒苦瓜",null,"","炒","鱼 苦瓜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2014/07/blog-post_26.html"],
-["红枣馒头",null,"","","红枣 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2008/01/blog-post.html"],
-["节瓜香菇焖排骨",null,"","焖","排骨 香菇 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2016/02/brasied-pork-ribs-hairy-gourd.html"],
-["糯米椒炒豆干丁",null,"","炒","糯米 豆干 豆腐","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/07/blog-post_28.html"],
-["皮蛋怪味鸡",null,"","","皮蛋 鸡胸 芝麻","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2017/01/blog-post_75.html"],
-["包菜鲜肉水饺",null,"","","鲜肉 包菜 绞肉 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2011/03/blog-post_2.html"],
-["茭白炒香肠",null,"","炒","茭白 笋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2012/11/blog-post_16.html"],
-["冻豆腐香菇煮",null,"","煮","香菇 豆腐","","","","Carol 自在生活","咸鲜",1,[],"煮","","https://caroleasylife.blogspot.com/2012/10/blog-post_2.html"],
-["三文鱼烧豆腐",null,"","烧","三文鱼 豆腐","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2026/01/blog-post_6.html"],
-["酸辣牛肉米线",null,"","","牛肉 肉片 米粉 萝卜 花生","","","","Carol 自在生活","香辣",3,[],"","","https://caroleasylife.blogspot.com/2008/04/blog-post_14.html"],
-["鲜虾豆腐蒸蛋",null,"","蒸","鲜虾 豆腐 鸡蛋","","","","Carol 自在生活","清淡",0,[],"蒸","","https://caroleasylife.blogspot.com/2018/09/blog-post_49.html"],
-["咸蛋烧豆腐",null,"","烧","咸蛋 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2012/09/blog-post_9.html"],
-["盐柠檬蒸鲈鱼",null,"","蒸","鲈鱼","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2014/07/blog-post_18.html"],
-["什锦鸡肉炒面",null,"","炒","鸡肉 鸡腿 萝卜 洋葱 木耳 韭菜 面条","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2015/12/blog-post_26.html"],
-["萝卜焖鸡",null,"","焖","萝卜 鸡腿 香菇 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2015/09/braised-chicken-radish.html"],
-["丝瓜烧面筋",null,"","烧","面筋 丝瓜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2017/06/blog-post_4.html"],
-["培根炒韭菜",null,"","炒","韭菜 培根","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2013/11/blog-post_23.html"],
-["香菇肉丁油饭",null,"","","香菇 虾 萝卜 糯米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2023/06/blog-post_22.html"],
-["焗鸡腿配白酒蘑菇汁",null,"","焗","鸡腿 蘑菇 土豆 青豆 培根 洋葱 面粉","","","","简易食谱","咸鲜",0,[],"焗","","https://www.christinesrecipes.com/2009/07/roast-chicken-with-bacon-peas.html"],
-["酸豆角炒豆皮",null,"","炒","豆角 豆皮 豇豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/07/blog-post_17.html"],
-["青椒炒鸡丁",null,"","炒","鸡丁 青椒 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/09/blog-post_60.html"],
-["家常萝卜焖饭",null,"","焖","萝卜 香菇 虾米 五花肉 肉片","","","","Carol 自在生活","咸鲜",3,[],"焖","","https://caroleasylife.blogspot.com/2021/02/blog-post_10.html"],
-["开心果蘑菇鸡卷",null,"","","蘑菇 鸡","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2012/12/rolled-chicken-pistachio-mushroom.html"],
-["油焖茭白",null,"","油焖","茭白 笋","","","","Carol 自在生活","咸鲜",1,[],"油焖","422827","https://caroleasylife.blogspot.com/2010/10/blog-post_13.html"],
-["黑胡椒西兰花炒鸡丁",null,"","炒","鸡丁 西兰花 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2024/11/blog-post_27.html"],
-["栗子鸡煲仔饭",null,"","煲","木耳 香菇 鸡腿 鸡肉 玉米","","","","简易食谱","咸鲜",3,[],"煲","","https://www.christinesrecipes.com/2015/06/claypot-rice-chicken-chestnuts.html"],
-["腊肠鱼肉酿节瓜环",null,"","酿","腊肠 鱼 香菇","","","","简易食谱","咸鲜",0,[],"酿","","https://www.christinesrecipes.com/2013/11/stuffed-hairy-melon-lap-chang-fish.html"],
-["香菇酿豆腐",null,"","酿","香菇 豆腐 竹笋 鸡蛋 玉米 青菜","","","","Carol 自在生活","咸鲜",1,[],"酿","","https://caroleasylife.blogspot.com/2011/01/blog-post_10.html"],
-["甜豌豆炒腊肉",null,"","炒","豌豆 腊肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/01/blog-post_6.html"],
-["九层塔豆渣鸡蛋饼",null,"","","鸡蛋 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2015/04/blog-post_18.html"],
-["肉末蒸滑豆腐",null,"","蒸","肉末 豆腐 香菇","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2018/11/steamed-tofu-with-pork-mince.html"],
-["芝麻黄瓜",null,"","","芝麻 黄瓜","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2015/05/blog-post_28.html"],
-["白菜鲜菇蒸鸡",null,"","蒸","白菜 鸡腿 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2012/05/blog-post_21.html"],
-["黑胡椒包菜煎包",null,"","煎","包菜 面皮 面粉 绞肉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2018/11/blog-post_15.html"],
-["蟹肉条炒娃娃菜",null,"","炒","蟹肉 娃娃菜 芥菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2016/03/blog-post.html"],
-["酸菜烧豆腐",null,"","烧","酸菜 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2024/06/blog-post_29.html"],
-["清蒸豆腐肉末",null,"","清蒸","豆腐 肉末 鸡蛋 玉米","","","","简易食谱","清淡",0,[],"清蒸","","https://www.christinesrecipes.com/2011/10/steamed-tofu-and-pork-mince.html"],
-["豆皮鲜肉馄饨",null,"","","鲜肉 豆皮 肉馅 青菜 紫菜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/05/blog-post_29.html"],
-["菠菜鸡肉卷",null,"","","鸡肉 菠菜 鸡胸 培根 洋葱 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2013/12/blog-post_24.html"],
-["小葱皮蛋拌豆腐",null,"","拌","皮蛋 豆腐","","","","Carol 自在生活","咸鲜",1,[],"拌","","https://caroleasylife.blogspot.com/2019/07/blog-post_18.html"],
-["肉末粉丝茄子煲",null,"","煲","粉丝 肉末 茄子","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2020/03/blog-post_19.html"],
-["雪菜鲜肉包",null,"","","鲜肉 雪菜 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2010/01/blog-post_20.html"],
-["小鱼花生",null,"","","鱼 花生","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/04/blog-post_2.html"],
-["胡萝卜炒木耳",null,"","炒","木耳 胡萝卜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2016/07/blog-post_72.html"],
-["盐炒葱花鸡肉片",null,"","炒","鸡肉 肉片 鸡胸 芝麻","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2012/02/blog-post_16.html"],
-["水煎香葱豆腐卷",null,"","煎","香葱 豆腐 面皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2025/06/blog-post_16.html"],
-["西兰花炒虾仁",null,"","炒","虾仁 西兰花 萝卜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/02/blog-post.html"],
-["韭菜炒豆腐干",null,"","炒","豆腐干 韭菜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/05/blog-post_13.html"],
-["豆角肉末炒蛋",null,"","炒","豆角 肉末 青豆 鸡蛋 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2018/10/snake-bean-pork-and-eggs-stir-fry.html"],
-["什锦蔬菜肉丝炒面",null,"","炒","肉丝 包菜 木耳 萝卜 香菇 芹菜 面条","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2020/10/blog-post_13.html"],
-["肉末蛋豆腐",null,"","","肉末 豆腐 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/09/blog-post_24.html"],
-["鲜香菇炒包菜",null,"","炒","包菜 香菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2019/05/blog-post_15.html"],
-["泡菜炒羊肉",null,"","炒","羊肉 泡菜 洋葱 肉片","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2008/12/blog-post_28.html"],
-["鲜虾煎饺",null,"","煎","鲜虾 面皮 面粉","","","","Carol 自在生活","咸鲜",0,[],"煎","413428","https://caroleasylife.blogspot.com/2008/09/blog-post.html"],
-["香菇土豆烧鸡腿",null,"","烧","鸡腿 香菇","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2020/01/blog-post_31.html"],
-["油淋芦笋",null,"","油淋","芦笋","","","","Carol 自在生活","咸鲜",1,[],"油淋","","https://caroleasylife.blogspot.com/2019/06/blog-post_6.html"],
-["菠菜炒培根蛋",null,"","炒","菠菜 培根 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2016/04/blog-post.html"],
-["云南芝麻破酥包",null,"","","芝麻 面粉 牛奶","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2009/05/blog-post_29.html"],
-["土豆粉蒸排骨",null,"","粉蒸","排骨 土豆","","","","Carol 自在生活","咸鲜",0,[],"粉蒸","","https://caroleasylife.blogspot.com/2019/03/blog-post_44.html"],
-["酸菜笋丝",null,"","","酸菜 笋 菜心","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2012/01/blog-post_12.html"],
-["香菇肉松烩日本豆腐",null,"","烩","香菇 豆腐 猪肉 绞肉 青椒 玉米","","","","简易食谱","咸鲜",0,[],"烩","","https://www.christinesrecipes.com/2008/11/braised-japanese-tofu-with-minced-pork.html"],
-["金枪鱼炒饭",null,"","炒","金枪鱼 西葫芦 鸡蛋 米饭","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2015/09/tuna-fried-rice.html"],
-["青椒肉丝炒粉丝",null,"","炒","粉丝 青椒 肉丝 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/05/blog-post_18.html"],
-["豆腐烧木耳",null,"","烧","木耳 豆腐","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2017/04/blog-post_10.html"],
-["苦瓜小鱼",null,"","","苦瓜 鱼","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2007/07/blog-post_19.html"],
-["南瓜咸饭",null,"","","南瓜 五花肉 香菇 萝卜 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2025/11/blog-post_8.html"],
-["白花菜烧鸡",null,"","烧","花菜 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2020/02/blog-post_40.html"],
-["芹菜叶豆腐丸",null,"","","芹菜叶 豆腐 面粉","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2018/05/blog-post_62.html"],
-["大蒜松子烩鸡",null,"","烩","大蒜 鸡腿 面粉","","","","Carol 自在生活","咸鲜",0,[],"烩","","https://caroleasylife.blogspot.com/2007/11/blog-post_8.html"],
-["芝麻香葱烙饼",null,"","烙","香葱 芝麻 面粉","","","","Carol 自在生活","咸鲜",3,[],"烙","","https://caroleasylife.blogspot.com/2010/10/blog-post_26.html"],
-["上海青炒鸡丁",null,"","炒","鸡丁 上海青 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2013/08/blog-post_23.html"],
-["黄豆酱炒大芥菜",null,"","炒","芥菜 黄豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2024/02/blog-post_15.html"],
-["柳松菇炒猪肉丝",null,"","炒","肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/05/blog-post_31.html"],
-["肉丝炒面",null,"","炒","肉丝 香菇 韭菜 萝卜 面条","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2009/02/cantonese-fried-noodle-with-shredded.html"],
-["甜面酱大葱炒肉丝",null,"","炒","大葱 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2021/02/blog-post_25.html"],
-["蒜香海带豆芽",null,"","","海带 豆芽 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2012/10/blog-post_21.html"],
-["柱侯萝卜焖牛腩",null,"","焖","牛腩 萝卜 生菜","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2008/02/blog-post_12.html"],
-["黄瓜凉粉",null,"","","黄瓜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2010/07/blog-post_7800.html"],
-["砂锅鱼头豆腐煲",null,"","煲","鱼 豆腐 香菇 竹笋","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2011/01/blog-post_31.html"],
-["咸蛋炒丝瓜",null,"","炒","咸蛋 丝瓜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/06/blog-post_81.html"],
-["辣炒竹笋鸡丝",null,"","炒","竹笋 鸡丝 鸡胸","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2015/04/blog-post_23.html"],
-["麻酱鸡丝荞麦凉面",null,"","","鸡丝 鸡胸 萝卜 西葫芦 鸡肉 芝麻 面条","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/07/blog-post_22.html"],
-["鸡肉玉米汉堡",null,"","","鸡肉 玉米 鸡胸 生菜 洋葱 番茄","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2022/06/blog-post_21.html"],
-["咸蛋炒黄瓜",null,"","炒","咸蛋 黄瓜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2010/03/blog-post_26.html"],
-["培根炒豆芽",null,"","炒","培根 豆芽 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2012/06/blog-post_20.html"],
-["丝瓜鲜肉饺",null,"","","鲜肉 丝瓜 肉馅 虾皮 鸡蛋 饺子皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2023/08/blog-post_4.html"],
-["虾仁蒸蛋",null,"","蒸","虾仁 鸡蛋","","","","Carol 自在生活","清淡",0,[],"蒸","302310","https://caroleasylife.blogspot.com/2020/12/blog-post_29.html"],
-["四季豆拌芝麻酱",null,"","拌","芝麻 四季豆","","","","简易食谱","咸鲜",1,[],"拌","","https://www.christinesrecipes.com/2010/11/green-beans-with-sesame-dressing.html"],
-["葱爆猪肉丝",null,"","葱爆","肉丝","","","","Carol 自在生活","咸鲜",0,[],"葱爆","","https://caroleasylife.blogspot.com/2015/04/blog-post_16.html"],
-["鸡蛋蔬菜米煎饼",null,"","煎","鸡蛋 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2021/07/blog-post_11.html"],
-["鸡翅烧白菜",null,"","烧","鸡翅 白菜 洋葱","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2014/05/4-5-8-10500g600g1212-3-4250g-134114-1.html"],
-["鱼香豆腐干",null,"","","豆腐干 绞肉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/05/blog-post_13.html"],
-["豆腐蒜子焖黄花鱼",null,"","焖","黄花鱼 豆腐 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2016/07/braised-yellow-croaker-fish-with-garlic-tofu.html"],
-["蜜红豆包子",null,"","","红豆 面粉","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2024/11/blog-post_12.html"],
-["酿豆腐泡粉丝煲",null,"","煲","粉丝 豆腐 白菜 虾米 雪菜 玉米","","","","简易食谱","咸鲜",0,[],"煲","","https://www.christinesrecipes.com/2008/12/fried-tofu-stuffed-with-minced-fish-hot.html"],
-["甜椒炒杏鲍菇",null,"","炒","甜椒 杏鲍菇","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2015/05/blog-post_24.html"],
-["黑胡椒牛肉炒豆芽",null,"","炒","牛肉 豆芽 五花肉 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/09/blog-post_12.html"],
-["煎鸡蛋馒头片",null,"","煎","鸡蛋 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2017/04/blog-post_32.html"],
-["山苦瓜炒肉丝",null,"","炒","苦瓜 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2025/08/blog-post_10.html"],
-["凉拌皮蛋黄瓜",null,"","凉拌","蛋黄 黄瓜 皮蛋","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2019/05/blog-post_13.html"],
-["黄瓜炒肉片",null,"","炒","黄瓜 肉片 猪肉 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2009/10/blog-post_11.html"],
-["海南鸡饭",null,"","","鸡腿 米饭","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2009/06/hainanese-chicken-rice.html"],
-["炸豆腐肉丸",null,"","炸","肉丸 豆腐 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炸","426491","https://caroleasylife.blogspot.com/2023/10/blog-post_19.html"],
-["香菇面筋",null,"","","面筋 香菇","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2012/02/blog-post_15.html"],
-["鳗鱼饭",null,"","","鳗鱼 米饭","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2016/02/japanese-grilled-eel-rice-bowl.html"],
-["菠菜炒肉片",null,"","炒","菠菜 肉片 猪肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2017/01/blog-post_20.html"],
-["韩国黄瓜泡菜",null,"","","黄瓜 泡菜 萝卜","","","","Carol 自在生活","香辣",1,[],"","","https://caroleasylife.blogspot.com/2018/07/blog-post_45.html"],
-["肉丝炒拉面",null,"","炒","肉丝 洋葱 萝卜 包菜 玉米 面条","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2018/10/spicy-pork-ramen-noodle-stir-fry.html"],
-["法式蘑菇焖鸡肉",null,"","焖","鸡肉 蘑菇 鸡腿 鸡胸 洋葱 青豆","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2014/10/french-mushroom-chicken.html"],
-["上海酱萝卜",null,"","","萝卜","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2015/12/blog-post_8.html"],
-["整个番茄饭",null,"","","番茄 米饭","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2015/01/whole-tomato-rice.html"],
-["炸茄盒",null,"","炸","肉馅 茄子 面粉 玉米","","","","Carol 自在生活","咸鲜",0,[],"炸","416795","https://caroleasylife.blogspot.com/2026/04/blog-post_14.html"],
-["麻油香笋",null,"","","笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2018/06/blog-post_77.html"],
-["白菜鲜肉水煎包",null,"","煎","鲜肉 白菜 面粉 肉馅 虾米","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2025/03/blog-post_17.html"],
-["香菇焖鸡翅",null,"","焖","鸡翅 香菇 萝卜","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2008/08/stewed-chicken-wings-with-black.html"],
-["五香豌豆泥",null,"","","豌豆","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2023/08/blog-post_31.html"],
-["三文鱼拌荞麦面",null,"","拌","荞麦面 三文鱼","","","","简易食谱","咸鲜",3,[],"拌","","https://www.christinesrecipes.com/2012/10/japanese-salmon-soba-noodles.html"],
-["番茄午仔鱼",null,"","","番茄 鱼","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2025/06/blog-post_29.html"],
-["冲绳什锦炒苦瓜",null,"","炒","苦瓜 豆腐 肉丝 洋葱 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2010/09/blog-post_8.html"],
-["荠菜香菇包",null,"","","香菇 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2022/06/blog-post_8.html"],
-["豆腐香蒜鸡丁",null,"","","鸡丁 豆腐 鸡胸 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2008/08/blog-post_27.html"],
-["焗南瓜蛋饼",null,"","焗","南瓜 洋葱 鸡蛋 牛奶","","","","简易食谱","咸鲜",1,[],"焗","","https://www.christinesrecipes.com/2015/10/pumpkin-frittata.html"],
-["南瓜海鲜粥",null,"","","海鲜 南瓜 鱿鱼 大米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2014/09/blog-post_12.html"],
-["鸡蓉豆腐",null,"","","豆腐 鸡胸 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2017/08/blog-post_74.html"],
-["包菜炒蛋粉丝",null,"","炒","包菜 粉丝 萝卜 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/05/blog-post_9.html"],
-["包菜盒子",null,"","","包菜 面皮 面粉 鸡蛋 虾皮 香菇","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2017/01/blog-post_5.html"],
-["豆腐烧鱼",null,"","烧","豆腐 鱼","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2010/01/blog-post_22.html"],
-["台式泡菜",null,"","","泡菜 包菜 萝卜","","","","Carol 自在生活","香辣",1,[],"","","https://caroleasylife.blogspot.com/2009/11/blog-post_14.html"],
-["香菇菜饭",null,"","","香菇 上海青 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/07/blog-post_23.html"],
-["腐竹蒸排骨",null,"","蒸","排骨 腐竹","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2022/05/blog-post_21.html"],
-["莲藕煎饼",null,"","煎","莲藕","","","","Carol 自在生活","咸鲜",1,[],"煎","","https://caroleasylife.blogspot.com/2016/09/blog-post_23.html"],
-["蒸冬菜牛肉饼饭",null,"","蒸","牛肉 肉末 鸡蛋 玉米","","","","简易食谱","咸鲜",3,[],"蒸","","https://www.christinesrecipes.com/2015/02/steamed-beef-mince-on-rice.html"],
-["毛豆雪菜炒肉松",null,"","炒","毛豆 雪菜 猪肉 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2011/08/stir-fried-green-soy-beans-with-pork.html"],
-["酥炸金针菇",null,"","炸","金针菇 鸡蛋 面粉 玉米","","","","Carol 自在生活","咸鲜",1,[],"炸","","https://caroleasylife.blogspot.com/2018/06/blog-post_22.html"],
-["鸡蛋葱煎饼",null,"","煎","鸡蛋 萝卜 牛奶 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2023/05/egg-pancakes-with-scallion.html"],
-["酿豆腐泡焖冬瓜",null,"","焖","冬瓜 豆腐 虾米 香菇 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2016/02/braised-winter-melon-stuffed-tofu-puffs.html"],
-["麻油杏鲍菇",null,"","","杏鲍菇 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2014/08/blog-post_14.html"],
-["芥菜饭",null,"","","芥菜 肉丝 香菇 萝卜 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2022/01/blog-post_4.html"],
-["南瓜烧鸡",null,"","烧","南瓜 鸡腿 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2010/04/blog-post_14.html"],
-["胡萝卜炒蛋",null,"","炒","胡萝卜 鸡蛋 牛奶","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2009/08/blog-post_15.html"],
-["章鱼饭",null,"","","章鱼 海带 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2016/09/blog-post_8.html"],
-["螃蟹粉丝煲",null,"","煲","粉丝 蟹","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2019/12/blog-post_16.html"],
-["凉拌紫包菜",null,"","凉拌","包菜 萝卜 芝麻","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2021/04/blog-post_7.html"],
-["茄子煎饼",null,"","煎","茄子 萝卜 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2021/06/blog-post_92.html"],
-["芹菜炒鸡丝",null,"","炒","鸡丝 芹菜 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/04/blog-post_69.html"],
-["面筋烧菇",null,"","烧","面筋","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2017/11/blog-post_27.html"],
-["麻油丝瓜面线",null,"","","面线 丝瓜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2010/10/blog-post_25.html"],
-["青椒菜脯炒鸡粒",null,"","炒","青椒 鸡肉 鸡胸 鸡腿 洋葱 花生 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2009/05/fried-chicken-with-diced-capsicum-dried.html"],
-["番茄烧豆包",null,"","烧","番茄","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2025/06/blog-post_17.html"],
-["免揉平底锅芝麻葱香大饼",null,"","","芝麻 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/12/no-knead-sesame-scallion-pan-bread.html"],
-["板栗烧鸡",null,"","烧","板栗 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2008/06/blog-post_26.html"],
-["雪菜炒蛋",null,"","炒","雪菜 鸡蛋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2020/03/blog-post_20.html"],
-["免揉免擀韭菜粉丝馅饼",null,"","","粉丝 韭菜 鸡蛋 虾皮 面皮 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2023/07/blog-post.html"],
-["椒盐鱿鱼",null,"","","鱿鱼 鸡蛋 红薯","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2023/09/blog-post.html"],
-["凉拌麻油杏鲍菇",null,"","凉拌","杏鲍菇","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2019/05/blog-post_99.html"],
-["鲜鱼芋头米粉锅",null,"","","米粉 鱼 芋头 芥菜 菜心 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/02/blog-post_16.html"],
-["莲藕焖排骨",null,"","焖","排骨 莲藕 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2016/11/braised-pork-ribs-lotus.html"],
-["梅子烧南瓜",null,"","烧","南瓜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2015/06/blog-post_18.html"],
-["番茄金枪鱼冷面",null,"","","金枪鱼 番茄 鲔 面条","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2018/08/blog-post_31.html"],
-["菠菜炒牛肉",null,"","炒","菠菜 牛肉 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/03/blog-post_20.html"],
-["豆腐野菜丸子",null,"","","豆腐 鸡蛋 木耳 萝卜 香菇 芝麻","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2010/09/blog-post_21.html"],
-["番茄金枪鱼意大利面",null,"","","意大利面 金枪鱼 番茄 鲔 洋葱","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2014/06/blog-post_28.html"],
-["肉末炒四季豆",null,"","炒","肉末 四季豆","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/12/blog-post.html"],
-["塔香茄子",null,"","","茄子","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2011/04/blog-post_4.html"],
-["文蛤番茄意大利面",null,"","","意大利面 文蛤 番茄 洋葱 大蒜","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2016/08/blog-post_21.html"],
-["肉末炒酸菜",null,"","炒","肉末 酸菜","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2016/04/blog-post_94.html"],
-["焖香菇",null,"","焖","香菇 生菜 玉米","","","","简易食谱","咸鲜",1,[],"焖","","https://www.christinesrecipes.com/2010/12/braised-shiitake-mushrooms-in-oyster.html"],
-["南瓜汁鸡肉意大利粉",null,"","","意大利粉 鸡肉 南瓜 洋葱 鸡胸","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2016/10/pasta-chicken-in-creamy-pumpkin-sauce.html"],
-["照烧豆腐鸡肉饼",null,"","照烧","鸡肉 豆腐","","","","简易食谱","咸鲜",0,[],"照烧","","https://www.christinesrecipes.com/2016/03/teriyaki-chicken-patties.html"],
-["清炒豆芽",null,"","清炒","豆芽 韭菜","","","","Carol 自在生活","清淡",1,[],"清炒","","https://caroleasylife.blogspot.com/2020/02/blog-post_27.html"],
-["大蒜鸡意大利面",null,"","","意大利面 大蒜 鸡胸 甜椒 菠菜 鸡肉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2008/05/blog-post_12.html"],
-["木耳烧鸡",null,"","烧","木耳 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2014/08/blog-post_28.html"],
-["豆豉焖苦瓜",null,"","焖","苦瓜","","","","Carol 自在生活","咸鲜",1,[],"焖","","https://caroleasylife.blogspot.com/2010/04/blog-post_13.html"],
-["包菜培根意大利面",null,"","","包菜 意大利面 培根","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2011/03/blog-post.html"],
-["豆腐猪肉煎饼",null,"","煎","豆腐 肉末 鸡蛋 生菜 萝卜 玉米","","","","简易食谱","咸鲜",0,[],"煎","","https://www.christinesrecipes.com/2014/08/tofu-pork-mince-cakes.html"],
-["粉蒸南瓜",null,"","粉蒸","南瓜","","","","Carol 自在生活","咸鲜",1,[],"粉蒸","","https://caroleasylife.blogspot.com/2020/09/blog-post_4.html"],
-["墨鱼意大利面",null,"","","意大利面 墨鱼 番茄 洋葱","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2012/02/blog-post_27.html"],
-["毛豆炒鸡丁",null,"","炒","鸡丁 毛豆","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/05/blog-post_23.html"],
-["鲜香菇烧蒲瓜",null,"","烧","蒲瓜 香菇","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2014/09/blog-post_18.html"],
-["山药牛奶鸡蛋烙饼",null,"","烙","鸡蛋 山药 牛奶 面粉","","","","Carol 自在生活","咸鲜",3,[],"烙","","https://caroleasylife.blogspot.com/2021/01/blog-post_12.html"],
-["芹菜炒牛肉",null,"","炒","芹菜 牛肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/05/blog-post_11.html"],
-["豆豉萝卜干小炒",null,"","炒","萝卜 豆腐 虾皮","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2024/05/blog-post_28.html"],
-["排骨芋头糙米粥",null,"","","排骨 芋头 糙米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2010/09/blog-post_11.html"],
-["彩椒鸡丝",null,"","","鸡丝 彩椒 鸡胸 甜椒 芦笋 芝麻","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2008/01/blog-post_30.html"],
-["番茄煮蛋",null,"","煮","番茄 鸡蛋","","","","简易食谱","咸鲜",1,[],"煮","","https://www.christinesrecipes.com/2008/05/tomato-with-eggs.html"],
-["南瓜韭菜芝麻烤饼",null,"","烤","芝麻 韭菜 南瓜 面粉","","","","Carol 自在生活","咸鲜",3,[],"烤","","https://caroleasylife.blogspot.com/2018/10/blog-post_16.html"],
-["青椒炒肉丝",null,"","炒","青椒 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2017/05/blog-post_11.html"],
-["四季豆粉丝条",null,"","","粉丝 四季豆","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2010/12/blog-post_20.html"],
-["樱花虾芋头香芹粥",null,"","","虾 芋头 香菇 芹菜 萝卜 大米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2013/01/blog-post_8.html"],
-["豆干炒肉丝",null,"","炒","豆干 肉丝 豆腐","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/03/blog-post_28.html"],
-["腐竹尖椒",null,"","","腐竹 糯米 甜椒","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2022/07/blog-post_31.html"],
-["冲绳金枪鱼拌炒面线",null,"","拌","面线 金枪鱼 鲔 韭菜","","","","Carol 自在生活","咸鲜",3,[],"拌","","https://caroleasylife.blogspot.com/2018/11/blog-post_14.html"],
-["青椒洋葱回锅肉",null,"","","洋葱 青椒","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2024/09/blog-post_6.html"],
-["素烩香菇",null,"","烩","香菇","","","","Carol 自在生活","咸鲜",1,[],"烩","","https://caroleasylife.blogspot.com/2012/01/blog-post_4.html"],
-["牛奶玉米煎饼",null,"","煎","玉米 牛奶 面粉 鸡蛋","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2010/10/blog-post_30.html"],
-["焗泡菜鸡翅",null,"","焗","鸡翅 泡菜","","","","简易食谱","香辣",0,[],"焗","","https://www.christinesrecipes.com/2017/06/baked-kimchi-chicken-wings.html"],
-["蒜香红薯叶",null,"","","红薯叶","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2026/07/blog-post_12.html"],
-["奶油玉米饭",null,"","","奶油 玉米 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2016/09/blog-post_25.html"],
-["腌笃鲜",null,"","腌","火腿 五花肉 竹笋 上海青","","","","Carol 自在生活","咸鲜",2,[],"腌","321615","https://caroleasylife.blogspot.com/2013/11/blog-post_8953.html"],
-["空心菜梗炒豆干",null,"","炒","豆干 豆腐","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2014/12/blog-post_16.html"],
-["肉末南瓜",null,"","","南瓜 肉末","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2010/08/blog-post_11.html"],
-["梅子烧苦瓜",null,"","烧","苦瓜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2023/08/blog-post_6.html"],
-["香菇鸡丝烩豆包",null,"","烩","鸡丝 香菇 鸡胸 玉米","","","","简易食谱","咸鲜",0,[],"烩","","https://www.christinesrecipes.com/2009/09/braised-chicken-with-beancurd-parcels.html"],
-["凉拌酸辣土豆",null,"","凉拌","土豆","","","","Carol 自在生活","香辣",1,[],"凉拌","","https://caroleasylife.blogspot.com/2020/06/blog-post_23.html"],
-["培根炒蒜苔",null,"","炒","培根 蒜苔 木耳","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/02/blog-post_27.html"],
-["醋溜白菜",null,"","溜","白菜","","","","Carol 自在生活","咸鲜",1,[],"溜","422815","https://caroleasylife.blogspot.com/2020/03/blog-post_11.html"],
-["韭菜肉末",null,"","","韭菜 肉末","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2016/09/blog-post_7.html"],
-["三丝鸡蛋炒粉丝",null,"","炒","粉丝 鸡蛋 青椒 木耳 萝卜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2021/03/blog-post_7.html"],
-["洋葱烧豆腐肉饼",null,"","烧","洋葱 豆腐 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2023/05/blog-post.html"],
-["凉拌糖醋木耳",null,"","凉拌","木耳 芝麻","","","","Carol 自在生活","酸甜",1,[],"凉拌","","https://caroleasylife.blogspot.com/2019/06/blog-post_4.html"],
-["黑椒蘑菇炒牛肉",null,"","炒","蘑菇 牛肉 洋葱 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2014/09/mushroom-beef-stir-fry.html"],
-["油淋蒜香秋葵",null,"","油淋","秋葵","","","","Carol 自在生活","咸鲜",1,[],"油淋","","https://caroleasylife.blogspot.com/2020/07/blog-post_71.html"],
-["酥炸豆腐鱼",null,"","炸","豆腐 鱼","","","","Carol 自在生活","咸鲜",0,[],"炸","","https://caroleasylife.blogspot.com/2026/03/blog-post_17.html"],
-["蒜香炒蘑菇",null,"","炒","蘑菇","","","","简易食谱","咸鲜",1,[],"炒","","https://www.christinesrecipes.com/2009/08/stir-fried-mushroom-with-garlic-butter.html"],
-["鱼香茄子煲",null,"","煲","茄子 猪肉 绞肉 玉米","","","","简易食谱","咸鲜",0,[],"煲","","https://www.christinesrecipes.com/2008/09/spicy-eggplants-with-minced-pork-in.html"],
-["茄子生姜烧",null,"","烧","茄子","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2011/06/blog-post_29.html"],
-["泡菜炒鸡块",null,"","炒","鸡块 泡菜 鸡胸 鸡蛋","","","","简易食谱","香辣",0,[],"炒","","https://www.christinesrecipes.com/2016/11/kimchi-chicken-stir-fry.html"],
-["辣椒爆炒萝卜干",null,"","爆炒","萝卜","","","","Carol 自在生活","香辣",1,[],"爆炒","","https://caroleasylife.blogspot.com/2024/07/blog-post_4.html"],
-["黄瓜炒肉丝",null,"","炒","黄瓜 肉丝 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/11/blog-post.html"],
-["皮蛋拌剥皮辣椒",null,"","拌","皮蛋","","","","Carol 自在生活","香辣",1,[],"拌","","https://caroleasylife.blogspot.com/2017/06/blog-post_21.html"],
-["甜醋茄子炒鸡肉",null,"","炒","鸡肉 茄子 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2017/10/blog-post_14.html"],
-["芥末凉笋",null,"","","竹笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2021/08/blog-post_12.html"],
-["萝卜烧鸡翅",null,"","烧","鸡翅 萝卜","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2010/09/blog-post_28.html"],
-["蒜拌黄瓜",null,"","拌","黄瓜","","","","Carol 自在生活","咸鲜",1,[],"拌","","https://caroleasylife.blogspot.com/2014/08/blog-post_11.html"],
-["青椒炒客家咸猪肉",null,"","炒","猪肉 青椒 木耳","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/01/blog-post_8.html"],
-["清炒胡萝卜",null,"","清炒","胡萝卜","","","","Carol 自在生活","清淡",1,[],"清炒","","https://caroleasylife.blogspot.com/2021/08/blog-post_36.html"],
-["西兰花炒鱼柳",null,"","炒","西兰花 鱼 萝卜 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2010/06/stir-fried-broccoli-with-fish-fillet.html"],
-["凉拌毛豆荚",null,"","凉拌","毛豆","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2009/04/blog-post_16.html"],
-["绿竹笋烧鸡",null,"","烧","竹笋 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2022/08/blog-post_5.html"],
-["素豆角卷",null,"","","豆角 四季豆","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2026/06/blog-post_30.html"],
-["白萝卜炒肉片",null,"","炒","白萝卜 肉片 猪肉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/03/blog-post_81.html"],
-["麻辣黄瓜洋菜条",null,"","","黄瓜","","","","Carol 自在生活","香辣",1,[],"","","https://caroleasylife.blogspot.com/2021/06/blog-post_12.html"],
-["蒸小米鸡肉丸子",null,"","蒸","肉丸 鸡肉 小米 绞肉","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2021/10/blog-post_26.html"],
-["香醋炒甜椒",null,"","炒","甜椒","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2017/09/blog-post_3.html"],
-["白菜粉丝煮肉丸",null,"","煮","粉丝 肉丸 小白菜 肉末 虾 香菇 玉米","","","","简易食谱","咸鲜",0,[],"煮","","https://www.christinesrecipes.com/2009/06/meat-balls-with-bok-choy-and-vermicelli.html"],
-["素酸辣汤",null,"","","木耳 香菇 豆腐 鸡蛋","","","","简易食谱","香辣",1,[],"","","https://www.christinesrecipes.com/2018/07/vegetarian-hot-and-sour-soup.html"],
-["黄豆酱蒸鸡",null,"","蒸","黄豆 鸡腿","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2024/01/blog-post_23.html"],
-["四季豆炒面肠",null,"","炒","四季豆","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/10/blog-post_5.html"],
-["白萝卜炒肉丝",null,"","炒","白萝卜 肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2014/04/blog-post_15.html"],
-["黑胡椒炒茭白鸿喜菇",null,"","炒","茭白 笋","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2018/06/blog-post_80.html"],
-["豉油鸡腿",null,"","","鸡腿","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2020/04/blog-post_12.html"],
-["白芦笋佐蜂蜜芥末青葱酱",null,"","","芦笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2018/11/blog-post_5.html"],
-["青辣椒炒鸡丁",null,"","炒","鸡丁 鸡胸 鸡肉","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2010/01/blog-post_12.html"],
-["鱼香桂竹笋",null,"","","竹笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2017/05/blog-post_18.html"],
-["麻辣口水鸡",null,"","","鸡腿 黄瓜 花生","","","","Carol 自在生活","香辣",0,[],"","","https://caroleasylife.blogspot.com/2021/05/blog-post_14.html"],
-["韩式泡菜拌萝卜",null,"","拌","泡菜 萝卜 芝麻","","","","Carol 自在生活","香辣",1,[],"拌","","https://caroleasylife.blogspot.com/2014/01/blog-post_8.html"],
-["红烧羊肉",null,"","红烧","羊肉","","","","Carol 自在生活","咸鲜",0,[],"红烧","","https://caroleasylife.blogspot.com/2022/02/blog-post_15.html"],
-["奶油香菇炒青椒",null,"","炒","奶油 香菇 青椒","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2014/01/blog-post_4.html"],
-["蟹管肉炒蛋",null,"","炒","蟹 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2022/05/blog-post_6.html"],
-["海带芽炒包菜",null,"","炒","包菜 海带","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2011/04/blog-post_25.html"],
-["文蛤煎蛋",null,"","煎","文蛤 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"煎","","https://caroleasylife.blogspot.com/2022/12/blog-post_4.html"],
-["腐竹炒青花笋",null,"","炒","腐竹 笋 萝卜","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2022/02/blog-post_20.html"],
-["鲜山药炒牛肉",null,"","炒","牛肉 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2015/05/stir-fried-chinese-yam-beef.html"],
-["南瓜鸡蛋沙拉",null,"","","鸡蛋 南瓜 黄瓜","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2010/11/blog-post_28.html"],
-["酱烧鲜鱼",null,"","酱烧","鱼","","","","Carol 自在生活","咸鲜",0,[],"酱烧","","https://caroleasylife.blogspot.com/2021/07/blog-post_19.html"],
-["凉拌豆芽海带芽",null,"","凉拌","豆芽 海带 芝麻","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2014/03/blog-post_11.html"],
-["炒螃蟹",null,"","炒","蟹 洋葱 鸡蛋 面粉","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2017/10/blog-post_19.html"],
-["醋拌洋葱海带芽",null,"","拌","洋葱 海带","","","","Carol 自在生活","咸鲜",1,[],"拌","","https://caroleasylife.blogspot.com/2014/11/blog-post_21.html"],
-["焗香草脆皮三文鱼",null,"","焗","三文鱼 洋葱 番茄","","","","简易食谱","咸鲜",0,[],"焗","","https://www.christinesrecipes.com/2015/09/baked-salmon-herb-crust.html"],
-["韩式凉拌洋葱黄瓜",null,"","凉拌","黄瓜 洋葱 玉米","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2025/05/blog-post_19.html"],
-["避风塘炒虾",null,"","炒","虾","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2021/07/blog-post_9.html"],
-["玉米鸡蛋沙拉",null,"","","鸡蛋 玉米","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2019/08/blog-post_2.html"],
-["龙须菜炒鸡丝",null,"","炒","鸡丝 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/05/blog-post_29.html"],
-["韩式凉拌黄豆芽",null,"","凉拌","黄豆 豆芽","","","","Carol 自在生活","清淡",1,[],"凉拌","","https://caroleasylife.blogspot.com/2016/06/blog-post_59.html"],
-["菠萝子姜虾仁",null,"","","虾仁","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2017/03/pineapple-ginger-prawns.html"],
-["味噌豆腐四季豆",null,"","","豆腐 四季豆","","","","简易食谱","咸鲜",1,[],"","","https://www.christinesrecipes.com/2014/10/miso-tofu-green-beans.html"],
-["焗盐香鸡",null,"","焗","鸡","","","","简易食谱","咸鲜",0,[],"焗","","https://www.christinesrecipes.com/2016/01/baked-chicken-spicy-salt.html"],
-["奶油香蒜玉米笋",null,"","","奶油 玉米 笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2023/10/blog-post_7.html"],
-["红曲酱烧排骨",null,"","酱烧","排骨","","","","Carol 自在生活","咸鲜",0,[],"酱烧","","https://caroleasylife.blogspot.com/2010/11/blog-post_16.html"],
-["青菜芋头糊",null,"","","青菜 芋头 上海青","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2024/03/blog-post_28.html"],
-["土豆炒肉丝",null,"","炒","肉丝","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2020/02/blog-post_11.html"],
-["奶油芦笋炒蛋",null,"","炒","奶油 芦笋 鸡蛋 牛奶","","","","Carol 自在生活","咸鲜",1,[],"炒","","https://caroleasylife.blogspot.com/2019/04/blog-post_26.html"],
-["南瓜猪扒",null,"","","南瓜","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2013/04/pumpkin-pork-chop.html"],
-["牛奶南瓜煮",null,"","煮","南瓜 牛奶","","","","Carol 自在生活","咸鲜",1,[],"煮","","https://caroleasylife.blogspot.com/2017/05/blog-post_65.html"],
-["香草咸猪肉",null,"","","猪肉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2012/12/blog-post_12.html"],
-["芦笋沙拉",null,"","","芦笋","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2014/06/blog-post_9.html"],
-["盐葱牛肉",null,"","","牛肉 肉片","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2025/06/blog-post_88.html"],
-["油醋胡萝卜洋葱沙拉",null,"","","胡萝卜 洋葱 糯米","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2016/05/blog-post_3.html"],
-["咸水鸭",null,"","","鸭","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/07/blog-post_29.html"],
-["红烧豆腐",null,"","红烧","豆腐 香菇 萝卜 上海青 玉米","","","","简易食谱","咸鲜",1,[],"红烧","417461","https://www.christinesrecipes.com/2019/07/braised-tofu.html"],
-["西芹炒鱼柳",null,"","炒","鱼 洋葱 萝卜 玉米","","","","简易食谱","咸鲜",0,[],"炒","","https://www.christinesrecipes.com/2019/01/celery-fish-stir-fry.html"],
-["沙拉凉笋",null,"","","竹笋 糙米","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2010/07/blog-post_12.html"],
-["酱油排骨",null,"","","排骨 猪排","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2024/08/blog-post_3.html"],
-["红咖喱南瓜",null,"","","南瓜 洋葱 四季豆","","","","简易食谱","咸鲜",1,[],"","","https://www.christinesrecipes.com/2014/10/pumpkin-green-bean-red-curry.html"],
-["家常红烧牛腩",null,"","红烧","牛腩 土豆 萝卜 番茄 洋葱 黄豆","","","","Carol 自在生活","咸鲜",0,[],"红烧","","https://caroleasylife.blogspot.com/2023/06/blog-post_9.html"],
-["盐曲烧南瓜",null,"","烧","南瓜","","","","Carol 自在生活","咸鲜",1,[],"烧","","https://caroleasylife.blogspot.com/2016/08/blog-post_28.html"],
-["白菜牛肉馅饼",null,"","","白菜 牛肉 肉馅","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2009/07/blog-post_21.html"],
-["海带芽蒸蛋",null,"","蒸","海带 鸡蛋","","","","Carol 自在生活","清淡",1,[],"蒸","","https://caroleasylife.blogspot.com/2011/03/blog-post_7.html"],
-["洋葱牛肉馅饼",null,"","","洋葱 牛肉 肉馅 面粉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2020/09/chinese-onion-beef-pie.html"],
-["韩式炖土豆",null,"","炖","土豆 洋葱 芝麻","","","","Carol 自在生活","咸鲜",1,[],"炖","","https://caroleasylife.blogspot.com/2014/03/blog-post.html"],
-["韭菜猪肉馅饼",null,"","","猪肉 韭菜 肉馅 面粉 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2008/11/pan-fried-buns-with-chives-and-minced.html"],
-["韩式辣豆腐",null,"","","豆腐 芝麻","","","","Carol 自在生活","香辣",1,[],"","","https://caroleasylife.blogspot.com/2025/03/blog-post_31.html"],
-["糯米炖鸡",null,"","炖","糯米 鸡 莲子 红枣","","","","Carol 自在生活","咸鲜",0,[],"炖","","https://caroleasylife.blogspot.com/2016/11/blog-post_10.html"],
-["沙茶烤豆腐",null,"","烤","豆腐 芝麻","","","","Carol 自在生活","咸鲜",1,[],"烤","","https://caroleasylife.blogspot.com/2025/10/blog-post_31.html"],
-["牛肉馅饼",null,"","","牛肉 肉馅 肉末 洋葱 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2009/10/pan-fried-buns-with-minced-beef.html"],
-["南瓜番薯希腊芝士批",null,"","","南瓜 洋葱","","","","简易食谱","咸鲜",1,[],"","","https://www.christinesrecipes.com/2010/10/pumpkin-sweet-potato-feta-pie.html"],
-["香菇蒸鸡饭",null,"","蒸","香菇 鸡翅 鸡腿 玉米","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2010/02/steamed-chicken-shiitake-mushroom-rice.html"],
-["韩式泡菜奶酪煎饼",null,"","煎","泡菜 韭菜 洋葱 鸡蛋 面粉 玉米","","","","Carol 自在生活","香辣",1,[],"煎","","https://caroleasylife.blogspot.com/2023/11/blog-post.html"],
-["萝卜鲜肉馅饼",null,"","","鲜肉 萝卜 肉馅 面粉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2018/12/blog-post_10.html"],
-["韩式纯素辣白菜",null,"","","白菜 萝卜 苹果 糯米 米粉","","","","Carol 自在生活","香辣",1,[],"","","https://caroleasylife.blogspot.com/2022/10/blog-post_26.html"],
-["番茄肉丝烩饭",null,"","烩","番茄 肉丝","","","","Carol 自在生活","咸鲜",0,[],"烩","","https://caroleasylife.blogspot.com/2017/03/blog-post_29.html"],
-["包菜沙拉",null,"","","包菜 萝卜 洋葱","","","","Carol 自在生活","咸鲜",1,[],"","","https://caroleasylife.blogspot.com/2015/10/blog-post_6.html"],
-["糙米炖鸡",null,"","炖","糙米 鸡腿 鸡肉 米饭","","","","Carol 自在生活","咸鲜",0,[],"炖","","https://caroleasylife.blogspot.com/2017/12/blog-post_12.html"],
-["韩式煎西葫芦饼",null,"","煎","西葫芦 面粉 鸡蛋 芝麻","","","","Carol 自在生活","咸鲜",1,[],"煎","","https://caroleasylife.blogspot.com/2022/12/blog-post.html"],
-["韭菜鸡蛋饺子",null,"","","鸡蛋 韭菜 虾米","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2019/12/blog-post_28.html"],
-["芥菜烩蛋饺",null,"","烩","芥菜 菜心","","","","Carol 自在生活","咸鲜",0,[],"烩","","https://caroleasylife.blogspot.com/2012/01/blog-post_21.html"],
-["鸡翅煎饺",null,"","煎","鸡翅","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2019/03/chicken-wings-dumplings.html"],
-["梅干菜鲜肉馅饼",null,"","","鲜肉 肉馅 面粉","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/08/blog-post_16.html"],
-["火腿通粉",null,"","","火腿 青豆 玉米","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2010/12/macaroni-soup-with-ham.html"],
-["鲜虾馄饨",null,"","","鲜虾 绞肉 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2020/06/blog-post_28.html"],
-["鲜虾葱肉煎饺",null,"","煎","鲜虾 绞肉 鸡蛋 饺子皮","","","","Carol 自在生活","咸鲜",0,[],"煎","","https://caroleasylife.blogspot.com/2022/11/blog-post_28.html"],
-["空心菜梗炒嫩滑鸡肉片",null,"","炒","鸡肉 肉片 鸡胸","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/10/blog-post_9.html"],
-["三文鱼青瓜卷配酱油汁",null,"","","三文鱼 番茄","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2011/11/soy-sauce-salmon-rolls.html"],
-["土豆金枪鱼沙拉",null,"","","金枪鱼 土豆 鲔 萝卜 鸡蛋 黄瓜 洋葱","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2018/09/blog-post_30.html"],
-["洋葱金枪鱼黄瓜沙拉",null,"","","金枪鱼 黄瓜 洋葱 鲔 芝麻","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2011/07/blog-post_6.html"],
-["虾米焖芋头",null,"","焖","虾米 芋头","","","","Carol 自在生活","咸鲜",0,[],"焖","","https://caroleasylife.blogspot.com/2026/05/blog-post_22.html"],
-["金枪鱼拌苦瓜",null,"","拌","金枪鱼 鲔 苦瓜","","","","Carol 自在生活","咸鲜",0,[],"拌","","https://caroleasylife.blogspot.com/2010/08/blog-post_12.html"],
-["味噌蚝菇猪肉片",null,"","","猪肉 肉片 洋葱 青椒","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2017/08/miso-mushroom-pork.html"],
-["椰奶芋头排骨煲",null,"","煲","排骨 芋头","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2011/01/blog-post_12.html"],
-["八宝菠菜",null,"","","菠菜 玉米 芝麻 红枣","","","","Carol 自在生活","咸鲜",1,[],"","358546","https://caroleasylife.blogspot.com/2023/01/blog-post_27.html"],
-["罗马花菜炒培根",null,"","炒","花菜 培根","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2015/03/blog-post_19.html"],
-["奶油洋葱猪肉卷",null,"","","猪肉 奶油 洋葱","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2010/12/%E5%BF%8C%E5%BB%89%E6%B4%8B%E8%94%A5%E8%B1%AC%E8%82%89%E5%8D%B7%E7%94%A8%E9%87%91%E5%AF%B6%E6%B9%AF%E5%87%BA%E5%A5%BD%E8%8F%9C-pork-rolls-with-creamy.html"],
-["胡萝卜蟹肉棒沙拉",null,"","","蟹肉 胡萝卜","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2021/02/blog-post_19.html"],
-["韩式蛤蜊豆腐煲",null,"","煲","蛤蜊 豆腐 猪肉 肉片 泡菜 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"煲","","https://caroleasylife.blogspot.com/2018/01/blog-post_9.html"],
-["虾胶蒸酿豆腐",null,"","蒸","虾 豆腐 玉米","","","","简易食谱","咸鲜",0,[],"蒸","","https://www.christinesrecipes.com/2008/10/qsteamed-to-fu-with-minced-shrimp.html"],
-["大蒜奶油烤三文鱼头",null,"","烤","奶油 三文鱼 大蒜","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2007/12/blog-post_12.html"],
-["蟹味棒生菜沙拉",null,"","","蟹 生菜 包菜 黄瓜","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2023/04/blog-post_10.html"],
-["百里香大蒜烤全鸡",null,"","烤","大蒜 鸡 萝卜 洋葱 甜椒","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2009/12/blog-post_23.html"],
-["大头菜牛奶鸡肉煮",null,"","煮","大头菜 鸡肉 牛奶 鸡腿 萝卜 西兰花 面粉","","","","Carol 自在生活","咸鲜",0,[],"煮","","https://caroleasylife.blogspot.com/2014/11/blog-post_16.html"],
-["韩式泡菜炒猪肉",null,"","炒","猪肉 泡菜 洋葱 韭菜 五花肉 肉片","","","","Carol 自在生活","香辣",0,[],"炒","","https://caroleasylife.blogspot.com/2018/08/blog-post_22.html"],
-["韩式泡菜牛肉锅",null,"","","泡菜 牛肉 肉片 白菜 西葫芦 豆腐 金针菇","","","","Carol 自在生活","香辣",0,[],"","","https://caroleasylife.blogspot.com/2022/06/blog-post_4.html"],
-["咖喱番茄鱼",null,"","","番茄 鱼 洋葱 茄子","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2012/09/fish-tomato-curry.html"],
-["串烧虾仁苹果醋汁",null,"","烧","虾仁 苹果","","","","简易食谱","咸鲜",0,[],"烧","","https://www.christinesrecipes.com/2017/05/prawn-skewers-with-apple-cider.html"],
-["肉末烧芋头",null,"","烧","肉末 芋头","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2015/01/blog-post_13.html"],
-["芦笋炒鲜干贝",null,"","炒","干贝 芦笋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2019/04/blog-post_3.html"],
-["咖喱粉丝虾碌煲",null,"","煲","粉丝 虾 白菜 洋葱","","","","简易食谱","咸鲜",0,[],"煲","","https://www.christinesrecipes.com/2008/12/curry-prawns-with-vermicelli-hot-pot.html"],
-["酪梨金枪鱼沙拉",null,"","","金枪鱼 鲔 洋葱","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2016/09/blog-post_30.html"],
-["咖喱番茄鸡",null,"","","番茄 洋葱 鸡腿","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2012/10/curry-chicken-and-tomato.html"],
-["咖喱番茄虾",null,"","","番茄 虾","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2016/06/prawn-and-tomato-curry.html"],
-["芋头焖排骨",null,"","焖","排骨 芋头 玉米","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2015/10/braised-pork-ribs-taro.html"],
-["沙爹牛肉粉丝煲",null,"","煲","粉丝 牛肉 肉片 洋葱 花生 青椒 玉米","","","","简易食谱","咸鲜",0,[],"煲","","https://www.christinesrecipes.com/2016/05/satay-beef-vermicelli-noodles.html"],
-["鲜蔬烤鲈鱼",null,"","烤","鲈鱼 番茄 甜椒","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2010/06/blog-post_8.html"],
-["咖喱萝卜鱼蛋",null,"","","萝卜 鱼","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2015/07/curry-fish-balls-radish.html"],
-["椰奶芋头烧鸡",null,"","烧","芋头 鸡腿 鸡肉","","","","Carol 自在生活","咸鲜",0,[],"烧","","https://caroleasylife.blogspot.com/2016/07/blog-post_8.html"],
-["青花笋炒肉片",null,"","炒","笋 肉片","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2011/03/blog-post_3.html"],
-["盐柠檬奶油烤鱼",null,"","烤","奶油 鱼 鲷 洋葱 甜椒","","","","Carol 自在生活","咸鲜",0,[],"烤","","https://caroleasylife.blogspot.com/2015/07/blog-post_15.html"],
-["葱油豆豉蒸金钱鱼",null,"","蒸","金钱鱼","","","","Carol 自在生活","咸鲜",0,[],"蒸","","https://caroleasylife.blogspot.com/2015/09/blog-post_3.html"],
-["盐煎松阪猪佐芝麻酱",null,"","煎","芝麻 西葫芦","","","","Carol 自在生活","咸鲜",0,[],"煎","","https://caroleasylife.blogspot.com/2019/05/blog-post_22.html"],
-["韩式萝卜焖牛肋骨",null,"","焖","牛肋骨 萝卜","","","","简易食谱","咸鲜",0,[],"焖","","https://www.christinesrecipes.com/2015/01/korean-braised-beef-short-ribs.html"],
-["韩式辣椒鸡丁",null,"","","鸡丁 鸡腿 鸡胸 洋葱 黄瓜 芝麻 玉米","","","","简易食谱","香辣",0,[],"","","https://www.christinesrecipes.com/2014/09/korean-chilli-chicken-stir-fry.html"],
-["土豆火腿沙拉",null,"","","土豆 火腿 黄瓜 萝卜 鸡蛋","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2023/05/blog-post_18.html"],
-["茭白炒花枝卷",null,"","炒","茭白 笋","","","","Carol 自在生活","咸鲜",0,[],"炒","","https://caroleasylife.blogspot.com/2018/06/blog-post_8.html"],
-["鲜蚵丝瓜",null,"","","丝瓜","","","","Carol 自在生活","咸鲜",0,[],"","","https://caroleasylife.blogspot.com/2011/06/blog-post_9.html"],
-["虾仁芋头饭",null,"","","虾仁 芋头 青豆","","","","简易食谱","咸鲜",0,[],"","","https://www.christinesrecipes.com/2014/02/prawns-taro-rice.html"],
-["蕉叶糯米红豆粽",null,"","","红豆 糯米 米饭","","","","Carol 自在生活","清甜",3,[],"","","https://caroleasylife.blogspot.com/2026/06/blog-post_18.html"],
-["竹笋豆皮炊饭",null,"","","竹笋 豆皮 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2014/04/blog-post_20.html"],
-["文蛤蒸蛋",null,"","蒸","文蛤 鸡蛋","","","","Carol 自在生活","清淡",0,[],"蒸","426607","https://caroleasylife.blogspot.com/2011/06/blog-post_5935.html"],
-["芋头米粉",null,"","","米粉 芋头 肉丝","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2010/10/blog-post_17.html"],
-["鸡丝蘑菇汁意大利粉",null,"","","意大利粉 鸡丝 蘑菇 洋葱 鸡腿 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2008/12/pasta-with-creamy-chicken-mushroom.html"],
-["芋头炒米粉",null,"","炒","米粉 芋头 肉丝 香菇 虾米","","","","Carol 自在生活","咸鲜",3,[],"炒","","https://caroleasylife.blogspot.com/2019/01/blog-post_2.html"],
-["南瓜虾仁意大利饭",null,"","","虾仁 南瓜 洋葱 韭菜 米饭","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2015/11/pumpkin-prawn-risotto.html"],
-["韩式南瓜糯米粥",null,"","","南瓜 糯米 芝麻","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2019/05/blog-post_12.html"],
-["芋头葱煎饼",null,"","煎","芋头 面粉","","","","Carol 自在生活","咸鲜",3,[],"煎","","https://caroleasylife.blogspot.com/2009/09/blog-post_5374.html"],
-["鸡肉蔬菜炊饭",null,"","","鸡肉 鸡胸 莲藕 萝卜 竹笋 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2015/06/blog-post_39.html"],
-["烤鸭卷饼",null,"","烤","鸭 面粉","","","","Carol 自在生活","咸鲜",3,[],"烤","","https://caroleasylife.blogspot.com/2024/05/blog-post_14.html"],
-["萝卜炊饭",null,"","","萝卜 香菇 虾米","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2011/02/blog-post_7731.html"],
-["毛豆炊饭",null,"","","毛豆 米饭","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2011/04/blog-post_27.html"],
-["红酒牛肉意大利粉",null,"","","意大利粉 牛肉 洋葱 绞肉 番茄 玉米","","","","简易食谱","咸鲜",3,[],"","","https://www.christinesrecipes.com/2008/12/spaghetti-bolognese.html"],
-["韩式奶酪泡菜饭",null,"","","泡菜 洋葱 鸡蛋 米饭","","","","Carol 自在生活","香辣",3,[],"","","https://caroleasylife.blogspot.com/2021/05/blog-post_3.html"],
-["奶酪红薯饼",null,"","","红薯 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2021/10/blog-post_24.html"],
-["黑芝麻豆浆馒头",null,"","","豆浆 芝麻 面粉","","","","Carol 自在生活","咸鲜",3,[],"","","https://caroleasylife.blogspot.com/2024/04/blog-post_26.html"],
-["韩式茄子焖饭",null,"","焖","茄子 韭菜 芝麻 绞肉 米饭","","","","Carol 自在生活","咸鲜",3,[],"焖","","https://caroleasylife.blogspot.com/2022/05/blog-post_15.html"],
-["韩式炒粉丝",null,"","炒","粉丝 鸡蛋 牛肉 香菇 萝卜 青椒 芝麻 玉米","","","","简易食谱","咸鲜",3,[],"炒","","https://www.christinesrecipes.com/2014/07/korean-stir-fried-noodles.html"]
+["凉拌鸡丝", null, "", "拌", "鸡胸肉 干辣椒 葱 花椒 香叶 姜 料酒 八角 桂皮 胡萝卜 黄瓜 香菜 生抽 蚝油 白糖 芝麻油 花椒油 辣椒油 白芝麻", "", "鸡胸肉冷水下锅，加姜和料酒煮开，撇掉浮沫。|转中火煮到中心熟透，捞出稍凉后顺纹撕成丝。|黄瓜、胡萝卜切丝，和鸡丝一起装盘。|生抽、辣椒油和芝麻油拌成汁，淋上拌匀，撒葱花和熟芝麻。", "", "美食天下", "不限", 0, ["鸡胸肉", "姜", "葱", "料酒", "黄瓜", "胡萝卜", "生抽", "辣椒油", "芝麻油", "白芝麻"], "拌"],
+["青菜烧豆腐", null, "", "烧", "青菜 豆腐 油 盐 料酒 生抽", "", "青菜切段，菜梗和菜叶分开，豆腐切小块擦干。|少油把豆腐煎到两面金黄后盛出。|余油先炒菜梗，再放菜叶和豆腐，加少许水烧到菜梗变软，撒盐翻匀。", "", "美食天下", "不限", 1, ["青菜", "豆腐", "油", "盐"], "烧"],
+["羊肉汤", null, "", "煮", "羊肉 胡萝卜 盐 葱 姜片 料酒", "", "羊肉切薄块，和葱段、料酒一起冷水下锅。|水开后焯两分钟，捞出冲掉浮沫，沥干。|热油把羊肉炒到微黄，冲入开水，大火煮约五分钟。|加白胡椒和盐，再煮五分钟，肉熟软后盛出。", "", "美食天下", "不限", 2, ["羊肉", "葱", "料酒", "白胡椒粉", "盐", "油"], "煮"],
+["救心菜包子", null, "", "家常菜", "救心菜 韭菜 盐 酱油 猪肉 食用油 面粉", "", "面粉加温水揉成光滑面团，盖好松弛20分钟。|救心菜用沸水焯过，过凉挤干，和韭菜分别切碎。|猪肉剁馅，加两种菜、盐、酱油和油拌匀。|面团分小块擀圆，包馅捏紧收口，排进蒸笼。|凉水上锅，上汽后蒸约8分钟，小包子的肉馅完全熟透再出锅。", "", "美食天下", "不限", 3, ["面粉", "救心菜", "韭菜", "猪肉", "盐", "酱油", "油"], ""],
+["千张结腊鸭腿煮青菜", null, "", "煮", "腊鸭腿 千张结 青菜 盐 味精", "", "腊鸭腿剁成块，青菜切段。|鸭腿和千张结加水煮开，先煮6分钟。|放入青菜煮到菜梗变软、鸭肉熟透，尝过咸淡再补盐。", "", "美食天下", "不限", 0, ["腊鸭腿", "千张结", "青菜", "盐"], "煮"],
+["菠菜炒鸡蛋", null, "", "炒", "菠菜梗 鸡蛋 食用油 盐 姜末", "", "菠菜洗净焯水，捞出挤干切段，鸡蛋打散。|油热后倒蛋液，中火煎凝固，划成大块盛起。|锅内补少量油，大火快炒菠菜，倒回鸡蛋，撒盐炒匀。", "", "美食天下", "不限", 1, ["菠菜", "鸡蛋", "盐", "油"], "炒"],
+["鸡蛋羹", null, "", "煮", "鸡蛋 玉米油 盐 水 海鲜酱油", "", "鸡蛋加少许盐打匀，兑入蛋液体积1至1.5倍的温水。|过筛倒入浅碗，撇去泡沫，盖个小盘。|水开后中小火蒸约10分钟，中心凝固后淋生抽和芝麻油。", "", "美食天下", "不限", 1, ["鸡蛋", "盐", "温水", "生抽", "芝麻油"], "煮"],
+["南瓜奶酪芙蓉面疙瘩", null, "", "家常菜", "南瓜 中筋面粉 鸡蛋 奶酪 藕粉 秋葵", "", "南瓜50克蒸熟压泥，加水调成汤底，切好秋葵和奶酪。|鸡蛋与20克面粉搅成能流动的面糊，另用凉水调开5克藕粉。|烧开南瓜汤，把面糊拉成细线缓缓淋入，轻轻拨散。|面疙瘩浮起时放秋葵和奶酪，用藕粉水勾薄芡，再煮约1分钟至熟。", "", "美食天下", "不限", 3, ["南瓜", "中筋面粉", "鸡蛋", "奶酪", "藕粉", "秋葵"], ""],
+["烤鳞鲫鱼", null, "", "烤", "鳞鲫鱼 蜜汁料 葱 姜", "", "鱼收拾干净，两面斜划几刀，擦干表面。|蜜汁料加少量水调开，抹匀鱼身，鱼腹塞葱姜。|冷藏腌半小时以上，中途翻面一次。|烤盘铺锡纸，放鱼烤至表皮上色，鱼背最厚处熟透、能轻松剥离鱼骨。", "", "美食天下", "不限", 0, ["鳞鲫鱼", "蜜汁烤料", "葱", "姜"], "烤"],
+["辣味凉拌金针菇", null, "", "拌", "金针菇 油炸辣子 指天椒 蒜 葱 香菜 生抽 香醋 盐 鸡精 芝麻油", "", "金针菇切去老根，撕小束，葱蒜和小米椒切碎。|沸水下金针菇，煮熟后捞出，沥干晾凉。|用生抽、香醋、辣椒油和香油调汁，拌入葱蒜和辣椒。|料汁浇在金针菇上，撒香菜拌匀。", "", "美食天下", "香辣", 1, ["金针菇", "辣椒油", "小米椒", "蒜", "葱", "香菜", "生抽", "香醋", "盐", "香油"], "拌"],
+["番茄牛肉汤", null, "", "煮", "番茄 牛腩", "", "牛腩用沸水焯6至7分钟，捞出稍凉后切块，番茄切大块。|另烧一锅水，放牛腩、姜片和八角，中火煮开。|盖好转小火炖约90分钟，汤少就补热水。|加入番茄和盐，再小火炖30至50分钟，牛腩软烂就能盛出。", "", "Carol 自在生活", "咸鲜", 2, ["牛腩", "番茄", "姜", "八角", "盐"], "煮"],
+["口袋面包", null, "", "家常菜", "吐司片 鸡蛋 橄榄菜 食用油 桃子 石榴籽 番茄酱", "", "面粉加酵母和水揉成光滑面团，盖好发至手指按下不立即回弹。|分成四份擀成均匀薄饼，烤盘随烤箱一起预热到230℃。|饼放上热烤盘，烤到中间鼓起再烤一两分钟。|取出稍凉后对切，打开夹层，塞入生菜、煎蛋和熟火腿。", "", "美食天下", "不限", 3, ["面粉", "酵母", "水", "生菜", "鸡蛋", "火腿"], ""],
+["清蒸鲈鱼", null, "", "清蒸", "鲈鱼 葱白 姜 蒸鱼豉油 料酒 盐 油", "", "鲈鱼去鳃和内脏，洗净擦干，划刀后抹盐和料酒，腌约10分钟。|盘底垫葱姜，摆上鱼，水沸后大火蒸约8至10分钟，按鱼厚度蒸透。|倒掉盘里腥水，换上鲜葱丝，淋豉油，浇热油激香。", "", "美食天下", "清淡", 0, ["鲈鱼", "葱", "姜", "蒸鱼豉油", "料酒", "盐", "油"], "清蒸"],
+["青椒炒鸡腿肉", null, "", "炒", "青尖椒 鸡小腿 姜 蒜 豆豉 盐 鸡精 胡椒粉 生粉 生抽", "", "鸡腿去骨切丁，用生抽、胡椒和淀粉抓匀，青椒切块。|热油炒香姜蒜和豆豉，倒入鸡丁大火拨散。|鸡肉变色后下青椒，翻炒到鸡肉熟透、椒块仍脆，酌量加盐。", "", "美食天下", "不限", 0, ["青尖椒", "鸡腿", "姜", "蒜", "豆豉", "盐", "胡椒粉", "淀粉", "生抽"], "炒"],
+["丝瓜鸡蛋汤", null, "", "煮", "鸡蛋 丝瓜", "", "蒜切片。丝瓜去皮切块。锅中倒2至3大匙油，油热打入2个鸡蛋。|中火煎成荷包蛋，捣成小块。加蒜片翻炒1分钟。|加丝瓜，中火翻炒1至2分钟。加水调味后煮开。|加盖，中火煮8至10分钟至丝瓜软。出锅前撒上葱花，淋上少许香油。", "", "Carol 自在生活", "咸鲜", 2, ["丝瓜1条", "鸡蛋2个", "蒜2-3瓣", "葱1/2支", "水800毫升", "【调味料】", "盐1/2茶匙", "白胡椒粉", "香油"], "煮"],
+["三明治早餐", null, "", "家常菜", "鸡蛋 切片面包 火腿 橄榄菜 食用油", "", "黄瓜切丝，拌少量沙拉酱。|少油煎熟鸡蛋和培根，吸去多余油脂。|吐司夹入黄瓜、鸡蛋和培根，压紧后从中间切开。", "", "美食天下", "不限", 3, ["吐司", "培根", "鸡蛋", "黄瓜", "沙拉酱"], ""],
+["油焖大虾", null, "", "油焖", "大虾 蒜 番茄酱 酱油 香葱", "", "剪去虾须和虾脚，开背挑虾线，擦干水分。|小火用花椒和葱姜熬香油，滤出香料，放入大虾煎至两面变色。|轻压虾头出虾油，撒姜末，烹黄酒，加少量水、盐和冰糖。|盖锅焖至虾肉熟透，开盖收汁，让虾身裹匀汤汁。", "", "美食天下", "不限", 0, ["大虾", "姜", "葱", "花椒", "黄酒", "盐", "冰糖", "油"], "油焖"],
+["烤鸭腿", null, "", "烤", "鸭边腿 葱 姜 蒜 料酒 生抽 黄豆酱油 蚝油 糖 蒜蓉甜辣酱 迷迭香 柠檬汁 花椒粉 蜂蜜 白醋", "", "鸭腿厚处划刀，用少量水调开烤肉料，均匀揉入鸭腿。|烤架下垫接油盘，烤箱预热230℃，中层先烤20分钟。|刷辣酱烤10分钟，翻面再烤约20分钟。|两面薄刷麦芽糖，调至250℃短烤上色，留意防焦。确认近骨肉熟透再撒孜然。", "", "美食天下", "不限", 0, ["鸭腿", "烤肉料", "甜辣酱", "麦芽糖", "孜然"], "烤"],
+["芦笋浓汤", null, "", "煮", "芦笋 洋葱", "", "南瓜500克去皮切块，洋葱切细丁。|黄油融化后中小火炒洋葱约10分钟，炒软但别焦。|加600毫升鸡汤煮开，放南瓜，小火煮约30分钟至软。|放凉后打成泥，倒回锅中，拌入300毫升热牛奶，加盐和胡椒调味，温热即可。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜", "洋葱", "鸡汤", "黄油", "牛奶", "盐", "黑胡椒"], "煮"],
+["紫薯糯米饼", null, "", "", "紫薯 糯米 牛奶 米粉 面粉 芝麻", "", "紫薯去皮切片，大火蒸15至20分钟，压泥后拌牛奶和糖，放凉分6份。|100克糯米粉、20克中筋粉加酵母、糖和约85克水揉成团，发至两倍大。|排气，分成6份，擀圆包入紫薯泥，捏紧收口。|饼坯沾水蘸芝麻，压扁，芝麻面先入锅。|中火盖锅干烙3至4分钟，翻面烙至饼鼓起、两面金黄。", "", "Carol 自在生活", "清甜", 3, ["紫薯", "牛奶", "糖", "糯米粉", "中筋面粉", "干酵母", "熟白芝麻"], ""],
+["玉米豌豆炒虾仁", null, "", "炒", "虾仁 豌豆 玉米粒 姜丝 淀粉 油 盐 料酒", "", "虾仁擦干，加盐、料酒和淀粉拌匀，腌10分钟。|玉米、豌豆用沸水焯熟，沥干。|热油爆香姜丝，倒入虾仁炒变色。|放回玉米和豌豆，加盐调味，炒至虾仁熟透。", "", "美食天下", "不限", 0, ["虾仁", "玉米粒", "豌豆", "姜", "盐", "料酒", "淀粉", "油"], "炒"],
+["浇汁豆腐", null, "", "家常菜", "豆腐 青线椒 红辣椒 香菜 葱 生抽 老抽 米醋 豆瓣酱 白糖 油", "", "豆腐切约1厘米厚的片，热水烫一下，沥干。|少油小火煎豆腐，两面煎黄。|酱油、花椒粉、少量糖和水调成汁，沿锅边淋入。|轻翻豆腐让两面吸汁，撒辣椒面和葱花。", "", "美食天下", "不限", 1, ["豆腐", "葱", "酱油", "花椒粉", "糖", "辣椒面", "油"], ""],
+["山药排骨汤", null, "", "煮", "排骨 山药", "", "用部分葱姜给排骨焯水，变色后捞出。|另加开水没过排骨，放剩下的葱姜和米酒，小火炖40至60分钟。|山药去皮切大块，连盐一起入汤煮7至8分钟。|下枸杞再煮3至4分钟，山药软了即可。", "", "Carol 自在生活", "咸鲜", 2, ["山药", "排骨", "葱", "姜", "枸杞", "米酒", "盐"], "煮"],
+["榨菜肉丝面", null, "", "", "榨菜 肉丝 鸡蛋 面条", "", "肉丝用酱油、米酒、淀粉和少量蛋清拌匀，腌30分钟。|榨菜洗净切丝。热油把肉丝炒到变色，先盛出。|爆香辣椒和蒜片，下榨菜、葱段，加少量糖，肉丝回锅炒熟。|面条另煮至熟，捞入碗中，浇热高汤，铺上炒好的榨菜肉丝。", "", "Carol 自在生活", "咸鲜", 3, ["榨菜", "猪肉丝", "面条", "高汤", "葱", "蒜", "红辣椒", "酱油", "米酒", "淀粉", "蛋清", "糖"], ""],
+["干锅花菜", null, "", "家常菜", "五花肉 有机花菜 青蒜", "", "花菜拆小朵，沸水焯1分钟，过凉沥干。|五花肉切薄片，青蒜和辣椒切段，蒜拍扁。|热锅炒香蒜，放五花肉中火煸到出油。|下辣椒和花菜，大火翻炒，加生抽调味，肉熟透后撒青蒜炒香。", "", "美食天下", "不限", 0, ["花菜", "五花肉", "蒜", "辣椒", "青蒜", "生抽", "油"], ""],
+["口水鸡", null, "", "家常菜", "三黄鸡 盐 生抽 白糖 红油 花椒油 白胡椒粉 芝麻油 葱 小米椒 熟芝麻 熟花生碎 冰水 姜 蒜", "", "鸡肉加葱姜、花椒和清水煮开，转中小火煮约20分钟至中心熟透。|捞出放进备好的冰水中降温，沥干切块装盘。|小火炒香花生，晾凉压碎，切好葱蒜。|生抽、辣椒油、香油和糖拌成汁，加入葱蒜，淋鸡块后撒花生。", "", "美食天下", "不限", 0, ["鸡肉", "葱", "姜", "花椒", "花生", "蒜", "生抽", "辣椒油", "香油", "糖"], ""],
+["南瓜汤", null, "", "煮", "南瓜 洋葱", "", "南瓜去皮，切丁，约5厘米大小。|放25克黄油在大热锅中，以中小火把洋葱花炒约十分钟或至变软。|加鸡汤煮开后，加南瓜粒，转小火煮材料，全部软烂。|晾凉后，用一搅拌器打匀，加煲内，加热奶，香料，盐和胡椒粉，试味直到觉得合味为止。|可以上盘的时候。", "", "简易食谱", "咸鲜", 2, ["南瓜500克", "白洋葱1个", "鸡汤600毫升", "黄油25克", "热奶300毫升", "杂香料", "盐", "胡椒粉"], "煮"],
+["皮蛋瘦肉粥", null, "", "", "瘦肉 皮蛋 大米", "", "瘦肉切小丁，用米酒和少量盐腌30分钟。|250克米洗净，加约2.5升水，放姜片、米酒、白胡椒、盐和肉丁。|小火熬约1小时至米粒开花，期间搅动防粘底。|放切丁的皮蛋和姜丝，再煮5至6分钟，撒上葱花和油条碎。", "", "Carol 自在生活", "咸鲜", 3, ["白米", "瘦猪肉", "皮蛋", "姜", "米酒", "盐", "白胡椒", "葱", "油条"], ""],
+["豆豉鱼小白菜", null, "", "家常菜", "小白菜 豆豉鱼 大蒜 植物油", "", "小白菜洗净沥干，切段，豆豉鱼拆成小块，蒜切末。|锅内放少许油，炒香蒜末，再倒小白菜翻炒。|菜叶变软时加鱼块和少量豆豉，炒熟后尝味出锅。", "", "美食天下", "不限", 0, ["小白菜", "罐头豆豉鱼", "蒜", "油"], ""],
+["酱牛肉", null, "", "家常菜", "金钱腱 八角 桂皮 草果 酱青 老抽 冰糖 丁香 小茴香 花椒 姜片 葱段 大蒜", "", "牛腱泡去血水，表面扎小孔，加料酒、花椒和姜冷藏腌4至6小时。|切大块后冷水下锅，煮沸撇沫，焯3分钟后温水冲净。|换水没过肉，加入葱姜、酱油、冰糖和香料，煮开转小火卤到能用筷子穿透。|牛肉在卤汁中浸入味，及时冷藏，吃时逆纹切薄片。", "", "美食天下", "不限", 0, ["牛腱", "姜", "葱", "酱油", "料酒", "八角", "桂皮", "花椒", "冰糖"], ""],
+["胡椒猪肚鸡汤", null, "", "煮", "猪肚 鸡肉 红枣", "", "熟猪肚去掉多余油脂，切成条，姜切片，葱打结。|锅中加2升水，放猪肚、姜葱、白胡椒和米酒，煮开后中火炖约1小时。|放入春鸡，加少许米酒和盐，再次煮开后转中小火盖锅炖约1小时。|确认鸡肉熟透，放入红枣和枸杞，再小火煮10分钟。", "", "Carol 自在生活", "咸鲜", 2, ["熟猪肚", "春鸡", "姜", "葱", "白胡椒粒", "红枣", "枸杞", "米酒", "盐"], "煮"],
+["排骨焖饭", null, "", "焖", "排骨 米饭", "", "排骨用米酒和酱油腌30分钟，大米洗净沥干。|油热炒香姜片、辣椒和蒜，下排骨炒两三分钟至微黄。|放蔬菜丁和米炒匀，加水、酱油、蚝油、盐和胡椒煮开。|转入电饭锅，按正常煮饭程序煮熟，翻松后再焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["排骨", "大米", "蔬菜丁", "姜", "辣椒", "蒜", "米酒", "酱油", "蚝油", "盐", "白胡椒"], "焖"],
+["青椒炒鱿鱼", null, "", "炒", "青椒 鱿鱼", "", "青椒洗净切半，去蒂头及籽，切菱形。红辣椒切小段，蒜切片。|锅中倒约2大匙油，油热下红辣椒、蒜片、姜片，中火翻炒1至2分钟。|加青椒，中火翻炒1至2分钟。加发泡刻花鱿鱼，大火翻炒1分钟。|加调料，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["发泡刻花鱿鱼250克", "青椒2个", "红辣椒1支", "蒜3-4瓣", "姜2片", "【调味料】", "米酒1大匙", "盐1/2茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["番茄炒包菜", null, "", "炒", "包菜 番茄", "", "番茄洗净切块，包菜洗净用手撕成小块，蒜瓣切片。|锅里放入2大匙油，蒜片炒香。|番茄下锅，中小火翻炒3至4分钟至番茄软。包菜加入拌匀。|加盖略焖2至3分钟让包菜变软，开盖续炒1分钟。加调料炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["番茄1颗", "包菜200克", "蒜瓣2个", "【调味料】", "酱油1/2茶匙", "盐1/4茶匙", "糖1/4茶匙"], "炒"],
+["丝瓜丸子汤", null, "", "煮", "丝瓜 虾米 绞肉", "", "葱切小段，姜切末，虾米切末。猪肉末反复剁细至有黏性产生。|猪肉末加入米酒、酱油、盐、淀粉拌匀。加葱，姜末及虾米末拌匀。|抓少许肉馅在手中，从虎口处挤出球型。|用汤匙将球状肉馅括下。加煮开的1200毫升热水中。|依次将肉馅做完，加盖焖5至6分钟至肉丸熟。|加盐、白胡椒粉、香油调味。加煮开的丸子汤中。加盖焖3分钟至丝瓜熟。出锅前淋上香油。", "", "Carol 自在生活", "咸鲜", 2, ["葱1支", "姜2片", "虾米1大匙", "猪肉末180克", "丝瓜1/2条", "水1200毫升", "【调味料】", "米酒1大匙", "酱油1/2大匙", "盐1/4茶匙", "淀粉1/2大匙", "盐2/3茶匙", "白胡椒粉1/8茶匙", "香油1/2茶匙"], "煮"],
+["南瓜馒头", null, "", "", "南瓜 面粉", "", "300克面粉、180克南瓜泥和100克老面加奶粉、酵母、糖和盐揉匀。|揉8至10分钟至光滑，盖好发酵约1.5至2小时。|按压排气，分块揉圆，放蒸笼里再醒至蓬松。|中火蒸15分钟，关火后焖几分钟再打开锅盖。", "", "Carol 自在生活", "咸鲜", 3, ["南瓜泥", "中筋面粉", "老面", "奶粉", "酵母", "糖", "盐"], ""],
+["肉末蒸鸡蛋", null, "", "蒸", "鸡蛋 肉末", "", "猪肉末剁到发黏，加葱姜、少量水、生抽、米酒、盐和白胡椒拌匀。|加淀粉拌好，腌10分钟，放进宽碗抹平。|用勺背压出小窝，每个窝打入一枚鸡蛋。|大火蒸18至20分钟，肉和蛋熟透后撒葱花，淋少许香油和生抽。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末", "鸡蛋", "葱", "姜", "生抽", "米酒", "盐", "白胡椒", "淀粉", "香油"], "蒸"],
+["凉拌酸辣海带丝", null, "", "凉拌", "海带 萝卜 芝麻", "", "海带丝剪成段。烧开水，水中加1大匙白醋，加海带丝煮8至10分钟捞出沥干。|胡萝卜切细丝、香菜洗净切小段。葱切葱花、蒜剁碎、辣椒切小段。|葱、蒜、辣椒及熟白芝麻放入耐热容器中。液体植物油小火烧热。加调料拌匀。|胡萝卜、香菜、海带丝放入盆中，加调料拌匀。|冷藏3至4小时入味。", "", "Carol 自在生活", "香辣", 1, ["海带丝300克", "胡萝卜50克", "葱1支", "蒜4-5瓣", "香菜2棵", "辣椒2支", "熟白芝麻1大匙", "液体植物油50克", "【调味料】", "酱油2大匙", "盐1/4茶匙", "白醋2大匙", "糖1大匙"], "凉拌"],
+["丝瓜蛋花汤", null, "", "煮", "丝瓜 鸡蛋", "", "丝瓜去皮对切，切约1厘米片状。蒜切片，鸡蛋打散。|锅里放1/2大匙油，油热下蒜片炒香。下丝瓜炒匀。下高汤及调料煮开。|加盖转成小火再煮5至6分钟至丝瓜软。打散的蛋液淋入拌匀成蛋花，煮1分钟。", "", "Carol 自在生活", "咸鲜", 2, ["丝瓜一条", "蒜2瓣", "鸡蛋2颗", "鸡骨或大骨高汤1000毫升", "【调味料】", "盐1/2茶匙", "白胡椒粉"], "煮"],
+["什锦炒米粉", null, "", "炒", "米粉 肉丝 香菇 虾米 萝卜 木耳 包菜 芹菜 豆芽 韭菜", "", "猪肉丝加上腌猪肉调料腌30分钟。干香菇泡冷水变软切条，虾米泡温水5分钟捞出。|红葱头切末，包菜切丝胡萝卜刨丝，木耳切丝，芹菜去叶切段，青蒜切段，韭菜切段。|米粉放入冷水中泡5至6分钟变软捞出沥干，用剪刀略切段。|锅中放3至4大匙油，下红葱头及虾米炒香。腌好的猪肉丝放入炒熟。|依次将胡萝卜，胡萝卜，木耳，包菜，下芹菜翻炒。高汤及调料加入煮开。下米粉翻炒5至6分钟至均匀。|青蒜，下豆芽菜及韭菜翻炒2分钟。食用前撒上一些香菜。", "", "Carol 自在生活", "咸鲜", 3, ["米粉200克", "猪肉丝200克", "干香菇4-5朵", "虾米1小把", "红葱头4-5颗", "胡萝卜1/2根", "木耳2-3片", "包菜4-5片", "芹菜3-4支", "青蒜1支", "豆芽菜1大把", "韭菜3-4支", "酱油1大匙", "米酒1大匙", "淀粉1/2大匙", "【调味料】", "高汤500毫升", "酱油2大匙", "米酒1大匙", "香油1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "糖"], "炒"],
+["蒜苔炒肉丝", null, "", "炒", "蒜苔 肉丝", "", "猪肉丝加酱油、米酒、淀粉和少量蛋清拌匀，腌30分钟。|蒜苔去老梢切段，葱切段，辣椒斜切。|热锅加油，把肉丝炒到变色先盛出，再炒香葱和辣椒。|放蒜苔，加少量水、酱油、糖、盐和白胡椒炒2至3分钟，倒回肉丝炒熟。", "", "Carol 自在生活", "咸鲜", 0, ["蒜苔", "猪肉丝", "葱", "红辣椒", "酱油", "米酒", "淀粉", "蛋清", "糖", "盐", "白胡椒", "油"], "炒"],
+["芹菜叶鸡蛋饼", null, "", "", "芹菜叶 鸡蛋 面粉", "", "芹菜叶洗净沥干。|剁碎。鸡蛋及调料加入低筋面粉中。加水搅匀。加芹菜叶拌匀。|平底锅倒2至3大匙油，油热后倒入面糊摊平。中火煎至两面呈现微上色的状况。", "", "Carol 自在生活", "咸鲜", 1, ["芹菜叶80克", "低筋面粉125克", "鸡蛋1个", "水200克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["奶油蘑菇浓汤", null, "", "煮", "奶油 蘑菇 土豆 面粉 牛奶", "", "蘑菇切片，土豆切丁煮约10分钟至软，煮土豆的水留用。|黄油小火融化，拌入面粉，分几次倒入牛奶，边倒边搅到顺滑。|加入淡奶油，兑入共500毫升鸡汤和土豆水，小火搅煮至开。|倒回土豆，放入蘑菇，加盐和黑胡椒再煮6至7分钟，撒欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["蘑菇", "土豆", "面粉", "黄油", "牛奶", "淡奶油", "鸡汤", "盐", "黑胡椒", "欧芹"], "煮"],
+["韭菜蛋饼", null, "", "", "韭菜 面粉 鸡蛋", "", "韭菜洗净，切约1厘米小段。盐及白胡椒粉加入中筋面粉中拌匀。|加鸡蛋及水搅匀。加韭菜拌匀。|平底锅倒入2大匙油，油热后倒入面糊摊平。中火煎至两面金黄盛出。", "", "Carol 自在生活", "咸鲜", 3, ["韭菜100克", "中筋面粉150克", "盐1/2茶匙", "白胡椒粉1/4茶匙", "鸡蛋2个", "水150毫升"], ""],
+["韭菜虾仁炒蛋", null, "", "炒", "虾仁 韭菜 鸡蛋", "", "虾仁加入盐、米酒、淀粉拌匀腌15分钟。|韭菜及葱切小段。鸡蛋加入盐、白胡椒粉及韭菜葱拌匀。|锅中倒1大匙油，油热下虾仁炒熟。虾仁加入韭菜蛋液中拌匀。|加1至2大匙油，油热下蛋液。中火快速翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["虾仁100克", "韭菜50克", "葱1支", "鸡蛋2个", "【调味料】", "盐1/3茶匙", "米酒1/2大匙", "淀粉1茶匙", "白胡椒粉"], "炒"],
+["芝麻菠菜", null, "", "", "芝麻 菠菜", "", "菠菜洗净切约5厘米段状。煮开一锅水，水中放1/4茶匙盐。|切段的菠菜放入焯水1分钟捞出。|加冷开水中迅速冷却捞出。用手将菠菜多余的水分挤干。|依次将调料及熟白芝麻加入拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["菠菜250克", "熟白芝麻1大匙", "【调味料】", "酱油1大匙", "香油1/2大匙", "糖1/4茶匙", "白醋1/4茶匙"], ""],
+["无油蔬菜汤", null, "", "煮", "番茄 萝卜 香菇 白菜 包菜 海带", "", "番茄切块，胡萝卜切块。|西芹切小段，新鲜香菇切条。大白菜及包菜剥小块。|水1200克煮开，加冲洗净的干香菇、姜片及胡萝卜。加盖中小火煮10分钟。|番茄、鲜香菇、西芹、大白菜及包菜放入。加调料拌匀。|加盖中小火煮15分钟至蔬菜软。干海带芽泡水2至3分钟膨胀。|海带芽下锅，中小火再煮2至3分钟。", "", "Carol 自在生活", "清淡", 2, ["番茄2个", "胡萝卜1/2条", "西芹2支", "新鲜香菇5-6朵", "大白菜2叶", "包菜2叶", "干香菇5-6朵", "干燥海带芽10克", "姜2片", "水1200克", "【调味料】", "盐1茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙"], "煮"],
+["白馒头", null, "", "", "面粉", "", "细糖及速发干酵母加入中筋面粉中。加水。材料混合成团。移至桌面，反复揉8至10分钟成一个光滑的面团。|桌上洒些中筋面粉，面团表面撒上少许中筋面粉。擀开成一片约40x40厘米的方形面皮。|紧密卷起成长条状，收口捏紧。面团用双手略揉均匀。面团头尾2端不整齐的先切下，其余平均切9份。|蒸笼底部垫防沾烤布，完成的馒头收口朝下间隔整齐放入蒸笼中。|底部锅中水微加温至手摸不烫的程度关火，蒸笼放上。盖好蒸笼盖再发40分钟至馒头膨胀至1.5倍。|直接开大火蒸12分钟再关火，静置5至6分钟再开盖。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉300克", "细糖15克", "水150克", "速发干酵母2克"], ""],
+["糖醋排骨", null, "", "糖醋", "排骨 芝麻", "", "排骨和葱姜一起下沸水焯5至6分钟，捞起冲净沥干。|锅里加油和糖，中小火炒至琥珀色，放排骨翻匀。|按黄酒、酱油、醋各1、2、3大匙调汁，倒入锅中，加水和八角烧开。|盖锅小火焖约40分钟，肉软后收汁，撒熟芝麻和葱花。", "", "Carol 自在生活", "酸甜", 0, ["猪小排", "葱", "姜", "八角", "白芝麻", "糖", "黄酒", "酱油", "镇江醋", "油"], "糖醋"],
+["椒盐豆腐", null, "", "", "豆腐 洋葱", "", "豆腐切块，在淡盐水里煮5分钟，捞出用厨房纸吸干。|混合盐、五香粉和少量糖，薄撒在豆腐两面，再拍上淀粉。|热油把豆腐各面煎黄，盛出。|炒香洋葱、蒜蓉和辣椒，豆腐回锅，加少量绍兴酒和生抽，撒余下椒盐及葱花炒匀。", "", "简易食谱", "咸鲜", 1, ["老豆腐", "淀粉", "洋葱", "蒜", "红辣椒", "绍兴酒", "生抽", "葱", "盐", "五香粉", "糖", "油"], ""],
+["田园蔬菜汤", null, "", "煮", "萝卜 洋葱 番茄 包菜 杏鲍菇 培根", "", "胡萝卜，洋葱，番茄，包菜，培根肉及杏鲍菇皆切0.5厘米丁状。|蒜切末。锅里放1大匙油，蒜末炒香。|培根丁下锅，小火翻炒3至4分钟。洋葱及胡萝卜下锅，小火炒软。|加鸡高汤煮开。下其余蔬菜丁及调料煮开。|加盖，转成小火熬煮20至25分钟蔬菜软。", "", "Carol 自在生活", "清淡", 2, ["鸡高汤1000毫升", "胡萝卜50克", "洋葱1/4颗", "番茄1颗", "包菜2片", "杏鲍菇1颗", "蒜1瓣", "培根肉2片", "月桂叶2片", "【调味料】", "盐1/2茶匙", "白胡椒粉1/4茶匙"], "煮"],
+["三文鱼饭团", null, "", "", "三文鱼 米饭", "", "三文鱼脯及盐加入热饭中拌匀。|手沾一些冷开水，捏取三文鱼饭。在手中捏紧成三角形。|装饰剪成条状的海苔片。盐加入热饭中拌匀。|手沾一些冷开水，捏取白饭捏成碗状。|加三文鱼脯，用米饭包住。剪成条状的海苔片包住饭团。", "", "Carol 自在生活", "咸鲜", 3, ["热饭4碗", "三文鱼脯100克", "盐1/4茶匙", "海苔片1片"], ""],
+["干炸丸子", null, "", "炸", "绞肉 鸡蛋 虾米", "", "猪肉末剁细一些至有黏性产生。葱切细碎葱花，姜片及虾米剁碎。|猪肉末、葱末、鸡蛋、虾米碎、淀粉及调料放入盆中同方向搅拌5至6分钟至均匀。|冷藏2至3小时。用手抓取肉馅，利用虎口挤出一个球型。|用汤匙将挤出的肉丸子舀起。|放入热锅中8.150至160℃炸至金黄，捞出沥油。|成品可以直接吃或加入火锅中享用。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末300克", "葱1支", "姜2-3片", "鸡蛋1个", "虾米15克", "淀粉1大匙", "【调味料】", "米酒1大匙", "盐3/4茶匙", "白胡椒粉1/4茶匙"], "炸"],
+["凉拌海带丝", null, "", "凉拌", "海带", "", "海带丝洗净，剪成长约10厘米段状。蒜磨泥，红辣椒切小段。|海带丝放入1公升煮开的水中，中小火煮10至15分钟至软捞出。|红辣椒及蒜泥加入海带丝中。加调料拌匀。冷藏3至4小时入味。", "", "Carol 自在生活", "清淡", 1, ["海带丝300克", "蒜3-4瓣", "红辣椒2支", "【调味料】", "盐1/4茶匙", "酱油1/2大匙", "黑醋1/2大匙", "糖1茶匙", "香油1大匙"], "凉拌"],
+["清炖牛杂汤", null, "", "炖", "牛杂", "", "牛杂洗净，沸水焯3至5分钟，捞出冲净浮沫。|牛杂加清水、葱姜、米酒和盐，放压力锅按炖肉程序煮约20分钟。|按锅具说明泄压后开盖，牛杂捞出切块，换牛肉高汤继续炖。|放葱、姜、八角、米酒和盐，煮到牛杂软烂再调咸淡。", "", "Carol 自在生活", "清淡", 2, ["牛杂", "牛肉高汤", "葱", "姜", "米酒", "八角", "盐"], "炖"],
+["麻酱凉粉", null, "", "", "黄瓜 芝麻", "", "黄瓜洗净切丝，蒜瓣捣成泥，凉粉脱模切条。|两大匙芝麻酱分次加等量温水搅开，再调入酱油、白醋和糖。|蒜泥拌进麻酱汁，淋在凉粉和黄瓜上，轻轻拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["绿豆凉粉", "黄瓜", "蒜", "白芝麻酱", "酱油", "白醋", "糖"], ""],
+["蚂蚁上树", null, "", "", "粉丝 肉末", "", "粉丝泡水6至8分钟变软。捞出沥干，用剪刀剪小段。|葱切小段，蒜、姜及红辣椒切末。锅中倒1.5大匙油，油热下肉末炒至变色。|加葱，蒜、姜及红辣椒炒匀。加调料拌匀煮开。|粉丝下锅，翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末100克", "粉丝2把", "葱2-3支", "蒜2-3瓣", "姜2片", "红辣椒1-2支", "【调味料】", "米酒1大匙", "辣豆瓣酱1大匙", "酱油1大匙", "糖1/2茶匙", "水3大匙"], ""],
+["糖醋藕片", null, "", "糖醋", "莲藕", "", "莲藕洗净刨去外皮，切厚约0.3厘米片状，红辣椒切段。|煮开一锅水，莲藕焯水15秒捞出放在冰块水中漂凉，捞出沥干。|莲藕及红辣椒放入碗中，加调料拌匀。放冰箱腌1至2天入味。", "", "Carol 自在生活", "酸甜", 1, ["莲藕600克", "红辣椒1支", "【调味料】", "柠檬汁40毫升", "白醋3大匙", "糖6大匙"], "糖醋"],
+["鲜菇云吞汤", null, "", "煮", "肉末 韭菜 虾 青菜 玉米", "", "虾挑肠。用少许玉米淀粉拌匀，放置10分钟。|冲水洗净。抹干水分。切开2至3小段。猪肉末，加腌料，虾和韭菜碎拌匀。|放入冰箱中，腌约20分钟。取出馅料。用云吞皮包入1大匙馅料。|小心把云吞放入沸水中，随即用筷子搞拌，以免黏锅底。|煮至云吞浮上水面，煮多2分钟。与此同时，用另一深锅，加鸡汤。|中大火煮开后，加鲜菇，蚝菇，和青菜，煮开后，煮多2分钟。捞出云吞放入汤中。加盐调味。", "", "简易食谱", "咸鲜", 2, ["猪肉末200克", "韭菜80克", "云吞皮1包25块", "虾肉160克", "鸡汤2.5杯", "鲜菇4只70克", "蚝菇90克", "青菜2棵", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "蚝油2茶匙", "玉米淀粉1茶匙", "蛋白1只", "胡椒粉", "香油"], "煮"],
+["煎饼果子", null, "", "煎", "鸡蛋 生菜 面粉", "", "馄饨皮放入烧热至150℃的油锅中炸至金黄捞出。|美生菜洗净沥干。葱洗净切小段。盐加入中筋面粉中拌匀，加水搅匀成面糊。|平底锅倒约1/2茶匙油，用刷子抹均匀。小火热锅，略有一点温度就将1大汤杓的面糊倒入。|马上用汤杓背将面糊抹均匀成薄片。面皮底部煎定形就打入一个鸡蛋。|用汤杓底部将鸡蛋抹均匀。趁鸡蛋尚未凝固撒上葱花。中小火煎至底部上色即可翻面再煎1至2分钟盛出。|涂抹甜面酱及辣椒酱，放上美生菜叶及薄脆。卷起来再切两半。", "", "Carol 自在生活", "咸鲜", 3, ["鸡蛋2个", "葱2-3支", "炸薄脆2片", "美生菜3-4叶", "甜面酱2大匙", "辣椒酱2大匙", "面饼", "中筋面粉60克", "盐1克", "水130克"], "煎"],
+["香煎秋刀鱼", null, "", "香煎", "秋刀鱼", "", "在秋刀鱼身上划出几道刀痕。淋上米酒涂抹均匀。|平底锅不加油，秋刀鱼下锅，加盖中小火加热。|煎至出油且一面金黄再翻面继续煎。|煎至两面金黄且熟透。出锅前撒上少许盐调味。食用前挤上柠檬汁同食。", "", "Carol 自在生活", "咸鲜", 0, ["秋刀鱼3条", "柠檬", "【调味料】", "米酒1大匙", "盐1/8茶匙"], "香煎"],
+["西葫芦煎饼", null, "", "煎", "西葫芦 萝卜 面粉", "", "加盐及白胡椒粉拌匀。加低筋面粉拌匀。|混合好的蔬菜丝分成4等份，在手中捏成圆形。|平底锅倒约2大匙油，油热下蔬菜团压扁。|中火煎至底部成形翻面。两面都煎至金黄。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜20克", "西葫芦1条", "盐1/4茶匙", "白胡椒粉1/8茶匙", "低筋面粉30克"], "煎"],
+["日式火锅", null, "", "煮", "牛肉 洋葱 豆腐 白菜 萝卜 香菇", "", "汁料放在一小锅中，用中小火把糖煮溶。|用一平底锅或平底锅，烧热少许油。放下洋葱炒香至软。|加牛肉片，煎至两面转色。淋上少许汁料。|逐一放下其他材料，绍菜，豆腐，胡萝卜，芋丝，香菇，金菇。|每次放一种材料，就淋上汁料。煮熟。", "", "简易食谱", "咸鲜", 2, ["薄片肥牛肉200克", "洋葱1/2个", "豆腐4块", "绍菜150克", "胡萝卜1条", "芋丝3扎", "新鲜香菇6只", "金菇1扎", "葱1棵", "【汁料】", "日本酱油100毫升", "味醂100毫升", "米酒100毫升", "糖50克"], "煮"],
+["肉龙", null, "", "", "绞肉 面皮 面粉", "", "300克面粉加160克水、酵母、糖、盐和油，揉成面团，发到两倍大。|肉末剁到发黏，加葱姜、酱油和香油搅上劲。|面团排气擀成长方形，铺平肉馅，卷紧封口。|放入蒸笼再醒30至40分钟，中大火蒸约15分钟至馅熟透，焖7至8分钟再切段。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉末", "姜", "葱", "酱油", "香油", "中筋面粉", "酵母", "糖", "盐", "油"], ""],
+["赛螃蟹", null, "", "", "蟹 鸭蛋", "", "姜切末。加调料拌匀。锅中倒3至4大匙油，油热下鸭蛋。|待鸭蛋底部略煎至凝固，将鸭蛋轻轻翻搅几下。|加预先调好的调料，快速翻炒几下。", "", "Carol 自在生活", "咸鲜", 1, ["鸭蛋2个", "姜3-4片", "【调味料】", "醋1茶匙", "糖1/2茶匙", "盐1/4茶匙"], ""],
+["锅塌豆腐", null, "", "", "豆腐 鸡蛋", "", "鸡蛋打散。板豆腐切厚约1厘米片状。豆腐先沾上一层淀粉。沾裹上一层蛋液。|锅中倒入约2大匙油，油热下豆腐。中火将豆腐煎至两面金黄盛出。|锅中多余的油倒出，加高汤。加调料拌匀煮开。|煎好的豆腐下锅，中火煮3至5分钟至汤汁收干。撒上葱花拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋1颗", "板豆腐300克", "淀粉2-3大匙", "鸡高汤100毫升", "葱1支", "【调味料】", "米酒1大匙", "盐1/3茶匙", "白胡椒粉"], ""],
+["味噌汤", null, "", "煮", "豆腐 海带", "", "10杯水，煮开。海带跟包装纸上说明，泡软，洗净。三文鱼骨洗净，沥干，切段。|放在烧热的平底易洁锅上，分批煎至两面微黄。|放入沸水中，煲约1至2小时。约剩下4杯。|在三文鱼汤底中，加海带煮开后，煮片刻。转小火，下豆腐粒续煮开后，就可关火。|取出少许汤把2汤匙味噌融化后，倒回汤中。|因味噌有咸度，自己可随意增加，或加汤底减咸度。逐渐增加。洒下葱花。", "", "简易食谱", "咸鲜", 2, ["三文鱼骨1大条", "水10杯", "味噌2汤匙", "豆腐1大块", "海带", "葱花"], "煮"],
+["珍珠丸子", null, "", "", "虾米 香菇 绞肉 鸡蛋 糯米", "", "荸荠去皮切末。葱切碎，姜切末。虾米切末，干香菇泡冷水泡10分钟变软再切碎。|猪肉末剁6至8分钟至有黏性产生。|切碎的材料加入肉末中，加1颗鸡蛋。调料依次下锅。|仔细搅匀即完成肉馅。糯米洗净泡水1小时。泡好后将多余的水沥干。|蒸笼铺上湿布。手沾水肉馅捏成圆形。|肉丸子表面沾附一层糯米。放入蒸笼中。大火蒸15分钟。", "", "Carol 自在生活", "咸鲜", 3, ["荸荠7-8粒", "葱2支", "姜2-3片", "虾米1小把", "干香菇2-3朵", "猪肉末400克", "鸡蛋1颗", "【调味料】", "米酒1大匙", "酱油1/2大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "香油1大匙", "淀粉1大匙", "丸子外层沾料", "长糯米1杯"], ""],
+["手工鱼丸", null, "", "", "鱼肉", "", "半解冻状态的巴沙鱼切小块。葱及姜切碎。|鱼、葱、姜、蛋白、淀粉及调料放入食物料理机中。|打成均匀细致的泥状。锅中加水，加热至50℃关火。|抓取鱼浆在手中，由虎口挤出球状，利用汤匙括下放入温水中。|鱼浆做完后，开火加热将鱼丸煮熟。|冷冻鱼丸可以直接放入沸腾的高汤中或火锅中烹煮。加少许香菜。", "", "Carol 自在生活", "咸鲜", 0, ["巴沙鱼500克", "葱1支", "姜2-3片", "蛋白1个", "淀粉40克", "【调味料】", "盐1茶匙", "米酒1大匙", "糖1/2茶匙", "白胡椒粉1/4茶匙"], ""],
+["孜然土豆", null, "", "", "土豆 芝麻", "", "葱切葱花。土豆去皮切块。放入沸水中煮3分钟捞出沥干。|锅中倒油3至4大匙，油热下土豆块。|中小火将土豆煎至金黄上色，煎一段时间就翻动一下土豆，让每一面都煎到。|调料下锅，炒匀。出锅前将熟白芝麻及葱加入，翻炒10至15秒。", "", "Carol 自在生活", "咸鲜", 1, ["土豆2个", "葱1支", "熟白芝麻1茶匙", "【调味料】", "孜然粉1/4茶匙", "辣椒粉1/4茶匙", "白胡椒粉1/8茶匙", "糖1/8茶匙", "盐1/3茶匙"], ""],
+["芥菜咸蛋肉片汤", null, "", "煮", "咸蛋 芥菜 肉片 猪肉 玉米", "", "芥菜洗净，沥干。切段。|茎部和叶分开放置。猪肉用腌料腌约20分钟。|咸蛋打开，蛋黄和蛋白分开放置。热锅，下姜片爆香。|芥菜的茎部放下锅，炒片刻至变软。下芥菜叶。倒入沸水。|滚后，加猪肉和咸蛋黄，续煮至猪肉熟，及转色。|倒下咸蛋白。就不要搞拌。见蛋白煮成花后，关火。有需要的话，就下盐调味。", "", "简易食谱", "咸鲜", 2, ["芥菜500克", "猪肉100克", "咸蛋1只", "老姜3至4片", "沸水4杯", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "胡椒粉", "油"], "煮"],
+["八宝粥", null, "", "", "红豆 花生 莲子 糯米 红枣", "", "红豆及花生冷藏浸泡一夜。|隔天将泡好的红豆及花生捞出，加入冷水2000毫升中。|加电饭锅中蒸煮2小时。洗净的绿豆、莲子、糯米、紫糯米加入。|蒸煮1小时。红枣、桂圆及糖加入再蒸煮30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["红豆50克", "花生50克", "绿豆50克", "莲子50克", "糯米100克", "紫糯米50克", "红枣10粒", "桂圆50克", "冷水2000毫升", "糖150克"], ""],
+["黄焖鸡", null, "", "焖", "香菇 木耳 竹笋 鸡腿", "", "干香菇及干金针泡水变软，每一片香菇切4等份。黑木耳切小块，竹笋切块。|青辣椒及红辣椒切段，蒜切片，姜切片。|锅中倒1大匙油，油热下辛香材料爆香。加鸡腿块，中小火煎至两面金黄。|加黑木耳，香菇，竹笋及金针中大火翻炒2至3分钟。|加调料及水拌匀煮开。加盖转中小火焖20分钟至汤汁浓稠。", "", "Carol 自在生活", "咸鲜", 0, ["干香菇3-4朵", "干燥金针15克", "黑木耳", "熟竹笋", "青辣椒2支", "红辣椒1支", "蒜3-4瓣", "姜2-3片", "切块带骨鸡腿肉400克", "水200克", "【调味料】", "酱油2大匙", "米酒1大匙", "盐1/2茶匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "焖"],
+["凉拌毛豆", null, "", "凉拌", "毛豆", "", "冷水700至800克煮开，水中添加1茶匙盐。|洗净的毛豆放入沸水中，小火煮6至8分钟捞出。|马上放入冰块水中漂凉捞出。蒜及红辣椒切末。依次将辛香料及调料加入。|拌匀密封冷藏1至2天入味。", "", "Carol 自在生活", "清淡", 1, ["毛豆300克", "蒜4-5瓣", "红辣椒1支", "【调味料】", "盐3/4茶匙", "白胡椒粉1/4茶匙", "糖1/2茶匙", "香油1大匙"], "凉拌"],
+["虾皮紫菜冬瓜汤", null, "", "煮", "紫菜 虾皮 冬瓜", "", "葱切葱花。冬瓜去皮切片。锅中倒1大匙油，油热下虾皮炒香。|加姜片及冬瓜，翻炒1至2分钟。加水及调料拌匀，煮开。|加盖，中小火煮15分钟至冬瓜软。|加紫菜及葱花再煮1分钟。出锅前撒上少许白胡椒粉。", "", "Carol 自在生活", "咸鲜", 2, ["葱1支", "冬瓜500克", "虾皮1大匙", "紫菜10克", "姜2-3片", "水800毫升", "【调味料】", "米酒1大匙", "盐1/3茶匙", "白胡椒粉"], "煮"],
+["花卷", null, "", "", "面粉", "", "200克中筋面粉、100克低筋面粉和50克老面，加160毫升水及酵母、糖、油、盐揉匀。|揉至光滑，盖好发至两倍大，排气并松弛10分钟。|面擀成长片，刷油撒盐，折叠切段，两段叠起压一下再扭成花卷。|放蒸笼醒至饱满，中火蒸12分钟，关火焖几分钟再揭盖。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "低筋面粉", "老面", "酵母", "糖", "盐", "橄榄油"], ""],
+["脆皮鸡翅", null, "", "", "鸡翅 鸡蛋", "", "姜切丝、蒜剁碎。鸡中翅中央肉较厚部位切一刀。加调料拌匀。|密封冷藏一夜入味。调理前将鸡翅提早从冰箱取出回温。|炸之前将鸡蛋加入拌匀。均匀沾裹上一层淀粉。锅中倒入食用油。|中小火炸5至6分钟捞出。油温升高，鸡翅放入再复炸15秒。", "", "Carol 自在生活", "咸鲜", 0, ["鸡中翅12支", "姜3-4片", "蒜4-5瓣", "鸡蛋1个", "淀粉3-4大匙", "【调味料】", "酱油2大匙", "米酒2大匙", "蚝油1茶匙", "白胡椒粉1/4茶匙"], ""],
+["蒜茄子", null, "", "", "茄子", "", "茄子洗净去蒂头，切段。|大火蒸7至8分钟至软，冷却。蒜切末，香菜切末。加调料拌匀。|在冷却的茄子中央切一刀。中间填入蒜泥香菜酱。|放保鲜盒中冷藏腌2天即可食用。", "", "Carol 自在生活", "咸鲜", 1, ["茄子2条", "蒜100克", "香菜3-4颗", "【调味料】", "盐1茶匙"], ""],
+["腊肠虾仁冬瓜蓉汤", null, "", "煮", "虾仁 冬瓜 腊肠", "", "用一深锅，烧热少许油，爆香姜片。加冬瓜粒，炒匀。加鸡汤和水。|加盖大火煮开后，转中小火，煮至冬瓜软烂。|与此同时，虾切粗块。腊肠用沸水略煮3分钟。|待7分钟后，切小丁。煲冬瓜的锅移离炉火。用食物搞拌器略打烂成蓉。可留少许冬瓜粒。|锅移回炉火上。随即离火。浇下蛋白，用筷子拌匀成蛋白花。|汤盛于碗中，洒下酌量腊肠粒。用香菜装饰。", "", "简易食谱", "咸鲜", 2, ["冬瓜500克", "姜片2至3片", "鸡汤300毫升", "水200毫升", "熟虾仁65克", "蛋白1只", "美心蒜香鲜肉腊肠1条", "香菜"], "煮"],
+["红油抄手", null, "", "", "榨菜 花生", "", "馄饨皮摊在掌心，中央放入调好的肉馅，拢起捏紧。|蒜切末，和冬菜、酱油、醋、香油、辣椒油、糖及花椒粉拌成碗底汁。|水开下抄手，轻推防粘，煮到皮透、肉馅熟透。|捞进调料碗，撒花生碎和葱花拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["馄饨皮", "猪肉馅", "葱", "蒜", "冬菜", "花生碎", "酱油", "香油", "白醋", "糖", "辣椒油", "花椒粉"], ""],
+["爆炒猪肝", null, "", "爆炒", "猪肝 青椒 甜椒 洋葱", "", "蒜切末，葱切段。青椒及甜椒去籽切菱形，洋葱切块。|猪肝加入蒜末及酱油、米酒、淀粉拌匀腌15至20分钟。|锅中倒3大匙油，油热下腌好的猪肝。中大火翻炒2至3分钟至猪肝约7分熟盛出。|锅里加1大匙油，洋葱下锅，中火翻炒1分钟。加青椒及甜椒，中火炒匀。|加蚝油、盐、糖、白胡椒粉、水，中火拌匀煮开。|加猪肝，中大火翻炒2至3分钟至猪肝熟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肝250克", "青椒1/2个", "甜椒1/2个", "洋葱1/4个", "蒜3-4瓣", "姜3-4片", "葱1支", "【调味料】", "酱油2大匙", "米酒1大匙", "淀粉1茶匙", "蚝油2大匙", "盐1/4茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙", "水2大匙"], "爆炒"],
+["炸洋葱圈", null, "", "炸", "洋葱 面粉 玉米", "", "洋葱横切约1厘米厚，轻推分成圈。|130克低筋面粉和30克玉米淀粉过筛，加欧芹、盐、胡椒和芝士粉。|分次加入约200毫升啤酒，搅到面糊能挂住洋葱。|洋葱圈裹糊后分批下热油，炸至两面金黄，捞出沥油。", "", "Carol 自在生活", "咸鲜", 1, ["洋葱", "啤酒", "低筋面粉", "玉米淀粉", "欧芹", "盐", "白胡椒", "芝士粉"], "炸"],
+["章鱼莲藕莲子猪骨汤", null, "", "煮", "猪骨 章鱼 莲藕 莲子", "", "干章鱼泡软去薄膜，切粗条。莲藕去皮切块，莲子洗净。|猪骨焯水去浮沫，捞起冲净。|所有材料入汤锅，加约2.5升水，大火烧开。|转中小火煲2至2.5小时，莲藕粉糯后用盐调味。", "", "简易食谱", "咸鲜", 2, ["干章鱼", "猪骨", "莲藕", "莲子", "蜜枣", "盐"], "煮"],
+["韭菜盒子", null, "", "", "韭菜 面粉 牛奶", "", "250克中筋面粉与50克全麦粉拌匀，先拌入150克热牛奶，再加40至50克冷水、盐和油揉匀醒面。|韭菜、泡软的粉丝切碎，豆干切丁，鸡蛋炒散晾凉。|把馅料与虾皮、香油、酱油、盐、胡椒拌匀。|面团分份擀圆，铺馅，对折压紧边缘。|平底锅小火烙，翻面烙至两面金黄、内馅热透。", "", "Carol 自在生活", "咸鲜", 3, ["韭菜", "粉丝", "虾皮", "五香豆干", "鸡蛋", "香油", "盐", "酱油", "白胡椒", "中筋面粉", "全麦面粉", "牛奶", "橄榄油"], ""],
+["香煎猪排", null, "", "香煎", "猪排 肉片 红薯", "", "猪里脊切厚片，拍松，姜蒜切末。|米酒、酱油、蚝油和白胡椒混匀，加姜蒜抹在肉片上，冷藏腌入味。|两面均匀裹红薯淀粉，稍放片刻让粉粘牢。|平底锅加油，中火煎至两面金黄、中心熟透，撒白胡椒粉。", "", "Carol 自在生活", "咸鲜", 0, ["猪里脊", "姜", "蒜", "米酒", "酱油", "蚝油", "白胡椒", "红薯淀粉", "油"], "香煎"],
+["凉拌杏鲍菇", null, "", "凉拌", "杏鲍菇", "", "杏鲍菇切片状。辣椒切小段。|煮开一锅水，水开后放入杏鲍菇焯水约3分钟捞出沥干。|调料及辣椒放入碗中拌匀。杏鲍菇放入拌匀。放凉后冷藏1天入味。", "", "Carol 自在生活", "清淡", 1, ["杏鲍菇200克", "辣椒", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1茶匙", "醋1/2茶匙", "香油1茶匙"], "凉拌"],
+["三文鱼头南瓜豆腐汤", null, "", "煮", "三文鱼 南瓜 豆腐", "", "三文鱼头淋上1大匙米酒拌匀。|南瓜切块，豆腐切块。葱切小段。锅中倒1/2大匙油，下油热把姜片炒香。|加三文鱼头，中火翻炒至变色。加水、南瓜、豆腐及调料拌匀煮开。|加盖，中小火炖15分钟至南瓜软。出锅前撒上葱再煮1分钟。", "", "Carol 自在生活", "咸鲜", 2, ["三文鱼头300克", "南瓜200克", "豆腐150克", "葱1支", "姜2片", "水1000克", "【调味料】", "米酒1大匙", "盐3/4茶匙", "白胡椒粉"], "煮"],
+["卤肉饭", null, "", "卤", "五花肉 米饭", "", "五花肉及猪皮洗净，放入沸水中煮10分钟捞出冲冷水。|五花肉切细条，猪皮切小丁。蒜及红葱头切末。|锅里放3至4大匙油，切丁的肉丁及猪皮放入炒5至6分钟捞出。|利用原锅中的油将蒜及红葱头爆香。下肉丁炒匀。加高汤及调料煮到沸腾。|材料倒入陶锅中，加盖转小火炖1小时至软烂。", "", "Carol 自在生活", "咸鲜", 3, ["五花肉1块600克", "猪皮200克", "蒜5-6瓣", "红葱头6-7瓣", "猪大骨高汤900毫升", "【调味料】", "酱油120毫升", "米酒50毫升", "冰糖50克", "盐1茶匙", "白胡椒粉1/2茶匙", "五香粉1/2茶匙"], "卤"],
+["东坡肉", null, "", "", "五花肉", "", "带皮猪五花肉表面的毛清除干净，切8等份正方块。每一块猪五花肉块用绵绳扎紧。|煮开一锅水，肉块放入焯水5至6分钟至变色捞出。|葱用绵绳绑成一束。水1000克下锅，加调料。姜片，八角，下桂皮及葱煮开。猪肉块下锅。|加盖小火熬煮1至2小时至汤汁收干到剩下约1/2分量。|剩下一半的绍兴酒均匀淋洒在肉块上，小火继续熬煮1小时至汤汁收干到约剩1/4分量。|肉块与汤汁盛出放入碗中，淋上1大匙绍兴酒。放入蒸笼中大火蒸1至2小时至肉完全酥烂。", "", "Carol 自在生活", "咸鲜", 0, ["整块带皮猪五花肉1600克", "姜5-6片", "八角5-6粒", "桂皮2支", "葱5-6支", "水1000克", "【调味料】", "酱油160克", "冰糖75克", "盐1茶匙", "绍兴酒200克", "绵绳"], ""],
+["五香鹌鹑蛋", null, "", "", "鹌鹑蛋", "", "煮熟的鹌鹑蛋剥壳，冲掉碎壳。|酱油、米酒、糖和水烧开，放入葱姜、辣椒和香料，小火煮10分钟。|放入鹌鹑蛋，重新煮开，盖锅转小火煮15分钟。|关火后让蛋浸在卤汁里入味，需隔夜保存就及时冷藏。", "", "Carol 自在生活", "咸鲜", 1, ["熟鹌鹑蛋", "酱油", "米酒", "糖", "姜", "葱", "八角", "草果", "桂皮", "香叶", "花椒", "辣椒"], ""],
+["黄豆芽排骨汤", null, "", "煮", "排骨 黄豆 豆芽", "", "葱切大段、姜切片、黄豆芽冲洗净沥干、猪小排洗净。|烧开水，水烧开将猪小排及1/4分量的葱段及姜片放入，焯至猪小排变色就捞出。|水2000克煮开，加猪小排及剩余的葱段、姜片及黄豆芽。加调料。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排450克", "黄豆芽300克", "姜4-5片", "葱1支", "水2000克", "【调味料】", "米酒1大匙", "盐3克"], "煮"],
+["蛋包饭", null, "", "", "培根 萝卜 洋葱 牛肉 番茄 米饭", "", "鸡腿肉、蘑菇和洋葱切丁，用橄榄油把鸡肉炒熟盛出。|炒香洋葱、青豆和蘑菇，放米饭炒散，鸡肉回锅，拌入番茄泥、盐和胡椒。|两枚鸡蛋加少许盐打匀，倒入抹油的平底锅，转锅摊圆。|蛋皮成形后铺上炒饭，把两边向中间折起，煎熟后扣入盘中，淋牛肉酱汁。", "", "Carol 自在生活", "咸鲜", 3, ["米饭", "鸡腿肉", "鸡蛋", "青豆", "洋葱", "蘑菇", "番茄泥", "橄榄油", "盐", "黑胡椒", "牛肉酱汁"], ""],
+["糯米肠", null, "", "", "糯米 香菇 虾米", "", "长糯米泡5至6小时后沥干，香菇和虾米泡软切碎，肠衣洗净。|爆香红葱头、香菇和虾米，加米酒、酱油、盐和白胡椒，倒入糯米拌炒。|拌少量水，放凉后把糯米装进肠衣，留出米粒膨胀的空间。|用棉线分段扎紧，表面扎小孔，大火蒸40至50分钟至米粒软熟，放凉切片。", "", "Carol 自在生活", "咸鲜", 0, ["长糯米", "干香菇", "红葱头", "虾米", "天然肠衣", "米酒", "酱油", "盐", "白胡椒", "油"], ""],
+["萝卜丸子", null, "", "", "萝卜 面粉 玉米", "", "胡萝卜及白萝卜去皮，刨成细丝。加盐1/4茶匙拌匀，放置30分钟。|产生出来的汤汁用力挤出。香菜洗净沥干，切碎。|胡萝卜、白萝卜、香菜、中筋面粉、玉米粉及调料放入盆中拌匀。|拿取萝卜馅捏成圆形。锅中倒液体植物油，中小火加热。|待油热，捏成圆形的萝卜面糊放入油锅中。|底部炸至定型就翻面，炸至整体金黄即可捞出。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜150克", "白萝卜300克", "香菜2-3颗", "中筋面粉70克", "玉米粉20克", "水30克", "【调味料】", "盐1/4茶匙", "白胡椒粉1/4茶匙"], ""],
+["白切鸡酸菜萝卜汤", null, "", "煮", "鸡 酸菜 萝卜", "", "白萝卜去皮切块。|白萝卜，姜片及白切鸡下锅。|加调料加热至沸腾。加盖小火熬煮30分钟至白萝卜软。", "", "Carol 自在生活", "清淡", 2, ["白切鸡半只", "白萝卜500克", "姜2-3片", "酸菜1小把", "水1500克", "【调味料】", "米酒1大匙盐1茶匙"], "煮"],
+["西班牙海鲜饭", null, "", "", "海鲜 洋葱 大蒜 甜椒 番茄 蛤 虾 鱿鱼 鸡腿 青豆 米饭", "", "蛤蜊吐沙洗净，虾去虾线，鱿鱼切圈。鸡腿切块，蔬菜切丁，留部分甜椒切条。|橄榄油炒鸡腿肉至变色，加洋葱和蒜爆香，再放甜椒丁、番茄丁炒1分钟。|拌入300克大米、姜黄粉、辣椒粉、香草、黑胡椒和盐，倒入白葡萄酒和鸡汤煮开。|盖锅小火焖12至15分钟，饭面铺海鲜、青豆和甜椒条。|再焖6至7分钟，确认鸡肉和海鲜都熟透，弃掉未开口的蛤蜊，配柠檬角。", "", "Carol 自在生活", "咸鲜", 3, ["大米", "鸡腿肉", "蛤蜊", "虾", "鱿鱼", "洋葱", "蒜", "甜椒", "番茄", "青豆", "柠檬", "白葡萄酒", "鸡汤", "姜黄粉", "辣椒粉", "香草", "黑胡椒", "盐", "橄榄油"], ""],
+["白灼虾", null, "", "白灼", "鲜虾 姜", "", "白虾洗净，葱洗净打成结。|用牙签在白虾背部第2节的位置挑出沙线，过长的须剪掉。|姜片，葱及调料放入水中煮开。|下分2至3次将白虾煮开的水中焯水至变色且熟捞出。晾凉冷藏。", "", "Carol 自在生活", "清淡", 0, ["白虾600克", "姜3-4片", "葱1支", "水1000毫升", "【调味料】", "米酒1大匙", "盐1/2茶匙", "佐料", "绿芥末酱1茶匙", "酱油1大匙"], "白灼"],
+["素炒三丝", null, "", "炒", "萝卜 青椒 土豆", "", "胡萝卜去皮切细丝、青椒去蒂去籽切丝。|土豆去皮切细丝，泡水10分钟捞出沥干。|锅中倒2至3大匙油，油热下胡萝卜丝。|小火翻炒4至5分钟至胡萝卜软。下土豆丝翻炒1至2分钟。|下青椒丝翻炒1分钟。调料下锅，中大火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜1/2个", "青椒1/2个", "土豆1个", "【调味料】", "盐1/3茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["鸡丝火腿杂菜番茄汤", null, "", "煮", "鸡丝 火腿 番茄 洋葱 萝卜 鸡胸", "", "烧热少许油。爆香蒜蓉，洋葱，胡萝卜，西芹。炒一会。加番茄粒连汁。加培根和鸡肉。|丢进迷迭香和香叶，炒匀。加鸡汤。加螺丝粉。|选高压煮12分钟，随即放压。用夹拿出鸡肉。用两只叉撕开成粗丝。倒回汤中。|有需要的话，加酌量盐调味。洒下胡椒粉。洋香菜碎叶装饰。普通炉火做法。但要加多1/2杯水。用一厚底深锅。|中火热油，爆香蒜蓉，洋葱，胡萝卜，西芹。煮开后，转中小火，煮至材料开始变软。|按包装指示时间，少煮一两分钟，煮至加螺丝粉熟，切勿糊烂。捞出鸡肉，用两只叉撕开成粗丝。", "", "简易食谱", "咸鲜", 2, ["蒜2粒", "洋葱1个", "胡萝卜1条", "西芹2条", "意大利番茄粒1罐400克", "培根90克", "鸡胸肉100克", "迷迭香1条", "香叶1片", "鸡汤3量杯", "意大利螺丝粉1量杯90克", "盐", "胡椒粉", "洋香菜"], "煮"],
+["葱花卷", null, "", "", "面粉", "", "150克老面与300克面粉、160克水混合，加入少量酵母、糖、盐和橄榄油。|揉约10分钟，盖湿布发酵1小时。|压出气泡，擀成长片，抹香油，撒盐和葱花，卷起切段，扭成花卷。|放蒸笼再醒40分钟，中火蒸10至12分钟，关火焖5分钟。", "", "Carol 自在生活", "咸鲜", 3, ["葱", "中筋面粉", "老面", "干酵母", "糖", "盐", "橄榄油", "香油"], ""],
+["脆皮炸鸡", null, "", "炸", "鸡腿 鸡翅 红薯", "", "葱切段。腌肉调料加入鸡肉中拌匀腌40至60分钟。|红薯粉60克直接倒入腌好的鸡肉中拌匀。|起油锅，油热将鸡肉下锅，中小火炸6至7分钟至表面金黄。|炸好捞出放在铁网架上滴去多余的油脂。|红薯去皮切约1厘米条状放入油锅中炸约3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡腿", "鸡翅800克", "红薯2颗", "红薯粉60克", "【腌肉料】", "葱2支", "姜3-4片", "八角2个", "蛋白1个", "米酒1.5大匙", "酱油3大匙", "糖1/2大匙", "五香粉1/4茶匙", "白胡椒粉1/2茶匙", "淀粉1.5大匙"], "炸"],
+["香葱炒蛋", null, "", "炒", "香葱 鸡蛋", "", "鸡蛋加调料搅匀。葱洗净，切掉根须，切斜段。|锅中倒3大匙油，油热下葱。中火炒2分钟，让葱释放出甜味。|蛋液下锅，中火煎15至20秒让蛋液略凝固。转大火，锅铲迅速翻搅将蛋炒熟。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋3个", "葱3-4支", "【调味料】", "盐1/3茶匙", "米酒1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["胡萝卜玉米鸡汤", null, "", "煮", "鸡肉 胡萝卜 玉米 鸡腿", "", "玉米切段再纵剖成两半、胡萝卜去皮切滚刀块。葱切段、姜切片。|下鸡肉块煮开的水中焯水3至4分钟去除血水捞出。|清水冲洗净沥干备用5.2000毫升水煮开，加姜片、葱及鸡肉。|加米酒煮开，盖锅中小火焖30分钟至鸡肉软。|加玉米、胡萝卜、盐及白胡椒粉。加盖中火再煮20分钟。", "", "Carol 自在生活", "咸鲜", 2, ["鸡腿800克", "甜玉米1个", "胡萝卜1个", "姜1小块", "葱2支", "水2000毫升", "【调味料】", "米酒2大匙", "盐2茶匙", "白胡椒粉1/4茶匙"], "煮"],
+["小笼包", null, "", "", "绞肉 虾", "", "肉末再剁细成泥，虾仁剁细，加葱花，姜末及调料搅匀。|高汤分成数次慢慢下锅，每次加入皆要搅匀。完成之馅料冷藏1小时以上。|高筋面粉+中筋面粉放入盆中搅匀，加冷水，用筷子先大致搅拌。用手将面团慢慢揉成团，一边揉一边压，揉至面团光滑。|盖好湿布放置30分钟。面团分成2块，每一块搓成长条切15等份。|小面团压扁，用擀面杖擀成薄圆片，加肉馅，面皮打折捏起。|蒸笼铺上一片烫软的包菜叶，加包好的小笼包。大火蒸10分钟。食用前配上姜丝白醋蒸笼放入铁蒸笼中蒸笼大同电锅中。", "", "Carol 自在生活", "咸鲜", 3, ["肉末270克", "新鲜虾仁80克", "葱花", "姜末", "高汤1/2杯", "酱油", "盐", "香油", "米酒", "高筋面粉200克", "中筋面粉150克", "冷水220毫升"], ""],
+["卤牛腱", null, "", "卤", "牛腱 大蒜", "", "牛腱焯水撇去浮沫，冲净。蒜拍破，葱切段，姜切片。|清水加酱油、米酒和冰糖煮开，放入葱姜蒜、辣椒、陈皮和卤料包。|下牛腱，小火炖2至3小时至筷子能穿透。|带少量卤汁及时冷藏，牛腱凉透后逆纹切片。", "", "Carol 自在生活", "咸鲜", 0, ["牛腱", "蒜", "辣椒", "葱", "姜", "陈皮", "卤料包", "酱油", "米酒", "冰糖", "盐"], "卤"],
+["凉拌西葫芦丝", null, "", "凉拌", "西葫芦", "", "蒜磨泥，辣椒切碎。调料加上蒜泥及辣椒拌匀。|西葫芦连皮洗净。刨至中间靠近中央有籽的部位就换面。|刨下来的西葫芦丝排在盘中。淋上事先调好的酱汁。", "", "Carol 自在生活", "清淡", 1, ["西葫芦1条", "蒜3-4瓣", "辣椒1支", "【调味料】", "冷开水2大匙", "酱油2大匙", "白醋1大匙", "糖1大匙", "香油"], "凉拌"],
+["萝卜海带排骨汤", null, "", "煮", "排骨 萝卜 海带", "", "排骨洗净，葱切大段，干海带泡冷水变软。|烧开水，排骨放入焯水至变色就可以捞出。起一锅水煮开，葱段及姜片下锅。|水开就将事先焯水好的排骨，白萝卜下锅。|米酒及盐及下锅。盖锅小火炖35分钟。泡软的海带下锅。|加盖小火再炖15至20分钟至海带软。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排骨600克", "白萝卜350克", "干燥海带1片", "葱2支", "姜4-5片", "清水2000毫升", "【调味料】", "米酒2大匙", "盐1茶匙"], "煮"],
+["鲜肉包子", null, "", "", "猪肉馅 面粉", "", "低筋面粉+高筋面粉+干酵母+糖+水+橄榄油调成一光滑均匀面团。|放入盆中盖好湿布或保鲜膜发酵1小时。完成后将面团分割成12等份。|每一个小面团擀成内部稍厚，周围较薄之圆形。|包上内馅，放置在烤盘纸上，直接放置到蒸笼中。|加盖再发酵30分钟。直接冷水煮，蒸笼放上，蒸15分钟。", "", "Carol 自在生活", "咸鲜", 3, ["低筋面粉200克", "高筋面粉100克", "一般干酵母1.5茶匙", "糖1大匙", "橄榄油2茶匙", "水180毫升", "盐", "且不需要泡温水", "包子馅", "猪肉末300克", "包菜250克", "葱2支", "嫩姜片2-3片", "胡萝卜泥100克", "酱油1大匙", "香油1.5大匙", "米酒1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙"], ""],
+["荷塘小炒", null, "", "炒", "腐竹 木耳 萝卜 莲藕", "", "腐竹热水500克1至2小时变软。放入沸水中煮3分钟捞出，沥干。|荷兰豆洗净，摘去头尾及侧边的粗丝。入沸水焯1分钟捞出，马上冲冷水沥干。|新鲜黑木耳切小块、胡萝卜切片、莲藕切片。|锅中倒2大匙油，油热下胡萝卜片，中火翻炒2至3分钟。|加新鲜黑木耳翻炒1至2分钟。加藕片炒匀。|加水及调料拌匀，焖煮3至4分钟。腐竹及荷兰豆下锅，中火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["腐竹50克", "荷兰豆50克", "新鲜黑木耳60克", "胡萝卜50克", "莲藕200克", "水100克", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["香辣豆腐", null, "", "", "豆腐 鸡蛋", "", "板豆腐切1厘米片状。鸡蛋打散。葱切小段、蒜磨泥，红辣椒切末。|切好的辛香材料加入水及调料拌匀。|豆腐表面沾上一层淀粉，裹上一层蛋液。锅中倒3至4大匙油，油热下豆腐。|中火煎至两面金黄。事先调好的调味酱料倒入拌匀。|中火焖至汤汁收干。", "", "Carol 自在生活", "香辣", 1, ["板豆腐400克", "鸡蛋1个", "淀粉2-3大匙", "葱4-5支", "蒜6-7瓣", "红辣椒2根", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1茶匙", "水100毫升"], ""],
+["南瓜豆腐海鲜羹", null, "", "煮", "海鲜 南瓜 豆腐 蟹 虾", "", "蟹腿肉加入盐、米酒拌匀腌15分钟。南瓜去皮去籽切0.5厘米立方。|嫩豆腐切0.5厘米立方。姜片加入鸡高汤中煮开。|加南瓜及豆腐丁中小火煮15分钟至南瓜软。|加蟹腿肉及盐、白胡椒粉、绍兴酒、淀粉、水煮2至3分钟至蟹腿肉熟。|加淀粉水，边加边搅拌勾芡。出锅前可以撒上切碎的葱。", "", "Carol 自在生活", "咸鲜", 2, ["蟹腿肉65克", "南瓜100克", "嫩豆腐150克", "鸡高汤800毫升", "姜2-3片", "葱1支", "【调味料】", "盐1/4茶匙", "米酒1茶匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "绍兴酒2茶匙", "淀粉2大匙", "水1大匙"], "煮"],
+["烫面葱油饼", null, "", "烫", "面粉", "", "300克中筋面粉用165克开水拌成絮，稍凉加50克冷水揉光，醒30分钟。|40克低筋面粉和盐、胡椒、五香粉混合，倒入50克热油拌成油酥。|面团分份擀薄，抹油酥、撒葱花，卷成条再盘成圆饼，松弛10分钟。|轻压擀薄，锅里刷油，小火煎到两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "低筋面粉", "葱", "盐", "白胡椒", "五香粉", "油"], "烫"],
+["柠檬鸡排", null, "", "", "鸡排 鸡胸 鸡蛋 面粉", "", "柠檬1颗半搾汁，剩下半颗切片。鸡胸肉横切两半，背略辗一下方便入味。|腌鸡调料加入拌匀腌20分钟入味。腌好的鸡排沾上一层蛋液，沾上一层薄薄的面粉。|锅中烧热橄榄油，鸡排下锅，中小火煎至两面金黄盛出。|鸡排盛出后，奶油下锅融化。柠檬汁倒入煮开。|依次将白酒、酸豆、1/8茶驰盐及少许黑胡椒加入煮开。|下柠檬片煮1至2分钟。酱汁淋在煎好的鸡排上，表面撒上些许干欧芹。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉3块", "柠檬2颗", "酸豆1大匙", "奶油2大匙", "橄榄油2大匙", "白酒120毫升", "干燥欧芹", "【腌鸡调味料】", "盐1/2茶匙", "黑胡椒粉", "鸡排沾料", "鸡蛋1个", "面粉"], ""],
+["炸春卷", null, "", "炸", "肉丝 香菇 面粉", "", "猪肉丝用腌肉调料腌30分钟入味。干香菇泡水15至20分钟变软，切丝。韭黄洗净沥干切约4厘米段状。|锅中倒2大匙油，腌好的猪肉丝放入炒至变色。加香菇炒匀。加韭黄炒匀。加材料c，中大火翻炒1至2分钟。|材料d中的面粉与水拌匀成面糊。一张春卷皮铺放韭黄香菇肉丝馅。|春卷皮下方的部位折上来包住馅料。左右两边折进来往上卷。尾端刷上一些面糊。紧密卷起。|锅中倒入约300毫升的液体植物油，油温加热到木筷子放入会产生小气泡的程度。|包好的春卷下锅。中火炸至两面金黄捞出。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝200克", "韭黄300克", "干香菇20克", "【腌肉调味料】", "酱油2茶匙", "米酒2茶匙", "淀粉1茶匙", "【调味料】", "酱油1/2大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "糖1茶匙", "春卷皮15-20张", "面粉10克", "水20克"], "炸"],
+["萝卜丝鱼丸汤", null, "", "煮", "鱼丸 萝卜 虾皮 芹菜", "", "白萝卜刨成细丝。葱及芹菜切小段。锅中倒1大匙油，油热下葱及虾皮炒香。|加白萝卜丝，中火翻炒2至3分钟。加调料及水，中小火煮4至5分钟至萝卜软。|加鱼丸煮开。出锅前撒上芹菜，淋上香油。", "", "Carol 自在生活", "咸鲜", 2, ["白萝卜250克", "虾皮1小把", "葱1支", "芹菜1支", "鱼丸200克", "水800毫升", "【调味料】", "米酒1/2大匙", "盐1/2茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙", "香油1/2茶匙"], "煮"],
+["千层肉饼", null, "", "", "肉馅 面粉", "", "200克面粉加120克温水、盐和15克油揉匀，盖好醒面。|猪肉末加葱姜末、酱油、香油和少许盐，顺一个方向搅到发黏。|面团分份擀薄，铺一层肉馅，反复折叠，压紧边缘再擀薄。|平底锅少油，加盖小火煎黄一面，翻面继续煎到肉馅全熟，切块。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉末", "葱", "姜", "盐", "酱油", "香油", "中筋面粉", "油"], ""],
+["白切鸡", null, "", "", "整鸡 姜 葱", "", "烧开水，水量必须能够完全淹没全鸡。姜片、葱、八角、米酒下锅煮开。|全鸡冲洗净，放入沸水中，煮至水开。加盖转微火，煮40分钟。准备一盆冰块，加冰水。|煮好的鸡捞出，泡在冰水中冷却。完全冷却捞出，表面抹匀一层香油。|全鸡分切大块，剁成小块装盘制作沾酱。|葱及姜切末。液体植物油热，浇淋在葱及姜末上。|加盐及白胡椒粉拌匀。切好的鸡肉可以沾食享用。", "", "Carol 自在生活", "清淡", 0, ["全鸡一只", "姜5-6片", "葱1支", "八角2个", "米酒2大匙", "【沾酱】", "葱1/2支", "姜3-4片", "液体植物油60克", "盐1/2茶匙", "白胡椒粉1/4茶匙"], ""],
+["佛手瓜炒蛋", null, "", "炒", "佛手瓜 鸡蛋", "", "佛手瓜用刨刀去皮。从凹陷处切开，籽去除。|用刨刀将切开凹陷处两边去皮。处理完成的瓜肉切丝。鸡蛋加入盐拌匀。|锅中倒约2至3大匙油，油热下蛋液。中火加热，快速搅拌至熟盛出。|倒1大匙油，油热下蒜片炒香。加佛手瓜丝炒匀。|加水及盐、白胡椒粉拌匀，翻炒1至2分钟。炒好的鸡蛋下锅，大火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["佛手瓜1/2个", "鸡蛋2个", "水1大匙", "【调味料】", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["金针菇文蛤汤", null, "", "煮", "文蛤 金针菇", "", "文蛤泡在撒上少许盐的水中静置吐沙。金针菇切去尾端，切段。|煮开一锅水，鸡骨架放入焯水5至6分钟去除血水捞出，焯水完的水倒掉。|水1000毫升煮开，加鸡骨架、姜片及葱。加米酒煮开。加盖小火熬煮50分钟。|鸡骨架、姜片及葱捞出不要。金针菇放入鸡汤中。|加盐，加盖中小火煮3至4分钟。|吐完沙的文蛤捞出放入汤中，中大火煮2至3分钟至文蛤打开。撒上些葱花。", "", "Carol 自在生活", "咸鲜", 2, ["鸡骨架2个", "文蛤300克", "金针菇1包", "姜2-3片", "葱2支", "水1000毫升", "【调味料】", "米酒1大匙", "盐1/2茶匙"], "煮"],
+["番茄肉酱意大利面", null, "", "", "意大利面 番茄 绞肉 培根 洋葱 萝卜", "", "培根切碎，蔬菜切小丁。热油炒香培根、洋葱和蒜，再炒蔬菜丁2至3分钟。|加牛、猪肉末炒散至变色，倒红酒、高汤、番茄泥和番茄糊，加盐、胡椒。|煮开后转小火熬25至30分钟，收到浓稠。|意面在盐水里煮熟，留几勺面汤。面条倒进肉酱里，加面汤、黄油和芝士粉拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["意大利面", "牛肉末", "猪肉末", "培根", "洋葱", "胡萝卜", "西芹", "蘑菇", "蒜", "番茄泥", "番茄糊", "红酒", "高汤", "盐", "胡椒", "黄油", "芝士粉"], ""],
+["碗仔翅", null, "", "", "鸡胸 猪肉 香菇 粉丝 木耳 鸡蛋", "", "香菇，木耳和粉丝泡软洗净。香菇去蒂，切丝。|木耳切去顶端硬的部分并切幼。粉丝切段。|鸡胸肉和瘦猪肉分别切丝。|煮开上汤和水，加鸡肉丝、猪肉丝，香菇和木耳丝煮片刻。加粉丝。加调料。|加打散了的蛋液，快手拌匀，随即关火，盛入小碗中享用。", "", "简易食谱", "咸鲜", 0, ["鸡胸肉50克", "瘦猪肉50克", "香菇20克", "粉丝30克", "木耳8-10片", "鸡蛋1只", "无盐上汤2杯", "清水2杯", "【调味料】", "老抽1汤匙", "香油", "胡椒粉", "盐", "勾芡", "马蹄粉2汤匙", "水4汤匙"], ""],
+["凉拌苦瓜", null, "", "凉拌", "苦瓜 芝麻", "", "苦瓜洗净，对半切开将籽去除。切薄片。枸杞用冷开水泡1至2分钟，沥干。|烧半锅水，水中加1/2茶匙盐。水开后放入苦瓜焯水2至3分钟捞出。|加冰块水中降温冷却。苦瓜中的多余水分挤干放入碗中。|加调料、枸杞及熟白芝麻拌匀。冰箱冷藏2至3小时入味。", "", "Carol 自在生活", "清淡", 1, ["翠玉苦瓜1个", "枸杞1小把", "熟白芝麻1/2茶匙", "【调味料】", "盐1/4茶匙", "糖1/4茶匙", "酱油1/2茶匙", "香油2茶匙"], "凉拌"],
+["培根番茄蔬菜汤", null, "", "煮", "培根 番茄 包菜 洋葱", "", "培根切约1厘米段状，番茄切丁状，包菜切碎，洋葱切条状，蒜切片。|锅中不倒油，开小火将培根炒4至5分钟至金黄出油。|洋葱条及蒜片加入拌匀，小火炒8至10分钟至洋葱软。|番茄丁加入炒2至3分钟。加包菜。|依次将水，月桂叶及调料加入拌匀，中火煮开。|加盖，小火熬煮约30分钟至蔬菜软。", "", "Carol 自在生活", "清淡", 2, ["培根100克", "番茄400克", "包菜600克", "洋葱1/2颗", "蒜2-3瓣", "月桂叶2-3片", "水1300-1400毫升", "【调味料】", "盐2茶匙", "黑胡椒粉1/4茶匙"], "煮"],
+["鲜虾意大利面", null, "", "", "意大利面 鲜虾", "", "虾仁用米酒和黑胡椒腌20分钟，西兰花切小朵焯熟。|小火用油炒匀2大匙面粉，分三次倒入250毫升牛奶，持续搅到细滑，用黄油和盐调味。|爆香蒜末，放虾仁炒熟，加入白酱和西兰花煮开。|意面煮好沥干，趁热与鲜虾白酱拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["意大利面", "虾仁", "西兰花", "黄油", "食用油", "面粉", "牛奶", "蒜", "米酒", "黑胡椒", "盐"], ""],
+["三文鱼饼", null, "", "", "三文鱼 土豆 鸡蛋", "", "土豆去皮，切块。置入沸水中，加1茶匙盐，煮约20分钟。三文鱼去骨。|为方便，可置一筲箕中，放在煮土豆的锅子上，加盖。煮约10至12分钟，至熟透。拿出三文鱼沥干，用叉子拆散鱼肉。捞出土豆，沥干。|过筛压成蓉。加三文鱼肉和调料。置冰箱中冷藏1小时。中筋粉和水拌匀。|烤箱预热至200℃/395F。取出三文鱼混合物。分成12等分，搓成圆饼形。|抹上少许面粉水，黏上面包糠，排放于喷了油的焗盘上。|加已预热的烤箱中焗约15分钟。小心拿出烤箱，翻转鱼饼，继续焗多10分钟。酱汁材料拌匀。淋在三文鱼饼上吃，配沙拉菜。", "", "简易食谱", "咸鲜", 0, ["三文鱼400克", "土豆600克", "中筋粉2汤匙", "水2汤匙", "面包糠2量杯", "沙拉菜", "【调味料】", "鸡蛋2只", "柠檬皮蓉1个", "中筋粉2汤匙", "盐1/4茶匙", "白胡椒粉", "洋香菜1小札", "【酱汁】", "蛋黄酱5汤匙", "柠檬汁1汤匙", "法式芥辣酱1茶匙", "盐", "葱花"], ""],
+["凉拌莴笋", null, "", "凉拌", "莴笋", "", "莴笋心摘去叶子。莴笋心表皮粗纤维削掉。莴笋心切细丝，冷藏1至2小时。|红辣椒切片，蒜磨泥。红辣椒及蒜泥加入调料拌匀。|淋在莴笋丝拌匀。", "", "Carol 自在生活", "清淡", 1, ["莴笋心2支", "红辣椒1支", "蒜4-5瓣", "【调味料】", "酱油1.5大匙", "醋1大匙", "糖1大匙", "香油1大匙"], "凉拌"],
+["山药排骨杞子汤", null, "", "煮", "排骨 山药 玉米 红枣", "", "排骨冲水后，放入冷水中，中大火煮至排骨出血水和去杂质。|不用煮开。捞出，冲水洗净。沥干。|戴上胶手套，山药去皮切粗块。用一大深锅。|加材料，加盖，大火煮开后，转中小火，煲约1至1.5小时，或直至材料出味。|加盐调味。", "", "简易食谱", "咸鲜", 2, ["排骨560克", "山药480克", "玉米1条", "杞子10克", "红枣15克", "干瑶柱2粒", "蜜枣2粒", "姜片4至5片", "水2.5升", "盐", "排骨汆水", "杞子和红枣", "蜜枣", "山药"], "煮"],
+["香葱烙饼", null, "", "烙", "香葱 面粉 牛奶", "", "300克面粉加160克牛奶、3克酵母、糖、盐和油揉光滑，密封发约1小时。|排气分份松弛15分钟，擀薄，刷油撒葱花、盐和白胡椒。|卷紧后盘圆，再放15分钟，擀成小饼，醒发20分钟。|平底锅加盖小火干烙，每面约5至6分钟，饼身蓬松、两面上色即可。", "", "Carol 自在生活", "咸鲜", 3, ["面粉", "牛奶", "酵母", "糖", "盐", "油", "白胡椒", "葱"], "烙"],
+["蒜蓉蒸虾", null, "", "蒸", "鲜虾 大蒜", "", "如用冷冻虾，虾解冻。用剪刀剪去虾头的尖刺，虾脚，和修剪尾部，洗净沥干。|在虾的背部，从虾头到虾尾剪开虾壳。|把虾肉切开两片，去肠，用厨房纸抹干净。蒜蓉和腐乳拌匀，酿入虾肉中央。|加烧沸水的锅中，大火隔水蒸约8至10分钟。|视乎虾的大小而定。见虾壳转红色和虾肉转全白色。淋上少许熟油，洒下葱花。", "", "简易食谱", "咸鲜", 0, ["原只中虾10只", "腐乳1砖", "蒜蓉1又1/2茶匙", "葱花"], "蒸"],
+["香辣土豆丝", null, "", "", "土豆", "", "葱切小段，红辣椒切段，蒜切末。土豆切细丝，泡在水中10分钟。|加足量的沸水中焯水2至3分钟，捞出沥干冷却。|土豆丝加上红辣椒、蒜末及调料拌匀。|加葱末拌匀。冷藏2至3小时入味。", "", "Carol 自在生活", "香辣", 1, ["土豆400克", "葱1支", "红辣椒2个", "蒜3-4瓣", "【调味料】", "酱油1/2大匙", "辣豆瓣酱1茶匙", "糖1茶匙", "白醋1/2大匙", "香油1大匙"], ""],
+["番茄土豆鱼汤", null, "", "煮", "番茄 鱼 土豆 萝卜", "", "鱼洗净，用厨房纸抹干水分。两面洒少许盐，胡椒粉。预备沸水2公升。|热锅，中火略把鱼的两面煎至微黄色。|正当鱼煎好后，倒入沸水，滚后，转入一深锅，继续煲。|在原锅，加少许油，爆香姜片，下土豆和胡萝卜炒匀。|加番茄。加煲鱼的锅中，一起煮约30至40分钟。|水煮至1.5公升，或直至鱼已出味为止。下酌量的盐调味。洒下葱花。", "", "简易食谱", "咸鲜", 2, ["土豆1至2个", "番茄2个", "胡萝卜1条", "剥皮鱼2条500克", "姜3片", "沸水2公升", "胡椒粉", "盐", "葱花"], "煮"],
+["家常打卤面", null, "", "卤", "肉丝 香菇 萝卜 木耳 鸡蛋 面条", "", "肉丝加酱油、米酒和少量淀粉腌20分钟。香菇泡软，与胡萝卜、木耳一起切丝。|热油炒熟肉丝盛出，三种菜丝中小火炒2至3分钟。|倒入高汤，用酱油、盐、胡椒调味，煮开后盖锅焖15分钟，放回肉丝。|淀粉加等量水调开，边搅边倒入锅中。汤汁变浓后淋入打散的鸡蛋，煮熟撒葱花。|面条另煮，捞出浇上热卤汁。", "", "Carol 自在生活", "咸鲜", 3, ["面条", "猪肉丝", "干香菇", "胡萝卜", "木耳", "鸡蛋", "葱", "高汤", "米酒", "酱油", "盐", "白胡椒", "淀粉", "油"], "卤"],
+["椒盐虾", null, "", "", "虾 生菜", "", "虾剪去头尾，挑去肠脏。冲水洗净。用水冲10分钟。沥干。|用厨房纸吸水透彻。烧热半锅油至150℃。|可放一小块面包入热油中测试，约45秒转金黄。|小心放虾入热油中，炸至微黄。虾身卷缩。捞出放在厨房纸上，吸去余油。|虾放在铺了生菜的碟上，平均洒下椒盐和葱在虾上面。", "", "简易食谱", "咸鲜", 0, ["中虾8至9只", "生菜2片", "柠檬1/4个", "葱段", "幼盐1.5茶匙", "幼糖1茶匙", "五香粉1/8茶匙"], ""],
+["茶叶蛋", null, "", "", "茶叶 鸡蛋", "", "鸡蛋仔细洗净，加满水小火煮10分钟至熟。|煮好的鸡蛋用冷水冲凉。用大汤匙背将蛋壳平均敲出裂痕。|材料放入电饭锅内胆，加陈皮，八角及红茶叶。加调料拌匀。内锅放回电饭锅中。|选择炖功能约1小时30分钟。时间到再焖2至3小时。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋12颗", "陈皮3-4片", "八角2-3颗", "红茶叶5克", "水500毫升", "【调味料】", "酱油50毫升", "盐1/2大匙", "糖1大匙"], ""],
+["南瓜玉米浓汤", null, "", "煮", "玉米 南瓜 洋葱 牛奶", "", "南瓜去皮去籽，切小块。加水300毫升煮15分钟至软。洋葱切末。|无盐奶油下锅加热至融化，加洋葱末。中小火炒5至6分钟至软。|煮软的南瓜连同煮汁、炒软的洋葱及玉米粒放入料理机中。|搅打2至3分钟至细腻泥状。倒入锅中，加牛奶及调料。中火熬煮开。|盛入碗中可以洒些干欧芹装饰。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜250克", "洋葱1/4个", "玉米粒罐头1/2罐", "牛奶250毫升", "水300毫升", "无盐奶油20克", "【调味料】", "盐1/2茶匙", "粗粒黑胡椒粉1/8茶匙", "肉荳蔻"], "煮"],
+["花生酱拌面", null, "", "拌", "花生 面条", "", "葱洗净，切葱花。热水加入花生酱中搅匀。加酱油、糖、盐及白胡椒粉拌匀。|煮开一锅水，加干面条。煮开后加盖关小火，焖煮4至5分钟捞出。|煮好的面条放入事先调好的酱汁中拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["花生酱4大匙", "热水100克", "酱油1.5大匙", "糖2大匙", "盐1/8茶匙", "白胡椒粉", "干燥面条150克"], "拌"],
+["豉油鸡", null, "", "", "鸡", "", "鸡身擦干，腹内塞葱姜，表面抹绍兴酒。|深锅爆香葱姜蒜，加生抽、老抽、水、陈皮和冰糖，煮到冰糖化开。|鸡胸向下入锅，保持汤汁微沸，盖锅煮10分钟，再翻背面8分钟。|两侧鸡腿各朝下煮约13分钟，其间反复淋汁。根据鸡的大小续煮到腿根和胸肉熟透。|捞起稍凉斩块，淋热豉油汁。", "", "简易食谱", "咸鲜", 0, ["整鸡", "生抽", "老抽", "姜", "葱", "蒜", "冰糖", "绍兴酒", "陈皮"], ""],
+["红烧土豆", null, "", "红烧", "土豆 萝卜", "", "土豆和胡萝卜削皮切块，大小尽量接近。|热油先炒胡萝卜1至2分钟，再加土豆炒1分钟。|放八角，加150至200毫升水、2大匙酱油和少许糖，煮开。|盖锅中小火焖至土豆软熟，开盖收汁。", "", "Carol 自在生活", "咸鲜", 1, ["土豆", "胡萝卜", "八角", "酱油", "糖", "油"], "红烧"],
+["番茄豆腐蛋花汤", null, "", "煮", "番茄 豆腐 鸡蛋", "", "番茄洗净，沥干。切粗块，去籽。豆腐冲水，切块。|用一深锅，加水和上汤，煮开后，加番茄煮至稍变软。|随即下豆腐。待再滚后，关火。绕圈淋上蛋液，切勿停留一处。|用筷子或大汤匙轻轻推成蛋花。洒下盐调味。", "", "简易食谱", "咸鲜", 2, ["番茄2个", "豆腐150克", "鸡蛋1至2只", "水2杯", "上汤1杯", "盐"], "煮"],
+["生菜蛋炒饭", null, "", "炒", "生菜 萝卜 鸡蛋 米饭", "", "美生菜洗净，用蔬菜脱水篮将多余水分去除。|切约1厘米见方的丁状。胡萝卜刨成细丝。葱清成葱花。鸡蛋打散。|锅中倒约3大匙油，油热下蛋液倒入炒至5分熟。|胡萝卜丝及干饭下锅，中火炒匀。加葱翻炒1至2分钟。加调料，中大火炒匀。|加美生菜，中火快速翻炒15至20秒。", "", "Carol 自在生活", "咸鲜", 3, ["美生菜200克", "胡萝卜50克", "葱1支", "鸡蛋2个", "干饭250克", "【调味料】", "盐1/2茶匙", "酱油1大匙", "白胡椒粉1/8茶匙"], "炒"],
+["黑椒牛仔骨", null, "", "", "牛仔骨 洋葱 玉米", "", "牛仔骨洗净，沥干。切约1吋半长块。用腌料腌约15分钟。|热锅，快手铺平牛仔骨在锅中，不要重叠。大火把牛仔骨两面煎至八、九成熟。盛出盖好。|热油，中火下洋葱炒至透明，加西芹炒片刻，洋葱和西芹拨至锅边缘。|下蒜蓉和干葱蓉在锅中央爆香后，跟洋葱和西芹炒匀。洋葱和西芹拨至锅边缘。|下点油在锅中央，下黑胡椒粗粒爆香，跟洋葱炒片刻。|加鸡汤，煮至汁收干一些后，倒回牛仔骨。转大火炒，快手倒入芡汁勾芡。洒葱丝。", "", "简易食谱", "咸鲜", 0, ["牛仔骨300克", "洋葱1小个", "西芹1/2条", "蒜蓉1茶匙", "干葱蓉1茶匙", "鲜磨黑胡椒粗粒1茶匙", "鸡汤2汤匙", "葱丝", "【腌料】", "生抽2茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "绍兴酒1茶匙", "香油", "黑胡椒粉", "芡汁", "生抽1茶匙", "水2汤匙"], ""],
+["凉拌干丝", null, "", "凉拌", "豆干 芹菜 萝卜", "", "芹菜洗净，切去根部并将叶子摘除。胡萝卜刨成丝。豆干丝剪大段。|煮开一锅水，水开后放入豆干丝焯水5至6分钟捞出。|胡萝卜丝入沸水焯2分钟，加芹菜再焯水1分钟捞出。|调料加入拌匀。放凉后冷藏2至3小时入味。", "", "Carol 自在生活", "清淡", 1, ["豆干丝300克", "芹菜2颗", "胡萝卜50克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙", "糖1/4茶匙", "香油2大匙"], "凉拌"],
+["莲子排骨汤", null, "", "煮", "排骨 莲子", "", "葱洗净切段。新鲜莲子冲洗净。|煮开一锅水，猪小排放入焯水2分钟去血水，至变色捞出。|水1200毫升煮开。姜片，焯水好的猪小排及新鲜莲子放入。米酒及盐下锅。|加盖，外锅约2杯水放入电锅中炖40分钟。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排300克", "新鲜莲子200克", "葱1支", "姜2-3片", "水1200毫升", "【调味料】", "盐1茶匙", "米酒1大匙"], "煮"],
+["酸汤饺子", null, "", "", "芝麻", "", "葱切葱花、蒜磨泥。葱花、蒜泥、辣椒粉、熟白芝麻平均放到2个碗中。|液体植物油放入小锅中烧热。平均倒入2个碗中拌匀。|调料平均加入2个碗中搅匀。煮开一锅水。|水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。|中火煮开。水开之后加入1/2杯水再次煮开。|碗中加入2大汤杓的饺子汤，加煮好的饺子。", "", "Carol 自在生活", "咸鲜", 3, ["葱1支", "蒜5-6瓣", "辣椒粉2茶匙", "熟白芝麻2茶匙", "液体植物油2大匙", "【调味料】", "乌醋2大匙", "酱油2大匙", "糖1茶匙", "盐1/4茶匙", "白胡椒粉"], ""],
+["红酒炖牛肉", null, "", "炖", "牛肉 洋葱", "", "牛骨、洋葱加水煮开，撇沫后小火熬1小时，滤出高汤。|培根炒香，下洋葱、胡萝卜和牛肉块炒至表面上色，撒面粉炒匀。|加番茄泥、红酒、蒜末、香草和高汤，大火烧开，调入盐和黑胡椒。|转小火炖约60分钟至牛肉软烂，最后放入用橄榄油炒过的蘑菇再煮10分钟。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉", "牛骨", "培根", "洋葱", "胡萝卜", "蘑菇", "大蒜", "番茄", "红葡萄酒", "面粉", "百里香", "月桂叶", "盐", "黑胡椒", "橄榄油"], "炖"],
+["老虎菜", null, "", "", "黄瓜", "", "红辣椒及青辣椒洗净去蒂头去籽，切丝。香菜洗净沥干，切段。|黄瓜洗净，切丝。葱白切丝。蒜切末。|切好的红辣椒、青辣椒、香菜、黄瓜、葱白及蒜放入碗中。加调料拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["红辣椒1支", "青辣椒2支", "香菜2颗", "黄瓜1条", "葱白1支", "蒜2-3瓣", "【调味料】", "盐1/4茶匙", "酱油1大匙", "白醋1大匙", "糖1大匙", "香油1大匙"], ""],
+["猴头菇红枣鸡汤", null, "", "煮", "鸡肉 红枣", "", "干猴头菇泡水-3小时变软，撕成小块。|入沸水焯10分钟捞出。水倒入锅中，加全鸡及姜片。|加米酒及盐，煮开之后转小火。加盖炖40分钟。|红枣及枸杞下锅，小火炖20分钟。", "", "Carol 自在生活", "咸鲜", 2, ["全鸡1只", "干燥猴头菇40克", "姜3-4片", "红枣8-10粒", "枸杞1小把", "水1600克", "【调味料】", "米酒1大匙", "盐1茶匙"], "煮"],
+["香菇卤肉饭", null, "", "卤", "香菇 五花肉 鸡蛋 米饭", "", "五花肉放入1000毫升的沸水中煮25分钟至熟捞出。|切细条。干香菇泡水10分钟变软，切碎。|蒜及红葱头切末。锅里放3至4大匙油，下蒜及红葱头爆香。|加香菇碎翻炒1至2分钟。下肉丁炒匀。|加调料及煮五花肉的汤煮到沸腾。加盖转小火炖40分钟。|此卤肉燥可以随意淋在米饭或烫青菜上。", "", "Carol 自在生活", "咸鲜", 3, ["猪五花肉500克", "干香菇5-6朵", "蒜5-6瓣", "红葱头4-5瓣", "煮五花肉的汤600毫升", "【调味料】", "酱油120毫升", "米酒2大匙", "糖50克"], "卤"],
+["蜜汁烤鸡腿", null, "", "烤", "鸡腿 番茄", "", "鸡腿肉背面划开到看见骨头，腌与烤的时候才容易透。葱切大段，蒜切片。|鸡腿肉加上材料及调料拌匀冷藏腌1晚入味。|要烤之前先将腌好的鸡腿肉从冰箱取出回复室温。烤盘上铺上一张锡箔纸，垫上铁网架，旁边放一杯热水。|腌好的鸡腿肉皮朝上铺在铁网架上，放入预热到200℃的烤箱中。|烘烤15分钟后将烤盘取出，在肉的两面都刷上一层蜂蜜。鸡腿肉翻面，放入烤箱，烤箱温度调整成180℃。|继续烘烤15分钟后再度翻面并刷上一层蜂蜜再放入烤箱。烘烤6至8分钟至表皮金黄。", "", "Carol 自在生活", "清甜", 0, ["鸡腿5支", "葱1支", "姜2片", "蒜2瓣", "【调味料】", "酱油50毫升", "米酒2大匙", "蜂蜜2大匙", "番茄酱2大匙", "黄糖1大匙", "盐1/2茶匙", "辣椒粉1/4茶匙", "香油1大匙", "蜂蜜"], "烤"],
+["凉拌黑木耳", null, "", "凉拌", "木耳", "", "姜及蒜切末，葱及红辣椒切小段。新鲜黑木耳切小块。|黑木耳放入沸水中煮10分钟捞出沥干。|调料及辛香材料加入拌匀。密封冷藏1天入味。", "", "Carol 自在生活", "清淡", 1, ["新鲜黑木耳200克", "姜2片", "蒜2-3瓣", "葱1支", "红辣椒2支", "【调味料】", "盐1/4茶匙", "酱油1大匙", "白醋1/2大匙", "糖1/2茶匙", "香油1大匙"], "凉拌"],
+["酸菜鸡汤", null, "", "煮", "鸡肉 酸菜 香菇", "", "酸菜冲洗净切小块，香菇冲洗净。全鸡洗净备用、葱切段。|全鸡下锅，加水、葱及姜。加酸菜、香菇及调料。|中小火煮开，表面浮沫撇净。盖锅小火炖1小时。", "", "Carol 自在生活", "咸鲜", 2, ["全鸡一只", "酸菜150克", "姜3-4片", "葱1支", "鲜香菇120克", "水1500克", "【调味料】", "米酒2大匙", "盐1/2茶匙"], "煮"],
+["酸辣香蒜拌面", null, "", "拌", "黄瓜 萝卜 花生 芝麻 面条", "", "黄瓜及胡萝卜切丝，熟花生米切碎。蒜磨泥。|蒜泥、辣椒粉及熟白芝麻放入碗中4.2大匙液体植物油加热至七分热，加拌匀。|酱油、乌醋、糖及盐加入拌匀。|煮开一锅水，加干面条。煮开后加盖关小火，焖煮4分钟。|煮好捞出沥干放入碗中。加黄瓜及胡萝卜丝。加酱料及花生碎拌匀。", "", "Carol 自在生活", "香辣", 3, ["黄瓜2条", "胡萝卜1/2个", "熟花生米2大匙", "蒜5-6瓣", "辣椒粉1茶匙", "熟白芝麻1茶匙", "液体植物油2大匙", "酱油2大匙", "乌醋1大匙", "糖1/2大匙", "盐1/4茶匙", "干面条160克"], "拌"],
+["干煎香草鸡柳", null, "", "煎", "鸡柳 鸡蛋", "", "刀抵住鸡里脊肉的筋膜往前推，白色筋膜剃除。|加盐及黑胡椒粉揉均匀腌10分钟。干香草加入鸡蛋中搅匀。|腌好的鸡肉表面沾裹一层薄面粉。裹上一层香草蛋液。|平底锅倒2至3大匙油，油热下鸡肉。中小火煎至两面金黄熟透。", "", "Carol 自在生活", "咸鲜", 0, ["鸡里脊300克", "鸡蛋2个", "干燥香草1大匙", "盐1/3茶匙", "黑胡椒粉1/8茶匙"], "煎"],
+["苏格兰蛋", null, "", "", "萝卜 洋葱", "", "鸡蛋煮熟，放凉剥壳。洋葱切碎，加猪肉末、少许蛋液、面包糠、盐和胡椒拌匀。|鸡蛋薄裹面粉，包上肉馅捏紧，依次裹面粉、蛋液和面包糠。|中小火炸约5至6分钟至外皮金黄，确认肉馅熟透后沥油。|蔬菜煮软后放咖喱块，小火搅至浓稠，配切开的肉包蛋。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋", "猪肉末", "洋葱", "面包糠", "盐", "黑胡椒", "面粉", "咖喱块", "蔬菜", "油"], ""],
+["竹笋排骨汤", null, "", "煮", "排骨 竹笋", "", "葱洗净切段。竹笋剥去外壳，较老的外皮削掉，逆纤维切片状。|煮开一锅水，猪小排焯水去血水至变色捞出。|水2500毫升煮开。姜片，焯水好的猪小排及竹笋片放入。|米酒及盐加入煮开。加盖，小火炖50分钟。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排800克", "竹笋1支", "葱2支", "姜3-4片", "水2500毫升", "【调味料】", "盐2茶匙", "米酒2大匙"], "煮"],
+["香葱蛋炒饭", null, "", "炒", "香葱 鸡蛋 米饭", "", "葱洗净沥干，切葱花。冷饭翻松。鸡蛋打散。锅中倒3大匙油，蛋液倒入炒散。|鸡蛋略炒至半熟就将翻松的饭倒入快速翻炒。用中小火，边炒边将饭翻松捣散。|调料加入炒匀。加葱，中火翻炒1至2分钟。加酱油，大火炒匀。", "", "Carol 自在生活", "咸鲜", 3, ["葱2-3支", "冷饭450克", "鸡蛋2个", "【调味料】", "盐1/3茶匙", "白胡椒粉1/4茶匙", "酱油1大匙"], "炒"],
+["海皇粉丝煲", null, "", "煲", "粉丝 鱿鱼 虾米 芹菜", "", "粉丝泡水变软。葱切段、芹菜切段、蒜剁碎、辣椒切小段。|虾子摘去头剥除外壳，由背后横剖去除沙线。鱿鱼去除内脏切条。调料汁材料放入碗中拌匀。|粉丝变软后捞出剪小段，加1大匙酱油及1茶匙食用油拌匀。|烧开水放入葱姜片，水开后放入虾及鱿鱼烫熟捞出。|锅中倒2至3大匙油，油热下虾头炒出虾油，虾头捞出。加蒜末及辣椒段炒香。加虾米炒匀。|加粉丝翻炒1至2分钟。加烫熟的虾仁鱿鱼及调料汁炒匀。炒至汤汁收干就放入葱段及芹菜段。大火翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["粉丝2把", "虾350克", "鱿鱼1条", "虾米1大匙", "蒜5-6瓣", "葱1支", "芹菜2支", "辣椒1-2根", "调料汁", "酱油1/2大匙", "蚝油1/2大匙", "糖1茶匙", "白胡椒粉", "水100毫升"], "煲"],
+["鲜奶蒸蛋", null, "", "蒸", "鸡蛋", "", "姜片放入冷水中。加酱油及昆布粉拌匀。|煮开晾凉。鸡蛋加盐打散。加鲜奶拌匀。|用滤网过筛。鲜奶蛋液平均倒入磁杯中。|磁杯表面密封包覆一层铝箔纸。蒸锅中装满水，里面放入一个铁网架。|蒸锅的水烧大滚，磁杯放在铁网架上，加盖转成微火蒸10分钟。|时间到关火，直接焖10分钟才取出。淋上事先做好的调味酱汁趁热食用。", "", "Carol 自在生活", "清淡", 1, ["鸡蛋3颗", "鲜奶300克", "盐1/2茶匙", "水100克", "姜1片", "酱油1/4茶匙", "昆布粉1/4茶匙"], "蒸"],
+["鸡绒玉米浓汤", null, "", "煮", "玉米 面粉 鸡胸", "", "鸡胸肉仔细剁成泥状。无盐奶油下锅小火加热融化。|面粉下锅，小火用打蛋器拌匀。|分数次将牛奶加入拌匀。水加入搅匀煮开。玉米粒罐头及鸡胸肉泥加入拌匀煮开。|加调料小火再煮2至3分钟。", "", "Carol 自在生活", "咸鲜", 2, ["无盐奶油20克", "低筋面粉20克", "鲜奶200毫升", "水400克", "玉米粒罐头1/2罐", "鸡胸肉150克", "【调味料】", "盐1/2茶匙", "黑胡椒粉"], "煮"],
+["麻酱面", null, "", "", "芝麻 花生 面条", "", "芝麻酱、花生酱、糖及盐放入碗中。|加酱油及乌醋搅匀。加入热水调成略稀的状态。|葱切末。蒜磨泥。蒜泥加入芝麻酱中拌匀。|面条放入沸水中煮4至5分钟至熟捞出。|淋上芝麻酱及2大匙煮面水，撒上葱花。食用前搅匀。", "", "Carol 自在生活", "咸鲜", 3, ["芝麻酱2大匙", "花生酱1/2大匙", "糖1/2大匙", "盐1/8茶匙", "酱油1大匙", "乌醋1大匙", "热水2大匙", "面条120克"], ""],
+["云南腌菜炒肉末", null, "", "炒", "肉末 洋葱 番茄", "", "蒜切末、洋葱及番茄切小丁。云南腌菜切碎、葱切葱花、香菜切小段。|锅中倒1大匙油，油热下肉末炒熟盛出。|洋葱下锅，中小火炒2至3分钟。|加番茄丁及云南腌菜炒匀，续炒2至3分钟收干。|加肉末及调料炒匀。加葱快炒10秒。盛盘撒上香菜。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末200克", "蒜2-3瓣", "洋葱1/2个", "番茄1/2个", "云南腌菜40克", "葱1/2支", "香菜1颗", "【调味料】", "酱油1/2茶匙", "盐1/4茶匙"], "炒"],
+["苦瓜炒蛋", null, "", "炒", "苦瓜 鸡蛋", "", "苦瓜去籽，斜切薄片。加1/4茶匙盐拌匀放置15分钟。|腌出来的水挤掉。鸡蛋加调料搅匀。|锅中倒2至3大匙油，油热下苦瓜。中火翻炒1至2分钟，蛋液下锅。|中火煎至蛋液底部凝固，就翻炒1至2分钟至蛋熟。", "", "Carol 自在生活", "咸鲜", 1, ["苦瓜250克", "鸡蛋2个", "【调味料】", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["番茄金针排骨汤", null, "", "煮", "排骨 番茄", "", "煮开一锅水，猪小排焯水至变色捞出。葱切段，番茄洗净去蒂切大块。|干金针泡清水变软，用沸水煮5分钟捞出沥干。|清水2500毫升煮开，加葱及姜片。排骨下锅，加调料。|大火煮开之后转成小火再煮45分钟。金针及番茄下锅，小火熬煮15分钟。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排600克", "番茄450克", "干燥金针50克", "葱1-2支", "姜3-4片", "清水2500毫升", "【调味料】", "米酒2大匙", "盐1茶匙"], "煮"],
+["上海菜饭", null, "", "", "腊肉 虾米 上海青", "", "白米洗净沥干，加480克水泡1至2小时。米连同水及米酒放入乐炊铸铁锅中，洗净的腊肉放在上方。|中火煮开，加盖小火烹煮12分钟，关火焖10分钟。|腊肉取出，米饭从下方往上翻松。腊肉切碎。上海青洗净沥干切碎，蒜切碎。|另取乐炊锅，加2大匙油，油热下蒜末及虾米炒香。|加腊肉末，小火翻炒2至3分钟让油脂出来。加上海青翻炒1至2分钟。加调料炒匀。|煮好的白饭下锅，中大火炒匀。加盖，小火焖3至5分钟。", "", "Carol 自在生活", "咸鲜", 3, ["白米2杯", "水480克", "米酒3大匙", "自制腊肉1块", "虾米10克", "上海青150克", "蒜2-3瓣", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["盐水鸡胗", null, "", "", "鸡胗", "", "八角+花椒粒+盐放在锅里小火翻炒3至4分钟，冷却。|炒香的盐及香料、米酒倒入洗净沥干的鸡胗中。|密封冷藏腌一夜入味。葱切段、姜切片。|水下锅，加葱、姜片及腌好的鸡胗。|煮开后转中小火再煮20分钟，关火静置冷却。完全放凉后捞出冷藏一夜。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胗400克", "盐12克", "八角2个", "花椒粒1茶匙", "米酒2大匙", "葱1支", "姜5-6片", "水300克"], ""],
+["凉拌西兰花", null, "", "凉拌", "西兰花", "", "西兰花切小朵用淡盐水泡一下洗净，太老的外皮撕去。蒜切末，红辣椒切末。|烧开水，处理好的西兰花分次焯水10秒钟捞出过冰水。|西兰花捞出沥干放入大碗中。依次将调料加入拌匀。|放冰箱1至2小时入味。", "", "Carol 自在生活", "清淡", 1, ["西兰花1颗", "蒜2瓣", "红辣椒1支", "【调味料】", "橄榄油2大匙", "盐及黑胡椒"], "凉拌"],
+["土豆紫菜蛋花汤", null, "", "煮", "紫菜 土豆 虾皮 鸡蛋", "", "土豆去皮刨成细丝。葱切葱花。水煮开，加虾皮及土豆细丝。|中火煮开加入调料拌匀，小火煮10分钟。鸡蛋打散下锅，边加边调成蛋花。|加紫菜及葱花再煮1分钟。关火加入香油。", "", "Carol 自在生活", "咸鲜", 2, ["土豆1个", "虾皮1小把", "紫菜1小把", "鸡蛋2个", "水800毫升", "葱1/2支", "【调味料】", "盐1/2茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙", "香油1茶匙"], "煮"],
+["鱼片蔬菜粥", null, "", "", "鱼片 萝卜 香菇 上海青 鲷 虾米", "", "白萝卜切片。姜切片。新鲜香菇切片、上海青切碎。|鲷鱼切薄片，加盐、米酒、淀粉拌匀备用5.1800克的水煮开，加姜片及洗净的米。|加白萝卜片及虾米，中火煮开。转小火，加盖熬煮约25分钟至米软烂。|加香菇、上海青及盐、米酒、白胡椒粉、香油拌匀。|中小火再煮3至4分钟至沸腾。鲷鱼片下锅，中火煮2至3分钟至鱼片熟。", "", "Carol 自在生活", "咸鲜", 3, ["白萝卜200克", "老姜一块", "新鲜香菇5-6朵", "上海青200克", "鲷鱼肉250克", "虾米1小把", "水1800克", "米150克", "【调味料】", "盐1/4茶匙", "米酒1大匙", "淀粉1/2茶匙", "盐1茶匙", "白胡椒粉1/8茶匙", "香油1茶匙"], ""],
+["香酥炸鸡排", null, "", "炸", "鸡排 鸡胸 鸡蛋", "", "鸡胸肉横剖成二半，每一半再横剖不切断展开成蝴蝶状。|背在鸡肉片上交错敲一敲将肉敲松。蒜切片，姜切片，葱切段。|加葱段、姜片、蒜片、调料、鸡蛋拌匀。|加淀粉抓捏均匀，冷藏腌一夜入味。料理前将腌好的鸡肉从冰箱取出搅匀。|鸡肉片展开沾上一层面包粉压紧实。锅中倒入液体植物油，加热至木筷放入会有小气泡的程度，放入鸡排。|中火炸至一面定型再翻面，继续炸至两面金黄。捞出移至网架。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉2个", "鸡蛋1个", "葱1支", "姜2-3片", "蒜4-5瓣", "【调味料】", "米酒2大匙", "酱油1大匙", "盐1/2茶匙", "糖1茶匙", "白胡椒粉1/4茶匙", "淀粉2大匙"], "炸"],
+["香椿拌豆腐", null, "", "拌", "豆腐", "", "香椿芽洗净，沸水焯熟后过凉，挤干切末。|豆腐切块，焯过水，沥干放入盘中。|用酱油、乌醋、糖和香油拌成汁，按口味补盐。|豆腐上铺香椿末，淋汁后轻轻拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["嫩豆腐", "香椿芽", "盐", "酱油", "乌醋", "糖", "香油"], "拌"],
+["番茄鸡汤", null, "", "煮", "鸡肉 番茄 鸡腿", "", "番茄洗净去蒂切大块，葱切段。切块鸡腿。|鸡腿肉用沸水焯水3至5分钟去除血水捞出。|焖烧锅内锅倒入水1000毫升煮开。姜片，番茄，鸡腿及调料下锅。|移至瓦斯炉上加热至沸腾。盖好内盖，小火炖20分钟后关火。|焖烧锅内锅移至焖烧锅中。盖好焖烧锅外盖焖40至45分钟至鸡腿软熟。", "", "Carol 自在生活", "咸鲜", 2, ["番茄600克", "切块鸡腿600克", "葱1支", "姜2-3片", "水1000克", "【调味料】", "米酒1大匙", "盐1茶匙"], "煮"],
+["红烧牛肉面", null, "", "红烧", "牛腩 番茄 洋葱 萝卜 面条", "", "牛腩焯水去浮沫，切块。番茄、洋葱和姜切块炒香，加牛腩煸至表面上色。|加水没过牛腩，放酱油、盐和八角。另锅炒香甜辣酱与豆瓣酱，再倒进汤里。|加冰糖炖约90分钟，放入胡萝卜再炖30分钟，至牛肉软烂。|面条另煮熟放进碗里，浇上牛腩和热汤，撒青蒜末。", "", "Carol 自在生活", "咸鲜", 3, ["牛腩", "番茄", "洋葱", "胡萝卜", "青蒜", "姜", "酱油", "甜辣酱", "辣豆瓣酱", "冰糖", "八角", "盐", "面条", "油"], "红烧"],
+["什蔬炒猪肚", null, "", "炒", "猪肚 玉米 笋 萝卜 青椒", "", "蒜切片、辣椒切段、葱切段。|玉米笋放入沸水中，中小火煮5至6分钟至熟捞出。|玉米笋斜切片、胡萝卜切片、青椒去蒂去籽切菱形。熟猪肚切条。|锅中倒3大匙油，油热下胡萝卜片，中火翻炒3至4分钟。|蒜片、辣椒段及葱下锅，中小火翻炒1分钟。|加玉米笋及青椒及水，中火翻炒1至2分钟。加猪肚及调料炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["熟猪肚1/2个", "蒜4-5瓣", "辣椒1支", "葱1支", "玉米笋100克", "胡萝卜45克", "青椒50克", "水2大匙", "【调味料】", "盐1/2茶匙", "米酒1大匙", "糖1/4茶匙", "白胡椒粉1/8茶匙", "洒上面粉仔细搓揉将黏液洗去", "捞起"], "炒"],
+["蓑衣黄瓜", null, "", "", "黄瓜", "", "黄瓜洗净，切去头尾。整段间隔均匀垂直切至筷子的位置。|黄瓜翻面，整段间隔均匀45度角斜切至筷子的位置。|切完后就可以将黄瓜拉开成蓑衣状，放盘子中。|香菜洗净切小段、葱洗净切小段、蒜切碎，与红辣椒粉一起放入小碗中。|锅中倒植物油，油热下八角及花椒粒炒香，八角及花椒粒捞出。|热油浇淋在碗中。加酱油、乌醋、盐及糖拌匀完成酱料。酱料淋在黄瓜上。", "", "Carol 自在生活", "咸鲜", 1, ["黄瓜2条", "香菜1颗", "葱1支", "蒜2-3瓣", "辣椒粉1茶匙", "植物油3大匙", "八角2个", "花椒粒1/2茶匙", "【调味料】", "酱油1大匙", "乌醋1大匙", "盐1/4茶匙", "糖1茶匙"], ""],
+["木耳山药煲鸡汤", null, "", "煲", "木耳 鸡肉 红枣 莲子", "", "鸡去皮，放入沸水中略煮汆水，去血水。捞出沥干。|其他材料洗净，跟鸡一起放入深锅中，加清水。|大火煮开后，转中小火，煲2至2.5小时。加少许盐调味。", "", "简易食谱", "咸鲜", 2, ["鸡1/2只", "白背木耳10克", "干淮山30克", "杞子3茶匙", "蜜枣2粒", "红枣1汤匙", "白莲子2汤匙", "清水2公升", "盐"], "煲"],
+["芹菜叶鲜肉水饺", null, "", "", "鲜肉 芹菜叶 萝卜 绞肉 鸡蛋 饺子皮", "", "胡萝卜磨泥。芹菜叶洗净剁碎。葱切小段，姜剁碎。猪肉末剁细至有黏性产生。|葱、姜末、鸡蛋及米酒加入肉末中拌匀。|胡萝卜、芹菜及余下调料加入搅匀。面皮中间装上适当馅料，两边的面皮捏紧。|盘子上洒一些中筋面粉，包好的饺子放在撒上面粉的盘子中。|煮开一锅水。水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。|中火煮开。水开之后加入1/2杯水再次煮开即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["胡萝卜50克", "芹菜叶100克", "葱2-3支", "姜2-3片", "猪肉末300克", "鸡蛋1个", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/3茶匙", "白胡椒粉1/8茶匙", "淀粉1大匙", "香油2大匙", "饺子皮50-60片", "自制饺子皮", "饺子皮"], ""],
+["茄汁鸡翅", null, "", "", "鸡翅 番茄", "", "鸡中翅中央肉较厚部位切一刀。加米酒、盐及白胡椒粉拌匀。|腌30分钟。番茄酱料材料拌匀。|平底锅倒约2至3大匙油，油热下鸡翅。|中火煎至两面金黄。加番茄酱料及水100克拌匀。|加盖，中小火焖煮至酱料收干。", "", "Carol 自在生活", "酸甜", 0, ["鸡中翅300克", "水100克", "【鸡翅腌料】", "米酒1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "番茄酱料", "番茄酱3大匙", "糖1大匙", "白醋1大匙"], ""],
+["蒸水蛋", null, "", "蒸", "鸡蛋", "", "鸡蛋和200毫升水拌匀。过筛去泡，或用匙羹掏走表面的气泡。|蛋液倒入一个15厘米/6吋的瓷碗中。|加1杯水入锅中。铁架上放上盛鸡蛋的瓷碗。盖好锡纸。自然放压10分钟。|活塞下降，打开盖。小心拿出蒸蛋。用香菜装饰，淋上生抽。", "", "简易食谱", "咸鲜", 1, ["鸡蛋2只", "水200毫升", "水1杯", "生抽", "香菜"], "蒸"],
+["白萝卜鸡汤", null, "", "煮", "鸡肉 白萝卜", "", "白萝卜去皮，切小块。鸡肉入沸水焯2至3分钟去血水捞出。|冷水1500毫升，葱及姜片下锅。|焯水好的鸡肉，白萝卜，米酒及盐下锅，中火煮开。盖锅小火炖40至45分钟。", "", "Carol 自在生活", "咸鲜", 2, ["鸡半只600-650克", "白萝卜400克", "姜3-4片", "葱2支", "冷水1500毫升", "【调味料】", "米酒2大匙", "盐1.5-2茶匙"], "煮"],
+["小米粥", null, "", "", "小米", "", "糯小米淘洗净。|水煮开，糯小米放入拌匀。|中小火持续煮20至25分钟，烹煮过程不时搅动至糯小米煮软。", "", "Carol 自在生活", "咸鲜", 3, ["糯小米100克", "水1500克"], ""],
+["脆皮鸡腿", null, "", "", "鸡腿", "", "调料倒入鸡全腿中。用手仔细揉均匀。密封约腌2小时入味。|腌好的鸡腿从冰箱取出确实回温。烤盘铺放网架，鸡腿皮朝上放网架上。|送入预热至220℃的烤箱烤45至50分钟至表皮金黄。", "", "Carol 自在生活", "咸鲜", 0, ["鸡全腿4支", "【调味料】", "米酒2大匙", "盐2/3茶匙", "糖1/4茶匙", "白胡椒粉1/4茶匙"], ""],
+["凯撒沙拉", null, "", "", "生菜 鸡蛋 培根", "", "鸡蛋放入沸水中煮8至10分钟至熟。剥壳切小块。培根切丁，放入平底锅炒至金黄酥脆。|吐司切丁放入气炸锅中，150℃烘烤8至10分钟至金黄酥脆。|萝美生菜青洗净沥干切小块备用制作凯撒酱。|蒜剁碎切末，油渍鳀鱼背压成泥。凯撒酱材料放入碗中拌匀。|萝美生菜放入大碗中，淋上凯撒酱拌匀。|加面包丁、培根碎、鸡蛋。在撒上帕米桑奶酪粉。", "", "Carol 自在生活", "咸鲜", 0, ["萝美生菜1/2个", "鸡蛋2个", "培根3片", "吐司2片", "凯萨酱", "蛋黄酱3大匙", "油渍鳀鱼3条", "蒜2-3瓣", "黄芥末1茶匙", "柠檬汁1大匙", "红酒醋1茶匙", "帕米桑奶酪粉2大匙", "黑胡椒粉"], ""],
+["青木瓜红枣鸡汤", null, "", "煮", "鸡肉 红枣", "", "鸡肉半只切块，青木瓜去皮去仔切块。烧开水，加2片姜片煮开。|切块的鸡肉放入焯水至变色就可以捞出。起一锅水煮开。|水开就将事先焯水好的鸡肉块及余下姜片放入。绍兴酒，盐及红枣下锅。|盖锅小火炖20分钟。切块的青木瓜下锅。|盖锅小火炖15至20分钟至青木瓜软。", "", "Carol 自在生活", "咸鲜", 2, ["鸡半只", "青木瓜1/2个", "姜片4-5片", "红枣1大把", "【调味料】", "绍兴酒2大匙", "盐3/4茶匙"], "煮"],
+["大阪烧", null, "", "烧", "猪肉 肉片 包菜 山药 鸡蛋 面粉", "", "猪肉片加入腌猪肉调料拌匀腌10分钟。包菜洗净沥干切细丝，葱切葱花。|山药去皮取150克磨泥。材料及调料放入盆中拌匀。|蛋黄酱用小塑料袋装好打一个结，前端剪一个小开口。|平底锅放入少许油，油热用大汤匙舀取面糊放入。|小火煎到底部完全固定才翻面。煎到两面金黄。|煎好在饼上依次刷上一层酱油膏，撒上海苔粉，交错挤上蛋黄酱，撒上柴鱼片就可以装盘。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉片100克", "包菜5-6片", "葱1-2支", "山药泥150克", "鸡蛋2颗", "低筋面粉150克", "水100克", "酱油1/2大匙", "米酒1/2大匙", "【调味料】", "盐1/2茶匙", "蛋黄酱", "海苔粉", "酱油膏", "柴鱼片"], "烧"],
+["豆皮蒸肉卷", null, "", "蒸", "豆皮 绞肉", "", "猪肉末剁到发黏，拌入葱姜末、酱油、米酒、盐、白胡椒、香油和淀粉。|香菜切碎拌入肉馅，豆皮铺平，均匀抹上馅料。|从一侧卷紧，收口朝下排入蒸盘。|水开后大火蒸15分钟，中心熟透后再切段。", "", "Carol 自在生活", "咸鲜", 0, ["豆皮", "猪肉末", "香菜", "葱", "姜", "酱油", "米酒", "盐", "白胡椒", "香油", "淀粉"], "蒸"],
+["盐水煮花生", null, "", "煮", "花生", "", "带壳花生搓洗掉泥沙，沥干。|每公斤花生加约2升水和2大匙盐，搅匀煮开。|加盖转中小火煮约40分钟，剥一颗确认软熟，按口感延长时间。", "", "Carol 自在生活", "咸鲜", 1, ["带壳花生", "盐"], "煮"],
+["韭葱番茄鸡汤", null, "", "煮", "鸡肉 番茄 鸡胸", "", "鸡胸肉切块，用少许盐和胡椒粉拌匀。|用一深锅，以中小火烧热。下黄油，融化后，加韭葱。|边煮边炒香，约2分钟。切勿烧焦。|炉火调至大火，爆香蒜蓉，下鸡肉，煮至表面转颜色，7至8成熟。|加番茄粒，鸡汤，煮开后，加盖，转小火，煮多5分钟，鸡肉变稔。|加盐，胡椒粉调味。洋香菜装饰。", "", "简易食谱", "咸鲜", 2, ["鸡胸肉1件120克", "韭葱1条", "蒜1粒", "黄油1汤匙", "意大利番茄粒400克", "黄糖1茶匙", "鸡汤3杯", "盐", "胡椒粉", "洋香菜"], "煮"],
+["香芋腊味饭", null, "", "", "腊肠 芋头 米饭", "", "广式腊肠、肝肠及蒜味香肠淋上1大匙米酒，大火蒸20分钟。|略放凉后切小段。芋头切小丁4白米洗净沥干，与水倒入电饭锅内胆。|加调料拌匀。选择标准煮饭模式。时间到再保温15分钟，饭从底部翻均匀。", "", "Carol 自在生活", "咸鲜", 3, ["广式腊肠1条", "肝肠1条", "蒜味香肠1条", "芋头300克", "米2杯", "水480毫升", "【调味料】", "米酒1大匙", "盐1/2茶匙", "蚝油1大匙", "糖1/2茶匙"], ""],
+["清蒸巴沙鱼", null, "", "清蒸", "巴沙鱼", "", "蒜切末、辣椒切段、葱切丝、姜切丝。巴沙鱼冲洗净沥干多余的水，切段。|加腌料、盐、绍兴酒、白胡椒粉及姜丝拌匀，腌20分钟。|腌好的巴沙鱼铺放在盘中。|大火蒸8至10分钟至熟，盘中蒸出来的多余汤汁倒掉。|淋上事先调好的酱汁。小锅中烧热1大匙油。|蒜末、辣椒及葱丝铺放在巴沙鱼上，热油浇淋在蒜末及葱上。", "", "Carol 自在生活", "清淡", 0, ["巴沙鱼2片", "姜2-3片", "蒜3-4瓣", "辣椒1支", "葱1支", "【调味料】", "淋酱", "冷开水2茶匙", "酱油2茶匙", "糖1/4茶匙", "盐1/4茶匙", "绍兴酒1大匙", "白胡椒粉1/8茶匙"], "清蒸"],
+["蒜拌包菜", null, "", "拌", "包菜 芝麻", "", "蒜切末。包菜洗净剥小块。烧开水，水开后放入包菜。|中火煮40至50秒捞出沥干，盛入大碗中。|植物油中小火煮至冒烟程度关火。蒜末及调料放入包菜上方。|热油淋在蒜末上，加熟白芝麻。材料拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["包菜350克", "蒜3-4瓣", "熟白芝麻1茶匙", "植物油2大匙", "【调味料】", "盐1/3茶匙", "鸡粉1/4茶匙"], "拌"],
+["水果玉米排骨汤", null, "", "煮", "排骨 玉米", "", "水果玉米洗净，切段。葱切大段，姜切片。|猪小排入沸水焯3至4分钟，捞出冲洗净。猪小排、葱及姜片放入汤锅中。|加水及调料煮开。加盖小火焖煮1.5小时。|加水果玉米煮开，加盖再煮15分钟至玉米熟。出锅前撒上白胡椒粉及葱。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排400克", "水果玉米2根", "葱1支", "姜3-4片", "水1500毫升", "【调味料】", "米酒2大匙", "盐1茶匙", "白胡椒粉"], "煮"],
+["干炒牛河", null, "", "炒", "河粉 牛肉 洋葱 豆芽 玉米", "", "牛肉洗净，沥干。横纹切薄片，用腌料腌约15分钟。|热锅，牛肉铺平在锅里面，不要重叠。中大火把两面煎至八成熟。不用炒的方法，而是煎。|让牛肉停留片刻，底面煎好才转另一面。牛肉又不会出水。煎好就盛出。|热锅，下洋葱炒至变软。加姜丝，银芽炒熟。洋葱和银牙拨至锅边，下河粉在锅中，炒热后，材料炒匀。|下调料炒匀。要自己试味，不够味的话，可以再加生抽。|但老抽不适宜加得太多，否则有苦味。加葱段，炒至些微变软。倒回炒好的牛肉拌匀。", "", "简易食谱", "咸鲜", 3, ["河粉500克", "牛肉150克", "洋葱1/2个", "银芽120克", "姜丝", "葱段", "【腌料】", "生抽2又1/2茶匙", "老抽1/4茶匙", "玉米淀粉1茶匙", "糖3/4茶匙", "水2茶匙", "香油", "【调味料】", "生抽2汤匙", "老抽1汤匙", "盐", "糖1茶匙"], "炒"],
+["椒盐蒸鸡", null, "", "蒸", "鸡腿", "", "葱白切丝，葱绿切葱花，姜切丝。鸡腿肉表面切2至3道。|盐及花椒粒下锅，小火翻炒2至3分钟。|炒香的花椒盐、调料、葱丝及姜丝加入鸡腿中揉均匀。|腌30分钟入味。腌好的鸡腿连同酱料倒入盘中。|大火蒸25至30分钟至熟。出锅前表面撒上葱末。", "", "Carol 自在生活", "咸鲜", 0, ["鸡腿4支", "葱1支", "姜3-4片", "花椒粒1茶匙", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙"], "蒸"],
+["气炸锅炸豆腐", null, "", "炸", "豆腐", "", "葱切葱花、香菜切小段、辣椒切碎、蒜剁碎。|切好的辛香材料放入碗中，加酱油、蚝油、白醋、糖拌匀。|板豆腐切小方块。每一小块豆腐表面抹上一层植物油。|排放在气炸锅中，180℃烘烤15分钟。|取出翻面再烤10至15分钟至表面金黄。食用前搭配沾酱。", "", "Carol 自在生活", "咸鲜", 1, ["葱1支", "香菜1棵", "辣椒1根", "蒜3-4瓣", "酱油2大匙", "蚝油1大匙", "白醋1/2大匙", "糖1/2茶匙", "炸豆腐", "板豆腐1块", "植物油"], "炸"],
+["豆角干排骨汤", null, "", "煮", "排骨 豆角", "", "豆角干泡足量的水3至4小时至膨胀，捞出沥干，切段。|猪小排入沸水焯2至3分钟至变色捞出。锅中放入水、焯水过的排骨及姜片。|加调料煮开。盖锅小火炖1小时，至排骨软。|加豆角干煮开。加盖小火再炖40至50分钟。", "", "Carol 自在生活", "咸鲜", 2, ["豆角干30克", "猪小排450克", "姜3-4片", "水1300毫升", "【调味料】", "米酒2大匙", "盐1茶匙"], "煮"],
+["葱开拌面", null, "", "拌", "虾米 面条", "", "虾米冲洗净，加水及米酒。大火蒸20分钟。|糖、蒸好的虾米及汤汁加入酱油中。中小火煮开再小火熬煮5至6分钟。|煮开一锅水，加适当分量的干面条。煮好捞出沥干。|煮好的面各加入2大勺开阳酱汁及葱油拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["开阳酱汁", "虾米20克", "水50毫升", "米酒1大匙", "酱油50毫升", "糖15克", "葱油", "葱150克", "芥花油250克", "干燥面条80-100克/人"], "拌"],
+["角椒炒鸡丁", null, "", "炒", "鸡丁 鸡腿", "", "鸡腿肉切约2厘米块状，加腌肉料a拌匀腌30分钟入味。|角椒去籽切段，蒜切片。|锅中倒约2大匙油，油热下鸡腿丁翻炒3至4分钟至熟先盛出。|锅中再倒1大匙油，油热下蒜片及角椒，中火翻2至3分钟。|加米酒、酱油、糖、水炒匀。加鸡腿丁，大火再翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿排1片", "角椒5个", "蒜4-5瓣", "【调味料】", "酱油1大匙", "米酒1大匙", "淀粉1/2大匙", "蛋白1大匙", "糖1/2大匙", "水2大匙"], "炒"],
+["凉拌手撕蒜苔", null, "", "凉拌", "蒜苔 芝麻", "", "蒜切末。蒜苔洗净，切去前端花苞部位再切2段。|入沸水焯2分钟捞出，马上放入冷开水中冷却。|每一根蒜苔撕开成4份，切约3至4厘米。|锅中倒2大匙油。油热下花椒粒爆香，花椒粒捞出。|蒜苔、蒜末、剁椒酱及熟白芝麻放入碗中。加调料拌匀。", "", "Carol 自在生活", "清淡", 1, ["蒜2-3瓣", "蒜苔200克", "剁椒酱1茶匙", "花椒粒1茶匙", "熟白芝麻1茶匙", "【调味料】", "酱油1茶匙", "糖1/2茶匙", "白醋1/2茶匙", "蚝油1茶匙", "辣油1茶匙"], "凉拌"],
+["紫菜豆腐肉松汤", null, "", "煮", "紫菜 豆腐 猪肉 绞肉 玉米", "", "紫菜用水泡软，洗净，沥干。碎猪肉用腌料拌匀，腌约15分钟。|倒鸡汤及水在一深锅中，煮开后，加紫菜后再滚片刻，下猪肉。|猪肉煮熟后，加豆腐，煮再滚后，下盐调味。洒点葱花装饰。", "", "简易食谱", "咸鲜", 2, ["有机紫菜1片12克", "豆腐2片160克", "碎猪肉80克", "史云生清鸡汤2杯", "水2杯", "葱花", "【腌料】", "生抽1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "姜汁1/2茶匙", "胡椒粉", "绍兴酒", "油"], "煮"],
+["芝麻烧饼", null, "", "烧", "芝麻 面皮 面粉", "", "300克中筋面粉加盐、25克油，拌入150克热水，再加45克凉水揉光，醒40分钟。|50克油加热，拌入80克低筋面粉，小火炒至金黄，放凉成油酥。|面团擀成长方片，抹油酥，卷起分成10份，两头收口压扁，擀成椭圆。|饼面沾水蘸芝麻，烤箱预热至180℃，先烤5分钟，翻面再烤6至8分钟至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "低筋面粉", "盐", "油", "白芝麻"], "烧"],
+["白菜狮子头", null, "", "", "白菜 绞肉 莲藕 豆腐 鸡蛋", "", "姜切末。莲藕去皮切末。葱切末。豆腐压碎。猪肉末剁至有黏性产生。猪肉末加入调料及姜末拌匀。|加鸡蛋及调料拌匀。加豆腐、莲藕及葱拌匀。用手将肉馅反复揉甩打产生黏性。|肉馅平均捏成丸状。平底锅倒3大匙油。油热下肉丸煎至两面金黄盛出。|白菜洗净剥小块。煎完肉丸子的锅中放入姜片炒香。|加白菜翻炒2至3分钟。加盖中小火将白菜焖软。加调料拌匀煮开。|加煎好的肉丸。加盖，小火焖50至60分钟至丸子软烂。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末1000克", "姜3-4片", "莲藕200克", "葱2-3支", "板豆腐200克", "鸡蛋1个", "大白菜800克", "【调味料】", "绍兴酒2大匙", "酱油2大匙", "盐1/2茶匙", "淀粉1大匙", "姜3-4片", "绍兴酒1大匙", "糖1大匙", "盐3/4茶匙", "鸡高汤300克"], ""],
+["糖醋杏鲍菇", null, "", "糖醋", "杏鲍菇 玉米 番茄", "", "杏鲍菇切约5厘米长。杏鲍菇两边各放一根筷子，切出间隔均匀十字刀花。|入沸水焯2至3分钟，捞出用冷水冲凉。|挤干多余水分。切花朝下放入热锅中。中火炸至定型后翻面再炸至金黄捞出。|油加热，加杏鲍菇复炸30秒捞出。糖醋酱材料拌匀。|锅中的炸油倒出，酱汁下锅。|中小火边加热边搅拌至浓稠。炸好的杏鲍菇下锅，快速翻拌匀。", "", "Carol 自在生活", "酸甜", 1, ["杏鲍菇2-3朵", "玉米粉2-3大匙", "糖醋酱", "水60克", "番茄酱2大匙", "玉米粉1/2茶匙", "白醋1茶匙", "糖1/2茶匙", "盐1小撮"], "糖醋"],
+["紫山药鸡汤", null, "", "煮", "鸡肉 山药 鸡腿", "", "切块鸡腿放入沸水中，焯水3至5分钟去除血水捞出。紫山药去皮，切块。|焖烧锅内锅加入水1200毫升煮开。鸡腿及调料下锅。加姜片及葱。|加热至沸腾再盖好内盖，小火炖20分钟后关火。|焖烧锅内锅移至焖烧锅中。盖好焖烧锅外盖焖30分钟。|焖烧锅内锅移至瓦斯炉上，紫山药下锅。中火加热至沸腾。|焖烧锅内锅移至焖烧锅中，盖好焖烧锅外盖再焖10至15分钟。", "", "Carol 自在生活", "咸鲜", 2, ["切块鸡腿600克", "紫山药300克", "葱1支", "姜2-3片", "水1200克", "【调味料】", "米酒1大匙", "盐1茶匙"], "煮"],
+["香菜玉米煎饼", null, "", "煎", "香菜 玉米 面粉 鸡蛋 牛奶", "", "香菜洗净，切去根部剁碎。调料、鸡蛋及水加入中筋面粉中拌匀。|加香菜末及玉米粒拌匀。|平底锅倒1至2大匙油，油温热号用大汤杓将面糊舀入，摊平成圆饼状。|中火煎至两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["香菜1小把", "罐头玉米粒1/2罐", "中筋面粉80克", "鸡蛋1个", "水40克", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["鲜肉蛋卷", null, "", "", "鲜肉 肉馅 鸡蛋 虾米", "", "猪肉末剁细一些至有黏性产生。葱切细碎葱花，姜片及虾米剁碎。|猪肉末、葱末、鸡蛋、虾米碎、淀粉及调料放入盆中同方向搅拌5至6分钟至均匀。|冷藏。鸡蛋+盐+白胡椒粉+米酒搅匀。|平底锅倒入1大匙油，油热下蛋液摊平成约直径约20厘米的薄片。|底部凝固再蛋皮翻面煎至变热。蛋皮均匀铺放一层鲜肉馅，卷起成柱状。|用防沾烤纸包起来，二头绞紧。大火蒸15分钟。剥开防沾烤纸，略冷些切片排盘。", "", "Carol 自在生活", "咸鲜", 0, ["鲜肉馅", "猪肉末300克", "葱1支", "姜2-3片", "鸡蛋1个", "虾米15克", "淀粉1大匙", "【调味料】", "米酒1大匙", "盐3/4茶匙", "白胡椒粉1/4茶匙", "蛋皮", "鸡蛋3个", "盐1/8茶匙", "白胡椒粉", "米酒1茶匙"], ""],
+["葱爆鸡蛋", null, "", "葱爆", "鸡蛋", "", "葱切斜段，蒜切片。鸡蛋加盐和少量淀粉水打匀。|另把酱油、蚝油、糖、白胡椒和少量水调成汁。|热油倒蛋液，中火煎到定形，翻面煎熟，划成块盛出。|炒香葱段和蒜片，鸡蛋回锅，淋调好的汁，快速炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋", "葱", "蒜", "盐", "淀粉", "酱油", "蚝油", "糖", "白胡椒", "油"], "葱爆"],
+["蛤蜊冬瓜汤", null, "", "煮", "蛤蜊 冬瓜", "", "冬瓜去皮去仔切片，蛤蜊放入加一些盐的清水中吐砂。|鸡骨架洗净，葱切大段。水烧开，鸡骨架下锅，焯水至变色就将水倒掉。|重新烧开水，加鸡骨架，青葱，姜及米酒。小火熬煮30分钟。|鸡骨架及葱姜捞出，冬瓜片及盐下锅，小火炖20分钟至冬瓜软烂。|下蛤蜊及姜丝煮至蛤蜊打开。", "", "Carol 自在生活", "咸鲜", 2, ["冬瓜1片", "鸡骨架2副", "葱2支", "姜3-4片", "米酒", "盐", "蛤蜊"], "煮"],
+["韩国年糕火锅", null, "", "", "洋葱 白菜 金针菇 泡菜 猪肉 肉片 鸡蛋", "", "洋葱切丝。热狗切对半，大白菜洗净用手剥小块，金针菇切去尾端再撕开。|锅中倒1大匙液体植物油，油热下洋葱丝炒香。|加水、韩国泡菜方便面调料包及韩国辣椒酱拌匀煮开。|加大白菜、金针菇煮5分钟。|加韩国泡菜、火锅猪肉片、热狗、韩国年糕条及韩国泡菜方便面煮3至5分钟。|加鸡蛋及奶酪片再煮2至3分钟。", "", "Carol 自在生活", "咸鲜", 3, ["洋葱1/4个", "水1000毫升", "韩国辣椒酱2大匙", "大白菜5-6片", "金针菇50克", "韩国泡菜200克", "火锅猪肉片100克", "热狗3条", "韩国年糕条100克", "奶酪片2-3片", "鸡蛋2个", "韩国泡菜方便面1包"], ""],
+["葱爆羊肉", null, "", "葱爆", "羊肉 肉片", "", "葱切斜段、辣椒切小段、蒜切片。|火锅羊肉片加入米酒、酱油、淀粉拌匀腌20分钟。|锅中倒约3大匙油，油温热后羊肉片下锅，炒3至4分钟至熟先盛出。|下蒜及红辣椒炒香。加葱大火翻炒30秒。羊肉片及蚝油、糖加入炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["火锅羊肉片300克", "葱2支", "辣椒1-2支", "蒜2-3瓣", "【调味料】", "米酒1大匙", "酱油1大匙", "淀粉1大匙", "蚝油1/2大匙", "糖1/4茶匙"], "葱爆"],
+["荠菜烘蛋", null, "", "", "鸡蛋", "", "荠菜洗净，切去根部保留叶子部分。入沸水焯约30秒捞出。|冲冷水散热冷却，多余水分挤干，剁碎。|加鸡蛋及调料搅匀。锅中倒2至3大匙油。油热下蛋液由中央倒入摊平。|中小火煎至底部金黄再翻面。两面都煎至金黄。", "", "Carol 自在生活", "咸鲜", 1, ["荠菜60克", "鸡蛋2个", "【调味料】", "盐1/4茶匙", "糖1/8茶匙", "白胡椒粉"], ""],
+["莲藕排骨薏仁汤", null, "", "煮", "排骨 莲藕 红枣", "", "大薏仁冷藏浸泡一夜。葱切段，红枣冲洗净，莲藕洗净切约1.5厘米厚。|煮开一锅水，猪小排焯水至变色捞出。清水2500毫升煮开，加葱及姜片。|依次将排骨，大薏仁，红枣及莲藕下锅。|加调料中火煮开。加盖，转成小火再炖45至50分钟排骨软。", "", "Carol 自在生活", "咸鲜", 2, ["猪小排600克", "莲藕600克", "大薏仁50克", "红枣1小把", "葱1-2支", "姜3-4片", "清水2000毫升", "【调味料】", "米酒2大匙", "盐1茶匙"], "煮"],
+["雪菜素饺", null, "", "", "雪菜 香菇 萝卜", "", "新鲜香菇切小丁。胡萝卜切小丁。雪里红切碎。|干粉丝泡水10分钟变软，捞出沥干切碎。|切碎的材料放入碗中。加调料拌匀。|市售饺子皮边缘抹一点水。饺子皮中间装上适当馅料。|两边的面皮捏紧。煮开一锅水。水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。|中火煮开。水开之后加入1/2杯水再次煮开即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["新鲜香菇40克", "胡萝卜60克", "雪里红400克", "干燥粉丝1把", "【调味料】", "盐1/2茶匙", "糖1/2茶匙", "酱油1茶匙", "白胡椒粉1/4茶匙", "香油2大匙"], ""],
+["孜然炒羊肉", null, "", "炒", "羊肉 肉片", "", "葱切斜段。火锅羊肉片切小块。加酱油及米酒拌匀腌15分钟。|锅中倒约2大匙油，油热下羊肉片炒至变色。|加葱段，中大火炒匀。孜然粉、辣椒粉及盐加入，中大火炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["火锅羊肉片250克", "葱1-2支", "【调味料】", "酱油1大匙", "米酒1大匙", "孜然粉1/4茶匙", "辣椒粉1/4茶匙", "盐1/4茶匙"], "炒"],
+["麻酱白菜", null, "", "", "白菜 芝麻", "", "白菜洗净，用手剥成小块。多余水分沥干。|调味酱材料倒入小碗中搅匀。酱料倒入白菜中拌匀。|盛盘再撒上熟白芝麻。", "", "Carol 自在生活", "咸鲜", 1, ["大白菜200克", "熟白芝麻1茶匙", "调味酱料", "芝麻酱3大匙", "盐1/8茶匙", "乌醋2大匙", "糖1.5大匙", "蜂蜜1大匙", "香油1/2大匙"], ""],
+["黑木耳排骨汤", null, "", "煮", "排骨 木耳", "", "干黑木耳泡足量的水2至3小时至完全膨胀。|猪小排入沸水焯2至3分钟至变色捞出。葱及姜放入水中。|加焯水过的排骨及黑木耳。加调料煮开。盖锅小火炖1.5至2小时，至木耳软。", "", "Carol 自在生活", "咸鲜", 2, ["干燥黑木耳25克", "猪小排500克", "葱2-3支", "姜3-4片", "水1800克", "【调味料】", "米酒2大匙", "盐1.5茶匙"], "煮"],
+["蛋黄鲜肉粽", null, "", "", "鲜肉 蛋黄 咸蛋 糯米", "", "糯米冷藏浸泡过夜后沥干，用盐、酱油和五香粉拌匀放1小时。|猪肉切块，加葱姜、米酒、酱油、盐和糖冷藏腌入味。粽叶煮软洗净。|两片叶子叠放，折成漏斗状，依次填米、肉和蛋黄，再盖米，折紧绑牢。|沸水没过粽子，盖锅保持沸腾约2.5至3小时，中途补热水，米粒和肉都熟透后捞出。", "", "Carol 自在生活", "咸鲜", 3, ["糯米", "猪前腿肉", "咸蛋黄", "粽叶", "葱", "姜", "米酒", "酱油", "盐", "糖", "五香粉"], ""],
+["剁椒香蒜蒸排骨", null, "", "蒸", "排骨 土豆", "", "葱切小段、蒜切末、姜切末。土豆去皮切块。|锅中倒2大匙油，油热下葱、蒜末、姜末及剁椒酱炒香。|炒香的辛香材料及调料加入排骨中拌匀。|腌20分钟入味。土豆铺放在盘底。排骨铺放在上方。|大火蒸35至40分钟至排骨软。", "", "Carol 自在生活", "香辣", 0, ["猪小排400克", "葱1支", "蒜7-8瓣", "姜3片", "剁椒酱1大匙", "土豆1个", "【调味料】", "米酒1大匙", "酱油1大匙", "蚝油1大匙", "盐1/4茶匙", "糖1/4茶匙"], "蒸"],
+["油面筋烧长豆", null, "", "烧", "面筋", "", "长豆洗净，切约3至4厘米段状。|锅中倒1.5大匙油，油热下长豆翻炒1至2分钟。|调料及水下锅，拌匀煮开。加油面筋炒匀。|加盖，小火焖8至10分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["长豆260克", "油面筋100克", "水150克", "【调味料】", "盐1/4茶匙", "糖1/2大匙", "酱油1大匙", "白胡椒粉"], "烧"],
+["海瓜子南瓜浓汤", null, "", "煮", "南瓜 洋葱", "", "南瓜去皮去籽切块。|洋葱切丝。无盐奶油下锅加热至融化。加洋葱丝翻炒2至3分钟。|加南瓜翻炒2至3分钟。加300毫升的水煮开。|加盖小火焖15分钟至南瓜软烂。放入料理机或食物料理机中搅打成泥状。|倒入锅中，加余下水，动物性淡奶油及调料拌匀。|加海瓜子肉煮开。盛出后可以撒上些许干欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜300克", "洋葱1/3颗", "熟海瓜子肉230克", "动物性淡奶油150毫升", "水600毫升", "无盐奶油30克", "【调味料】", "盐1茶匙", "黑胡椒粉1/8茶匙", "干燥欧芹"], "煮"],
+["韩式辣白菜拌面", null, "", "拌", "白菜 玉米 苹果 黄瓜 鸡蛋 芝麻 面条", "", "蒜磨泥状。蒜末及材料放入碗中拌匀。|鸡蛋煮熟剥壳对切、黄瓜切丝、葱白切丝。韩国辣白菜切碎。|面线放入沸水中煮4至5分钟。马上放入冰水中冲凉捞出。|面线、黄瓜丝、葱丝放入碗中，加酱料拌匀。|盛入碗中，撒上熟白芝麻，放上黄瓜丝、水煮蛋及辣白菜。", "", "Carol 自在生活", "香辣", 3, ["韩国辣椒酱2大匙", "韩国辣椒粉1茶匙", "酱油1大匙", "糖稀1大匙", "辣白菜汤汁", "苹果醋3大匙", "糖1大匙", "香油", "蒜4-5瓣", "面线1把", "黄瓜1条", "葱白", "鸡蛋1个", "韩国辣白菜", "熟白芝麻"], "拌"],
+["凉拌柠檬鸡", null, "", "凉拌", "鸡腿", "", "鸡腿加入鸡腿、盐、米酒拌匀腌20分钟。|姜切丝洒在鸡腿上方，大火蒸25至30分钟至熟。|捞出马上放入冰块水中降温冷却。鸡腿完全放凉后将肉剥下撕成条状，冰箱冷鑶。|葱切小段、红辣椒切小段、香菜切小段、蒜磨泥、姜切末。|酱油、糖、柠檬汁及香油拌匀，辛香材料加入酱汁中拌匀。|酱料加入鸡腿丝拌匀。冷藏2至3小时入味。", "", "Carol 自在生活", "清淡", 0, ["鸡腿3支", "盐1/2茶匙", "米酒1大匙", "葱1支", "红辣椒1支", "香菜2-3棵", "蒜3-4瓣", "姜2-3片", "柠檬汁3大匙", "酱油2大匙", "糖3大匙", "香油1大匙"], "凉拌"],
+["茄汁荷包蛋", null, "", "", "鸡蛋 番茄", "", "糖、白醋及水加入番茄酱中拌匀。|平底锅倒约2至3大匙油，油热下鸡蛋煎成荷包蛋盛出。|调好的酱汁下锅，中小火煮开。加煎好的荷包蛋炒匀。", "", "Carol 自在生活", "酸甜", 1, ["鸡蛋5个", "【酱汁】", "番茄酱3大匙", "糖1大匙", "白醋1大匙", "水2大匙"], ""],
+["皇帝豆排骨汤", null, "", "煮", "排骨 猪排", "", "葱切段、姜切片。排骨入沸水焯水3至4分钟去除血水捞出。|水1000毫升煮开，姜片及葱下锅。猪排骨下锅。|加调料煮开。加盖中小火炖50分钟。|冲洗净的皇帝豆下锅，加盖中小火再炖30分钟至排骨软。", "", "Carol 自在生活", "咸鲜", 2, ["猪排骨250克", "皇帝豆200克", "葱1支", "姜1块", "水900克", "【调味料】", "米酒1大匙", "盐3/4茶匙"], "煮"],
+["炸韭菜虾米萝卜丝饼", null, "", "炸", "虾米 韭菜 萝卜 面粉 玉米 鸡蛋", "", "韭菜切小段，虾米剁碎。白萝卜去皮刨成丝。|加1/4茶匙盐拌匀，放置30分钟自然出水。产生出来的水倒掉。|韭菜、虾米、鸡蛋、低筋面粉、玉米粉及调料加入萝卜丝中搅匀。|锅中倒入油，大汤匙放入油锅中一块加热。油加热至木筷放入周围会产生小气泡的程度。|大汤匙从油锅中取出，铺放上平匙的萝卜丝，放回油炸锅中。|中小火炸至定型，用筷子将萝卜丝饼从大汤匙中推入油锅中。炸至两面金黄即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["白萝卜500克", "韭菜50克", "虾米20克", "低筋面粉100克", "玉米粉20克", "鸡蛋1个", "【调味料】", "盐1/3茶匙", "白胡椒粉1/4茶匙"], "炸"],
+["香蒜蒸鳕鱼", null, "", "蒸", "鳕鱼", "", "鳕鱼加米酒、盐涂抹均匀腌15分钟，铺在盘子中。酱油、糖、水、盐材料拌匀。|蒜剁碎。锅中倒2大匙油，下蒜末炒香。|炒好的蒜末扑在鳕鱼表面。淋上调味酱料。|大火蒸12至15分钟至熟。上桌时可以撒上少许葱。", "", "Carol 自在生活", "咸鲜", 0, ["鳕鱼一片", "蒜8-10瓣", "葱1支", "【调味料】", "米酒1大匙", "盐1/4茶匙", "酱油1大匙", "糖1.5茶匙", "水1/2大匙", "盐1/8茶匙"], "蒸"],
+["佛手瓜炒鲜香菇", null, "", "炒", "佛手瓜 香菇", "", "佛手瓜用刨刀去皮。从凹陷处切开，籽去除。用刨刀将切开凹陷处两边去皮。|处理完成的瓜肉先切薄片再切丝。新鲜香菇切片。|锅中倒入2大匙油，油热下香菇片翻炒1至2分钟。|加佛手瓜丝，炒匀。加调料及水再炒匀。加盖焖煮1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["佛手瓜1个", "新鲜香菇2朵", "水30克", "【调味料】", "盐1/2茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["土豆龙骨汤", null, "", "煮", "土豆 萝卜", "", "土豆去皮切块，胡萝卜去皮切块。|猪龙骨排冲洗净，加煮开的水中焯水3至4分钟去除血水捞出。|冲水洗去浮沫沥干。龙骨下锅，加水、姜片、葱及调料煮开。|加盖中小火炖60至70分钟至肉软。|加土豆及胡萝卜，煮20至25分钟至材料软。上桌可以撒上少许葱。", "", "Carol 自在生活", "咸鲜", 2, ["猪龙骨排600克", "土豆1个", "胡萝卜150克", "姜3-4片", "葱1支", "水1500克", "【调味料】", "米酒1大匙", "盐1茶匙", "白胡椒粉1/8茶匙"], "煮"],
+["荷叶糯米鸡", null, "", "", "糯米 鸡腿 香菇 咸蛋 米饭 虾米 腊肠", "", "糯米和薏米提前泡好，荷叶泡软。香菇、干贝和虾米泡发，鸡肉切块加酱油、蚝油、米酒腌30分钟。|炒香鸡肉和香菇盛起，另用香油爆香姜和虾米，倒入沥干的米炒匀。|米加水、干贝和腊肠先蒸30分钟，取出腊肠切片，翻松米饭再蒸30分钟。|荷叶铺米饭，放鸡肉、香菇、腊肠和咸蛋黄，盖一层饭，折好包紧。|大火蒸40至50分钟，确认鸡肉熟透。", "", "Carol 自在生活", "咸鲜", 3, ["糯米", "薏米", "鸡腿肉", "香菇", "咸蛋黄", "干贝", "虾米", "腊肠", "荷叶", "姜", "蚝油", "酱油", "米酒", "香油", "盐"], ""],
+["雪菜炒猪肚", null, "", "炒", "猪肚 雪菜", "", "蒜切片，辣椒切段。雪里红洗去多余盐份，挤干水分，切碎。|猪肚切条。锅中倒2大匙油，油热下辣椒及蒜片炒香。加雪里红翻炒1至2分钟。|加猪肚，中大火翻炒1至2分钟。加调料，中火炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["熟猪肚1个", "姜2-3片", "雪里红120克", "辣椒1支", "蒜3-4瓣", "【调味料】", "盐1/3茶匙", "米酒1茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["白灼生菜", null, "", "白灼", "生菜", "", "生菜叶子一叶一叶剥下来，洗净。蒜切碎。|锅中倒约1大匙油，油热下蒜碎炒香。加调料拌匀。|烧开水，水中放1/2茶匙盐，煮开后放入生菜。|煮30秒捞出沥干，放入盘中。淋上酱料。", "", "Carol 自在生活", "清淡", 1, ["生菜400克", "蒜5-6瓣", "【调味料】", "酱油1.5大匙", "蚝油1.5大匙", "糖1茶匙"], "白灼"],
+["菇菇鸡汤", null, "", "煮", "鸡肉 香菇", "", "全鸡洗净，葱切大段，杏苞菇切片，白精灵菇切段。|葱塞入鸡腹中。烧开水，水开后放入姜片。依次将全鸡及菇类下锅。|煮开的过程中用汤匙将浮沫捞出。加调料拌匀。|盖锅小火炖45至50分钟。", "", "Carol 自在生活", "咸鲜", 2, ["全鸡1只1公斤", "干香菇5-6朵", "杏苞菇150克", "白精灵菇150克", "葱2支", "姜4-5片", "清水2000毫升", "【调味料】", "米酒2大匙", "盐1茶匙"], "煮"],
+["鲜鱼米粉锅", null, "", "", "米粉 鱼 芹菜 虾", "", "鲜鱼去内脏切块。加腌鱼调料拌匀腌20分钟。青蒜切段。|芹菜摘去叶子切约0.5厘米段状。|锅中倒约100克的油，油热下腌好的鱼两面煎至金黄捞出。樱花虾放入炸1分钟捞出。|干米粉用足量的水泡5至6分钟变软捞出。加鸡高汤中，加姜片。|加盖焖25至30分钟将米粉煮软并入味自行斟酌调整。|加葱，青蒜及芹菜。加炸好的鱼块及调料再焖10分钟。加炸香的樱花虾及油葱酥。", "", "Carol 自在生活", "咸鲜", 3, ["鲜鱼一条", "干燥米粉120克", "葱2支", "青蒜1支", "芹菜2支", "姜3-4片", "樱花虾15克", "油葱酥1大匙", "鸡高汤1500克", "【腌鱼调味料】", "盐1/2茶匙", "米酒1大匙", "【调味料】", "盐1/2茶匙", "米酒1大匙", "白胡椒粉1/4茶匙"], ""],
+["葱油鸡", null, "", "", "鸡", "", "全鸡加入姜片、米酒、盐及白胡椒粉揉均匀。|密封冷藏2天入味。冰箱取出回复室温。放入蒸笼，大火蒸35至40分钟至熟。|盘子中蒸出来的鸡汤倒出来留做葱酱。鸡放凉后切块排入盘中。|葱洗净，葱白葱绿分开切小段。红葱头切碎，姜切末。|锅中倒油，油热下红葱头、姜末及葱白炒香。加盐、白胡椒粉、酱油及蒸鸡留下的鸡汤炒匀。|加葱绿，翻炒1至2分钟。葱酱淋在切块的鸡肉上。", "", "Carol 自在生活", "咸鲜", 0, ["蒸鸡", "全鸡一只", "姜4-5片", "米酒2大匙", "盐10克", "白胡椒粉5克", "葱酱", "葱3-4支", "红葱头2瓣", "姜2片", "盐1茶匙", "白胡椒粉1/4茶匙", "酱油1大匙", "液体植物油60毫升", "蒸鸡汤汁50毫升"], ""],
+["素炒三鲜", null, "", "炒", "香菇 木耳", "", "荷兰豆洗净，摘去头尾及侧边的粗丝。新鲜香菇切片，新鲜黑木耳切条。|锅中倒约2大匙油，油热下黑木耳及香菇，中火翻炒1至2分钟。|加荷兰豆及水，中火烹煮2至3分钟至荷兰豆熟。加调料，炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["荷兰豆200克", "新鲜香菇2-3朵65克", "新鲜黑木耳60克", "水2-3大匙", "【调味料】", "盐1/2茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["松菇鸡汤", null, "", "煮", "鸡肉 鸡腿", "", "干松菇洗净，泡20至30分钟，葱切段，姜切片。|鸡腿切块，下沸水焯3至5分钟，捞出沥干。|锅里放葱姜和约1.2升水，加入鸡肉、松菇、米酒和盐，中火煮开。|盖上锅盖，转小火炖40至45分钟至鸡肉熟透。", "", "Carol 自在生活", "咸鲜", 2, ["鸡腿", "干松菇", "姜", "葱", "米酒", "盐"], "煮"],
+["青蒜乌鱼米粉", null, "", "", "米粉 鱼 萝卜 香菇 芋头 虾米", "", "米酒、盐加入乌鱼块中拌匀腌20至30分钟。米粉泡冷水10分钟变软捞出沥干。白萝卜去皮切块。|干香菇泡冷水变软切丝。青蒜切段。|白萝卜、虾米及香菇丝加入水2000毫升熬煮30至40分钟至白萝卜软。|锅中倒2大匙油，下乌鱼块煎至两面金黄盛出。|乌鱼、米粉、芋头块、油葱酥、青蒜及盐、白胡椒粉放入萝卜高汤中煮开。|加盖中小火焖15至20分钟。", "", "Carol 自在生活", "咸鲜", 3, ["乌鱼一条", "米粉300克", "白萝卜200克", "青蒜1支", "干香菇4-5朵", "芋头块200克", "虾米15克", "姜5-6片", "油葱酥2大匙", "水2000毫升", "【调味料】", "米酒2大匙", "盐1/2茶匙", "盐1茶匙", "白胡椒粉1/4茶匙"], ""],
+["韩式辣炒猪肉", null, "", "炒", "猪肉 肉片 洋葱 萝卜 芝麻", "", "洋葱切丝、胡萝卜切丝、葱切段、辣椒切片。|蒜剁碎成末。腌肉酱料材料及蒜末放入碗中拌匀。|酱料倒入梅花猪肉片中拌匀。|加洋葱丝拌匀腌30分钟。锅中倒3大匙油，油热放入肉片。|中大火快炒均匀，炒至肉片变色。|加胡萝卜丝、辣椒片及葱段，翻炒至肉片熟。加熟白芝麻炒均匀。", "", "Carol 自在生活", "香辣", 0, ["梅花猪肉片300克", "洋葱1/4个", "胡萝卜1/4条", "葱1支", "辣椒1-2根", "蒜5-6瓣", "熟白芝麻1大匙", "腌肉酱料", "酱油2大匙", "蚝油1大匙", "米酒1大匙", "糖1.5大匙", "糖稀1大匙", "辣椒粉2大匙", "韩国辣椒酱1大匙", "黑胡椒粉"], "炒"],
+["家常蒸蛋", null, "", "蒸", "鸡蛋", "", "盐加入鸡蛋中搅匀。加水拌匀，过筛。容器表面覆盖一张铝箔纸。|大火蒸5分钟，调整至小火再蒸20分钟，关火焖15至20分钟。|表面可以淋撒上酱油及香油一块享用。", "", "Carol 自在生活", "清淡", 1, ["鸡蛋3个", "水450克", "盐3/4茶匙", "【调味料】", "酱油1茶匙", "香油1茶匙"], "蒸"],
+["玉米鸡粒蛋花汤", null, "", "煮", "玉米 鸡蛋 鸡胸", "", "鸡胸肉洗净，沥干，切易入口的大小，用腌料腌约15分钟。|开了罐头，玉米蓉倒入锅子里，用罐头量一满罐水，并加半杯鸡汤。|一起煮开后，加腌好的鸡粒，用中小火煮至鸡粒熟透，约5至8分钟。|关火，蛋液倒入汤中，立刻用匙羹搞拌匀蛋花。|盛入碗中，洒下葱丝。", "", "简易食谱", "咸鲜", 2, ["玉米蓉1罐420克", "鸡汤1/2杯", "水", "鸡蛋1只", "鸡胸肉100克", "葱丝", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "水", "胡椒粉"], "煮"],
+["生煎包", null, "", "煎", "猪肉 韭菜 玉米", "", "猪肉末加生抽、糖、淀粉搅上劲，拌入韭菜末，冷藏30分钟。|200克面粉加110克水、半茶匙酵母、少量糖、盐和油揉光，盖好发到两倍大。|排气后分小份，擀成中间厚的圆片，包馅封口，醒10分钟。|少油中大火煎2至3分钟，沿锅边倒入约1.5厘米深的热水，盖锅焖至包子熟透。|开盖收干水分，煎至底部焦脆。", "", "简易食谱", "咸鲜", 3, ["中筋面粉", "酵母", "糖", "盐", "油", "猪肉末", "韭菜", "生抽", "玉米淀粉"], "煎"],
+["椒盐烤鸭", null, "", "烤", "鸭", "", "全鸭从鸭胸剪开，展开成蝴蝶状。|盐及白胡椒粉抹匀揉在鸭肉内外上。密封冷藏腌一夜入味。|烤盘铺放铝箔纸，放上网架。冷藏回温的全鸭铺放在网架上，鸭皮朝上。|送入预热至220℃的烤箱烤60分钟至表皮金黄酥脆。", "", "Carol 自在生活", "咸鲜", 0, ["光鸭1只", "【调味料】", "盐1.5茶匙", "白胡椒粉1.5茶匙"], "烤"],
+["香蒜拌豆芽", null, "", "拌", "豆芽", "", "绿豆芽冲洗净，入沸水焯20至30秒捞出。马上放入冷开水中降温，沥干。|红辣椒切小段、蒜磨泥、葱切葱花。|液体植物油倒入锅中烧热，加辣椒及蒜末炒香，关火。|蒜油倒入绿豆芽中，加调料及葱花。", "", "Carol 自在生活", "咸鲜", 1, ["绿豆芽300克", "辣椒1支", "蒜3-4瓣", "葱1支", "液体植物油2大匙", "【调味料】", "盐1/4茶匙", "酱油1/2茶匙", "蚝油1茶匙", "糖1/4茶匙", "白醋1/2茶匙"], "拌"],
+["泰式南瓜汤", null, "", "煮", "南瓜 洋葱", "", "南瓜去皮去籽，切约4厘米/1.5吋大小的粗块。香茅，切去尾部青绿部分，背拍松茎部，令其香气容易渗出。|加少许油。爆香蒜蓉和洋葱。下红咖喱酱炒匀。加南瓜炒香。加鸡汤和鱼露。加香茅。加盖“密封”。煮15分钟。|待活塞下降，打开盖。丢掉香茅。用手持式搅拌器打烂成幼滑糊状。|加椰汁。煮至椰汁就快滚但未滚。下盐和胡椒粉调味。普通炉火做法。|南瓜和材料煮25至30分钟，或直至南瓜够稔，和香茅出味。|丢掉香茅后，晾凉一会，用搞拌器打烂成幼滑糊状。加椰汁煮热。", "", "简易食谱", "咸鲜", 2, ["蒜蓉1茶匙", "洋葱1个", "红咖喱酱1汤匙", "南瓜1公斤", "低盐鸡汤2量杯", "鱼露2茶匙", "香茅2条", "椰汁1量杯", "盐", "胡椒粉"], "煮"],
+["番茄葱烧猪肉面", null, "", "烧", "猪肉 番茄 面条", "", "猪前腿肉切块，牛番茄去蒂切大块，葱切大段。|炖锅中倒1大匙油，油热下葱，蒜及姜片下锅，小火爆香。|猪肉块下锅，中火炒至变色。番茄下锅，翻炒5至6分钟。调料下锅。|水倒入拌匀煮开。|加盖小火焖30至40分钟至肉软烂。搭配煮熟的面条同食。", "", "Carol 自在生活", "咸鲜", 3, ["猪前腿肉500克", "牛番茄500克", "葱3支", "蒜3-4瓣", "姜3-4片", "水300克", "【调味料】", "酱油1大匙", "辣豆瓣酱2大匙", "米酒2大匙", "糖1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙"], "烧"],
+["椒盐脆皮烤鸡", null, "", "烤", "鸡", "", "全鸡从鸡胸剪开，展开成蝴蝶状。多余的油脂及鸡头剪除。|盐及黑胡椒抹匀在鸡肉上。密封腌2小时入味。|烤盘铺放铝箔纸，放上网架。腌好的全鸡铺放在网架上，鸡皮朝上。|鸡翅尖端包覆铝箔纸避免烤焦。|送入预热至220℃的烤箱烤50分钟至表皮金黄酥脆。", "", "Carol 自在生活", "咸鲜", 0, ["全鸡1只", "【调味料】", "盐1茶匙", "黑胡椒1茶匙"], "烤"],
+["彩椒炒茄丝", null, "", "炒", "彩椒 茄子", "", "彩色甜椒切丝。|茄子切片，切条3.1/2茶匙盐加入茄子中拌匀，静置30分钟。|用手将茄子的水分用力挤出来。炒撮中倒2大匙油，油热放入茄子。|中火翻炒1至2分钟，彩椒加入炒匀。加调料，中火翻炒1分钟入味。", "", "Carol 自在生活", "咸鲜", 1, ["绿色", "红色", "黄色彩椒各30克", "茄子2条", "盐1/2茶匙", "【调味料】", "盐1/4茶匙", "酱油膏1大匙", "甜辣酱1大匙"], "炒"],
+["百合牛肉汤", null, "", "煮", "百合 牛肉 萝卜", "", "牛肋条用沸水焯水6至8分钟去除血水。捞出切段。|新鲜百合一片一片剥下来冲洗净。胡萝卜切约1厘米丁状。|焖烧锅内锅倒入水1500毫升煮开。姜片，牛肋条块及调料下锅。|移至瓦斯炉上加热至沸腾。盖好内盖中小火炖10分钟关火。|焖烧锅内锅移至焖烧锅中。盖好焖烧锅外盖焖1.5至2小时至牛肋条软。焖烧锅内锅取出，胡萝卜及百合下锅。|移至瓦斯炉上加热至沸腾关火。盖好焖烧锅外盖再焖10分钟。", "", "Carol 自在生活", "咸鲜", 2, ["牛肋条500克", "姜3-4片", "新鲜百合200克", "胡萝卜150克", "【调味料】", "盐1.5茶匙", "米酒1大匙"], "煮"],
+["白菜肉丝炒年糕", null, "", "炒", "白菜 肉丝", "", "猪肉丝加入酱油、米酒拌匀腌15分钟。大白菜洗净切粗丝。蒜切片。|锅中倒约2大匙油，油热下猪肉丝翻炒2至3分钟。|加蒜片炒匀。加白菜丝，中火炒匀。|加盐、糖、白胡椒粉、绍兴酒炒匀。加水及宁波年糕片拌匀煮开。|加盖焖煮7至8分钟至年糕片软。", "", "Carol 自在生活", "咸鲜", 3, ["大白菜5-6叶", "猪肉丝100克", "蒜3-4瓣", "宁波年糕片120克", "水150克", "【调味料】", "酱油1茶匙", "米酒1茶匙", "盐1/2茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙", "绍兴酒1茶匙"], "炒"],
+["茭白炒肉丝", null, "", "炒", "茭白 笋 肉丝", "", "茭白去壳洗净切细丝。猪肉丝用腌肉调料腌30分钟入味。|葱切段，红辣椒切斜片，蒜切片。|锅中倒2大匙油，腌好的猪肉丝放入炒至变色就捞出。|原锅将葱，下红辣椒及蒜炒香。|下茭白丝翻炒2至3分钟。炒至半熟的猪肉丝放入拌匀。|加调料再续炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["茭白600克", "猪肉丝150克", "蒜2瓣", "葱1支", "红辣椒1支", "【腌肉调味料】", "酱油1茶匙", "米酒1茶匙", "淀粉1茶匙", "蛋白1/2大匙", "【调味料】", "辣豆瓣酱1/2大匙", "酱油1/2大匙", "糖1茶匙", "盐1/4茶匙"], "炒"],
+["炒合菜", null, "", "炒", "豆芽 萝卜 韭菜 鸡蛋", "", "胡萝卜切丝，韭菜切段，蒜切片。鸡蛋加入盐拌匀。|粉丝泡水6至8分中变软，捞出沥干切段。|锅中倒3大匙油，油热下鸡蛋液。中大火将蛋炒熟炒散盛出。|锅里再加2大匙油，油热下蒜片炒香。|加胡萝卜丝，中小火翻炒3至4分钟。加绿豆芽，中大火炒匀。|继续放入炒好的鸡蛋及粉丝，中大火炒匀。加盐、酱油、糖拌匀。加韭菜，中大火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["绿豆芽150克", "胡萝卜50克", "韭菜50克", "蒜2-3瓣", "粉丝1把", "鸡蛋2个", "【调味料】", "盐1/8茶匙", "盐1/3茶匙", "酱油1/2大匙", "糖1/4茶匙"], "炒"],
+["笋片草菇汤", null, "", "煮", "草菇 笋", "", "草菇快速冲洗一下，入沸水焯3至4分钟捞出。熟笋逆纹切片。|姜片及笋片放入1200克水中。加盖焖20分钟。加调料及草菇。|加盖再焖10分钟。出锅前林上少许香油提味。", "", "Carol 自在生活", "咸鲜", 2, ["草菇200克", "熟笋250克", "姜3-4片", "水1200克", "【调味料】", "盐3/4茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙", "香油"], "煮"],
+["泡菜鸡肉汤乌冬", null, "", "", "乌冬 鸡肉 泡菜 韭菜 米粉", "", "韭菜洗净，抹干水分。切段。|鸡肉，切去脂肪，切粗条。用腌料拌匀，拌入少许香油。|冷冻乌冬放入热水中，稍煮片刻，直至可用筷子散开面条。|捞出，沥干。在煲中，加水和鸡汤，中大火煮开。|加鸡肉，煮至转色。加乌冬，煮开。加少许油，放下韭菜，泡菜。加少许盐调味。|小心把乌冬汤倒入两个碗中，洒下海苔丝。", "", "简易食谱", "香辣", 3, ["韭菜85克", "鸡肉150克", "乌冬400克", "水2量杯", "鸡汤1量杯", "海苔丝", "【腌料】", "酱油2茶匙", "黄糖1/2茶匙", "玉米淀粉1茶匙", "香油"], ""],
+["番茄猪肉烧豆腐", null, "", "烧", "猪肉 番茄 豆腐 肉片", "", "板豆腐放在盘中20至30分钟滤出多余水分再切厚1厘米片状，葱切葱花，番茄切瓣。|猪肉片加入腌猪肉片料拌匀腌15分钟入味。|锅中热油1大匙，加姜片爆香，腌好的猪肉片炒至半熟。|豆腐片加入炒匀，继续将番茄加入炒一下。|调料加入加盖中小火焖至番茄变软并收一下汤汁。出锅前撒上葱花翻炒。", "", "Carol 自在生活", "咸鲜", 0, ["板豆腐1块", "火锅猪肉片1盒", "番茄2颗", "姜片2-3片", "葱2支", "腌猪肉片料", "酱油", "白胡椒粉", "米酒", "淀粉1茶匙", "蛋白1/2个", "【调味料】", "盐", "酱油", "白胡椒粉", "清水"], "烧"],
+["香蒜烤茄子", null, "", "烤", "茄子", "", "茄子洗净去蒂头，切二半。|摆入盘中，表面洒些水盖好微波盖子，强微波3至4分钟至茄子软。|铺放在烤盘中，在中央划一刀摊平。|烤箱预热至180℃。蒜泥剁碎、辣椒切碎、葱切葱花。|蒜泥、辣椒、葱放入碗中，加调料搅匀。|香蒜酱抹匀在茄子中央。放入预热好的烤箱烤8至10分钟。", "", "Carol 自在生活", "咸鲜", 1, ["茄子一条", "蒜5-6瓣", "辣椒1/2支", "葱1/2支", "【调味料】", "液体植物油1茶匙", "酱油1茶匙", "蚝油1茶匙", "白胡椒粉1小搓", "糖1茶匙"], "烤"],
+["南瓜蔬菜浓汤", null, "", "煮", "南瓜 萝卜 洋葱 牛奶", "", "南瓜去皮去仔切1厘米丁状。胡萝卜切1厘米丁状，洋葱切末。奶油下锅融化。|加入洋葱末，小火炒5至6分钟至透明状。|下胡萝卜丁翻炒1至2分钟。南瓜丁下锅炒2至3分钟。|高汤下锅，加盖小火焖20至25分钟至蔬菜软烂。|牛奶及调料加入煮开，小火煮7至8分钟。喝的时候可以撒上些许干欧芹提香。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜400克", "胡萝卜1/2根", "洋葱1/2颗", "高汤600毫升", "牛奶600毫升", "奶油20克", "【调味料】", "盐1/2茶匙", "黑胡椒1/8茶匙", "干燥欧芹"], "煮"],
+["腐乳排骨糯米饭", null, "", "", "排骨 糯米 米饭 豆腐", "", "调料材料拌匀。蒜切末。调料及蒜末加入猪小排中拌匀，冷藏腌一夜。|长糯米泡水2小时，捞出沥干。|取出冰箱腌好的猪小排室温放置1至2小时回温。|糯米放入电饭锅内胆，加水。腌好的猪小排及剩下酱料蒜末铺放在表面。|选择标准煮饭模式。时间到再焖30分钟。出锅前撒上些许葱装饰。", "", "Carol 自在生活", "咸鲜", 3, ["猪小排400克", "长糯米300克", "蒜3-4瓣", "葱", "水260毫升", "【调味料】", "豆腐乳2块", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "糖1茶匙"], ""],
+["韭菜花豆干炒肉丝", null, "", "炒", "韭菜 豆干 肉丝 鸡蛋", "", "猪肉丝加入腌肉调料搅匀腌30分钟入味。|豆干横切3片再切丝，韭菜花尾端过老部分摘除切段，红辣椒切片，蒜切薄片。|起油锅，腌好的猪肉丝用2大匙温油炒至半熟变色后盛出。|红辣椒片，蒜片用余油爆香。下豆干丝略炒，加韭菜花及些许盐调味。|炒至半熟的猪肉丝下锅，大火快速的翻炒至肉丝全熟。调料加入再炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["韭菜花1把", "五香豆干4片", "猪肉丝100克", "红辣椒1支", "蒜2颗", "【腌肉调味料】", "酱油1/2大匙", "米酒1/2大匙", "淀粉1/2茶匙", "鸡蛋白", "【调味料】", "盐", "酱油", "糖"], "炒"],
+["鱼香豆腐", null, "", "", "豆腐 肉末 玉米", "", "猪肉末和腌料拌匀。|豆腐切厚片。用厨房纸抹干水分。洒少许盐。中火热锅，两面煎至金黄。|用同一只锅，加少许油，猪肉末炒至表面转色。下姜米和蒜蓉，炒匀。豆腐回锅。|加鸡汤，大火煮开后，转中小火。加汁料拌匀。洒下葱花，勾芡。", "", "简易食谱", "咸鲜", 0, ["猪肉末100克", "姜米2茶匙", "蒜2粒", "豆腐280克", "低盐鸡汤1杯", "葱1条", "【腌料】", "生抽1茶匙", "水2茶匙", "绍兴酒1茶匙", "玉米淀粉1/2茶匙", "胡椒粉", "【汁料】", "豆瓣酱1汤匙", "白醋1茶匙", "糖1茶匙", "蚝油2茶匙", "勾芡", "玉米淀粉2茶匙", "水2汤匙"], ""],
+["萝卜丝丸子汤", null, "", "煮", "萝卜 虾米 绞肉 芹菜", "", "葱切小段，姜切末，虾米切末。猪肉末反复剁细至有黏性产生。白萝卜去皮刨成丝。|猪肉末加入米酒、酱油、盐、淀粉拌匀。加葱，姜末及虾米末拌匀。|萝卜丝、姜片及盐、白胡椒粉、香油中的盐放入煮开的1200毫升热水中煮开。|加盖中火煮15分钟至萝卜丝软。抓少许肉馅在手中，从虎口处挤出球型。|用汤匙将球状肉馅括下。加煮开萝卜丝汤中。依次将肉馅做完，加盖焖5至6分钟至肉丸熟。|加余下盐、白胡椒粉、香油。上桌可以撒上些芹菜末添香。", "", "Carol 自在生活", "咸鲜", 2, ["葱1支", "姜2片", "虾米1大匙", "猪肉末180克", "白萝卜1/2条", "水1200毫升", "【调味料】", "米酒1大匙", "酱油1/2大匙", "盐1/4茶匙", "淀粉1/2大匙", "盐2/3茶匙", "白胡椒粉1/8茶匙", "香油1/2茶匙"], "煮"],
+["包菜糯米饭", null, "", "", "包菜 糯米 米饭 肉丝 香菇 虾米", "", "猪肉切丝，加上酱油、米酒拌匀腌20分钟。干香菇泡水变软，切丝。红葱头切片。|包菜洗净剥成小块。长糯米洗净将水滤掉。|锅中倒入3至4大匙油，猪肉丝放入炒至变色。加红葱头，香菇及虾米翻炒1至2分钟。|加包菜及香油、酱油、米酒、盐、白胡椒粉翻炒3至4分钟至软。加长糯米及水拌匀煮开。|加电饭锅内胆。内锅放入电饭锅中，按下煮饭开关。|蒸煮好将糯米饭由底部翻搅均匀。焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["长糯米420克", "冷水350克", "包菜600克", "猪肉丝150克", "干香菇3-4朵", "虾米1大匙", "红葱头3-4颗", "【调味料】", "酱油1/2茶匙", "米酒1/2茶匙", "香油1大匙", "酱油1大匙", "米酒1.5大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["虾米烧冬瓜", null, "", "烧", "虾米 冬瓜", "", "虾米冲洗净，加2至3大匙水泡10分钟。|冬瓜去皮去籽，切块。香菜洗净切小段。|锅中倒约2大匙油，油热下虾米炒香。加冬瓜炒匀。|加泡虾米的水、中式高汤及调料拌匀煮开。|加盖，小火焖20至25分钟至冬瓜软。出锅前将香菜加入炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["虾米15克", "冬瓜一片", "香菜1小把", "姜2-3片", "中式高汤150毫升", "【调味料】", "盐1/2茶匙", "糖1/8茶匙", "白胡椒粉"], "烧"],
+["鱼香鲜菇", null, "", "", "香菇 猪肉 玉米", "", "鲜香菇用稀盐水略浸一会。去蒂，洗净，稍揸出多余水分。|用少许油炒香。碎猪肉用腌料拌匀。|热锅，爆香蒜蓉，姜蓉和豆瓣酱。下碎猪肉，炒开，浇酒。|继续炒多一会，加调料和鲜香菇。续煮片刻至熟透。勾芡，加葱花和红椒圈拌匀。", "", "简易食谱", "咸鲜", 0, ["鲜香菇200克", "碎猪肉150克", "豆瓣酱3/4汤匙", "蒜1粒", "姜蓉1/2茶匙", "葱花", "红椒1只", "绍兴酒", "【腌料】", "生抽1又1/2茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "水1汤匙", "香油", "【调味料】", "水1/4杯", "糖1茶匙", "生抽2/3汤匙", "镇江醋1茶匙", "香油", "胡椒粉", "勾芡", "玉米淀粉1茶匙", "开水2汤匙"], ""],
+["鸡蛋肉饼汤", null, "", "煮", "鸡蛋 绞肉 皮蛋", "", "葱及姜切丝，加30毫升水充份揉成葱姜水。猪肉末剁3至4分钟至有黏性产生。|米酒、盐、白胡椒粉及葱姜水加入猪肉末中充分搅匀。|加淀粉搅匀。肉馅分成2份搓圆。肉馅压入带盖碗中，打入鸡蛋或皮蛋。|沿着碗边加入热水至8分满。加盖，中小火蒸30分钟至肉饼熟。|上桌依照喜好在汤中加盐调味，撒上葱花及少许香油。", "", "Carol 自在生活", "咸鲜", 2, ["猪肉末120克", "葱1/3支", "姜2片", "鸡蛋或皮蛋2个", "【调味料】", "米酒1茶匙", "盐1/3茶匙", "白胡椒粉", "淀粉2茶匙", "盐"], "煮"],
+["西葫芦虾皮煎饼", null, "", "煎", "虾皮 西葫芦 面粉", "", "西葫芦洗净去蒂头，切丝。|加1/4茶匙盐拌匀，放置15分钟。产生出来的水倒掉。|加虾皮、低筋面粉、淀粉及调料搅匀。|平底锅倒3大匙油，油热下西葫芦面糊。两面煎至金黄。切喜爱的大小食用。", "", "Carol 自在生活", "咸鲜", 3, ["西葫芦2条", "虾皮15克", "低筋面粉45克", "淀粉15克", "【调味料】", "盐1/8茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["韩式部队火锅", null, "", "煮", "泡菜 大葱 洋葱 香菇 豆腐 包菜", "", "大葱切段。洋葱切丝、红辣椒切段、蒜切碎、新鲜香菇切片。|豆腐切片、维也纳香肠切片。包菜切小块、午餐肉切片。|依次将材料下锅。加水及调料。|中火煮开，盖锅中小火焖7至8分钟。加方便面，加盖再煮3分钟。", "", "Carol 自在生活", "咸鲜", 2, ["韩国泡菜200克", "蒜3-4瓣", "大葱1/2支", "洋葱1/2颗", "红辣椒1-2支", "新鲜香菇2-3朵", "豆腐200克", "维也纳香肠2条", "包菜200克", "午餐肉1/2罐", "番茄汁焗豆罐头1/2罐", "方便面1包", "【调味料】", "韩国辣椒粉1大匙", "韩国辣酱2大匙", "酱油2茶匙", "韩国鱼露2大匙", "糖1大匙", "水800毫升"], "煮"],
+["酸菜心烧豆腐", null, "", "烧", "酸菜 菜心 豆腐", "", "板豆腐切块、姜切片、辣椒切段。|酸菜心泡水30分钟，捞出沥干切小块。|锅中倒2大匙油，油热下姜片及辣椒炒香。|加酸菜，中火翻炒2至3分钟。加水及调料拌匀。加豆腐煮开。|加盖中小火焖12至15分钟至汤汁收干剩下1/3。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐200克", "酸菜心200克", "姜3-4片", "辣椒2-3支", "水200毫升", "【调味料】", "酱油1大匙", "糖1/2大匙", "盐1/4茶匙"], "烧"],
+["冬瓜粒汤", null, "", "煮", "冬瓜 香菇 猪肉", "", "香菇洗净，用清水泡软，切粒。冬瓜去皮，洗净切粒。|瘦猪肉洗净切粒，用腌料腌10至15分钟。并预备沸水。|放少许油在烧热的锅中，爆香姜片，加香菇翻炒一会。|下冬瓜粒继续翻炒，待滚后，加已腌好的猪肉，煲10分钟。|下点盐，直至自己满意，就关火，打散的蛋液倒入汤料中，略略搞匀成蛋花。", "", "简易食谱", "咸鲜", 2, ["冬瓜1公斤", "香菇8粒", "蛋1只", "姜3片", "瘦猪肉100克", "上汤1杯", "沸水", "盐", "【腌料】", "生抽1又1/2茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "油1/2茶匙"], "煮"],
+["茄子番茄宽面条", null, "", "", "茄子 番茄 面条", "", "热锅，爆香蒜蓉。下茄子炒匀。|加意大利番茄粒和水，中大火煮开后，转小火继续焖煮。|煮汁料的同时，煮大锅沸水，放加少许盐。|跟包装纸上的说明，宽面条煮至刚熟，但不要过软烂。|番茄粒加入汁料。加盐，胡椒粉和少许糖调味。|捞出宽面条，加汁料中，拌入罗勒。离火。淋上少许橄榄油。装盘供食。", "", "简易食谱", "咸鲜", 3, ["蒜蓉1茶匙", "茄子1条100克", "新鲜罗勒叶1杯25克", "车厘番茄10粒", "意大利宽面条160克", "意大利番茄粒1罐405克", "水100毫升", "橄榄油"], ""],
+["辣炒青椒茄子肉片", null, "", "炒", "青椒 茄子 肉片 猪肉", "", "猪肉切片。加调料拌匀腌15分钟。蒜切片，红辣椒切段。|青椒去蒂头去籽，切小块。茄子切片。|锅中放1大匙油，油热下腌好的猪肉片炒至半熟变色后盛出。|加辣椒及蒜片，用余油爆香。加茄子炒匀。加水煮开。|加盖中小火焖3分钟至茄子软。加青椒翻炒1至2分钟。加调料拌匀。|肉片下锅，大火翻炒1分钟至肉片全熟。", "", "Carol 自在生活", "香辣", 0, ["前腿猪肉100克", "蒜2-3瓣", "红辣椒1支", "青椒1个", "茄子1条", "水100克", "【调味料】", "酱油1/2大匙", "米酒1/2大匙", "淀粉1茶匙", "【调味料】", "酱油1/2大匙", "绍兴酒1/2大匙", "糖1茶匙", "辣豆瓣酱1大匙"], "炒"],
+["凉拌豆干白菜心", null, "", "凉拌", "豆干 白菜 菜心 虾米", "", "白菜心洗净沥干切丝，卤豆干切丝，葱和香菜切段。|虾米泡软，沥干炒香，辣椒和蒜切末。|酱油、香油和少许醋调匀，拌入虾米、辣椒和蒜。|料汁淋在白菜心和豆干上，撒葱和香菜拌匀。", "", "Carol 自在生活", "清淡", 0, ["白菜心", "卤豆干", "虾米", "葱", "香菜", "辣椒", "蒜", "酱油", "香油", "醋"], "凉拌"],
+["香辣南瓜汤", null, "", "煮", "南瓜 洋葱", "", "预热烤箱至180℃/350F。|置山核桃于铺了烘培纸的焗盘中，焗约8至10分钟。取出晾凉，切碎待用。|用一深锅，中火热油。爆香蒜粒，洋葱。下红辣椒和姜蓉。炒匀。转大火，加南瓜炒匀。|加鸡汤，盖锅煮开，转中小火，煮约20分钟，至南瓜变软。|离火，晾凉些，用电动搞拌器打烂成幼滑糊状。|下酌量盐和胡椒粉调味。拌入淡奶油，洒下山核桃碎。", "", "简易食谱", "香辣", 2, ["美国山核桃1/4量杯", "洋葱1个", "蒜2粒", "姜蓉2茶匙", "红辣椒1只", "南瓜600克", "低盐鸡汤600毫升", "盐", "胡椒粉", "淡奶油"], "煮"],
+["泡菜肉末虾仁炒饭", null, "", "炒", "虾仁 泡菜 肉末 鸡肉 牛肉 鸡蛋 米饭", "", "虾仁，挑去肠脏。洗净抹干水分。用少许盐和胡椒粉调味。|火鸡肉末加腌料，腌约15分钟。中火热锅，虾煎至两面转色，熟透。|在原锅，加少许油。加肉末。一边炒，一边把肉末分开。|炒至完全转色。下椰菜，炒至变软。|在锅中加少许油。下蛋液，见底面开始凝固。用筷子搞拌数次。下白饭，炒匀。|淋上生抽，炒匀。肉末和椰菜回锅。加泡菜炒匀。洒下葱花。", "", "简易食谱", "香辣", 3, ["虾仁70克", "盐", "胡椒粉", "火鸡肉末100克", "椰菜75克", "鸡蛋2只", "白饭110克", "生抽1.5茶匙", "葱花", "【腌料】", "生抽1茶匙", "玉米淀粉1/2茶匙", "糖1/2茶匙", "胡椒粉"], "炒"],
+["香葱虾米烩丝瓜", null, "", "烩", "香葱 虾米 丝瓜 鸡蛋", "", "丝瓜去皮对切，切约1厘米厚片状。虾米冲一下水，蒜切片，鸡蛋打散。|锅中倒1大匙油，下蒜片及虾米炒香。|下丝瓜炒匀。依次将油葱酥，水及调料加入拌匀。|加盖小火焖约7至8分钟至丝瓜变软。|蛋液直接淋在丝瓜上，略煮至蛋液熟再炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["丝瓜1条", "油葱酥1大匙", "虾米1大匙", "鸡蛋1颗", "蒜1-2瓣", "水2大匙", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "烩"],
+["腐竹炒黄瓜木耳", null, "", "炒", "木耳 黄瓜 腐竹", "", "腐竹泡热水500克1至2小时变软，捞出。|黄瓜洗净切滚刀块、新鲜木耳切小块、蒜切片、辣椒切段。|锅中倒2大匙油，油热下蒜片及辣椒炒香。|加木耳，中火翻炒1分钟。加腐竹炒匀。|加水及调料拌匀，中小火焖煮3分钟。加黄瓜炒匀，中小火收干汤汁。", "", "Carol 自在生活", "咸鲜", 1, ["干燥腐竹70克", "黄瓜2条", "新鲜黑木耳60克", "蒜3-4办", "辣椒1支", "水100克", "【调味料】", "盐1/4茶匙", "酱油1/2茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["薏仁莲子猪肚汤", null, "", "煮", "猪肚 莲子", "", "干薏仁泡足量的水泡至少6小时以上。生的猪肚撒上少许面粉仔细揉将黏液洗去。|煮开一锅水，加姜片及1大匙米酒，洗净的生猪肚下锅。|小火煮15分钟至熟捞出晾凉，切粗条。电饭锅内锅倒入水2000毫升。|依次将猪肚，冲洗净的干莲子及泡好的薏仁放入。|加调料，放回电饭锅中。压下炖功能2小时。", "", "Carol 自在生活", "咸鲜", 2, ["干燥薏仁50克", "干燥莲子50克", "猪肚1个", "水2000毫升", "姜2-3片", "【调味料】", "米酒50毫升", "盐1.5茶匙"], "煮"],
+["鲜肉馄饨", null, "", "", "鲜肉 绞肉", "", "葱姜切丝，用50毫升水抓揉，过滤取葱姜水。|300克肉末剁到发黏，分次加葱姜水搅匀，再拌蛋清、香油、米酒、盐、胡椒和淀粉。|馄饨皮中间放馅，对折捏紧，再把两角粘合。|水开下馄饨，轻推防粘，煮至浮起、馅心熟透后盛入汤碗。", "", "Carol 自在生活", "咸鲜", 3, ["馄饨皮", "猪肉末", "葱", "姜", "蛋清", "香油", "米酒", "盐", "胡椒粉", "淀粉"], ""],
+["白菜粉丝焖鱼饼", null, "", "焖", "粉丝 白菜 鱼 香菇 虾米 玉米", "", "白菜洗净，沥干，切段。|白色的颈部和叶分开放置。虾干，香菇和粉丝分别用水泡软。虾干和香菇切小丁。粉丝切三段。|用食物搞拌器把鱼肉搞烂，加一大碗中，加虾干，香菇，葱花和腌料。|顺时针或逆时针方向，用筷子搞拌直至起胶，有弹力，约10至15分钟。热锅，放下鱼肉，稍稍压平，用中小火把两面煎至金黄。|盛出，晾凉一点后，切粗块。热锅，爆香姜片。放下白菜的茎，炒至变软，加叶，炒匀。|加鸡汤，并少许盐调味。煮至白菜八成熟，加粉丝。倒回鱼块，加芡汁。汁煮至浓稠一点。", "", "简易食谱", "咸鲜", 0, ["白菜200克", "鲛鱼肉200克", "粉丝1扎", "香菇6只", "虾干10只", "葱1条", "姜3片", "鸡汤1/3杯", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "胡椒粉", "芡汁", "水1汤匙", "蚝油1茶匙", "香油"], "焖"],
+["白菜豆皮香菇卤", null, "", "卤", "香菇 白菜 豆皮", "", "干香菇泡冷水10至15分钟变软，切条状。|白菜洗净剥成小块。锅中倒1大匙油，油热下姜片中火炒香。|加香菇中火炒匀。加白菜中大火炒匀。加调料大火翻炒1分钟。|加盖中小火焖4至5分钟让白菜出水。加炸豆皮炒匀。|加盖中小火焖12至15分钟至白菜软。", "", "Carol 自在生活", "咸鲜", 1, ["白菜1颗", "干香菇4-5朵", "炸豆皮50克", "姜2-3片", "【调味料】", "酱油1/2茶匙", "糖1/2茶匙", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "卤"],
+["番茄海鲜浓汤", null, "", "煮", "海鲜 番茄", "", "锅中倒入橄榄油，洋葱末下锅，小火慢炒至洋葱呈现半透明状。|加入低筋面粉，小火炒匀。|牛奶分次下锅，一边加一边用打蛋器搅拌至全部酱汁均匀。|清水，番茄泥分次加入拌匀。|汤汁一边搅拌一边小火煮开。海鲜及调料加入煮开。", "", "Carol 自在生活", "咸鲜", 2, ["洋葱1/2颗", "新鲜番茄400克", "海瓜子肉150克", "虾仁120克", "白葡萄酒2大匙", "橄榄油3大匙", "低筋面粉3大匙", "牛奶200毫升", "清水600毫升", "【调味料】", "盐3/4茶匙", "黑胡椒1/4茶匙", "肉豆蔻1/8茶匙", "干燥欧芹", "在尾部划上十字痕迹"], "煮"],
+["排骨糯米饭", null, "", "", "排骨 糯米 米饭", "", "长糯米洗净，加1公升的水至少泡5至6小时。葱切段，姜切片。|米酒、酱油、盐、白胡椒粉及葱姜加入软骨排中拌匀。|腌1小时。泡好的长糯米用滤网沥除水分。|加酱油、盐拌匀。腌好的软骨排加入拌匀。|加耐热容器中。大火蒸1小时。|蒸好的糯米饭关火，上下翻拌匀再焖20分钟。上桌撒上葱花。", "", "Carol 自在生活", "咸鲜", 3, ["长糯米2杯", "软骨排350克", "葱1支", "姜4-5片", "【调味料】", "米酒1大匙", "酱油2大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙"], ""],
+["鱼香豆干鸡丝", null, "", "", "鸡丝 豆干 鸡胸 木耳 豆腐 玉米", "", "木耳丝用水泡软。放入沸水中，煮10分钟。沥干。|鸡肉切粗丝，用腌料拌匀。腌约20分钟。汁料材料拌匀。|中大火热锅，下鸡肉，炒至转色。|同一只锅中，下油爆香姜丝和蒜蓉。下豆腐干，红椒，木耳，炒热。|加鸡汤煮开。鸡丝回锅，加汁料，煮开。洒下葱花装饰。", "", "简易食谱", "咸鲜", 0, ["鸡胸肉200克", "姜丝1/2汤匙", "蒜1粒", "木耳丝10克", "五香豆腐干2块78克", "红椒1小个", "鸡汤100毫升", "葱花1汤匙", "【腌料】", "生抽2茶匙", "玉米淀粉1茶匙", "胡椒粉", "水1汤匙", "油1茶匙", "【汁料】", "镇江醋1.5汤匙", "水1汤匙", "糖2茶匙", "辣豆瓣酱1茶匙", "生抽1茶匙", "玉米淀粉1茶匙", "香油", "胡椒粉"], ""],
+["青椒炒杏鲍菇", null, "", "炒", "青椒 杏鲍菇 虾皮 虾米", "", "杏鲍菇切片、青椒切丝、辣椒切小段、蒜切片。|锅中倒3至4大匙油，油热下辣椒及蒜爆香。|加杏鲍菇片，中小火煸炒4至5分钟至软。|加虾皮炒匀，加青椒翻炒2至3分钟。加调料，中大火翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["杏鲍菇300克", "青椒1个", "辣椒1根", "蒜7-8瓣", "虾皮1大匙", "【调味料】", "酱油1茶匙", "蚝油1茶匙", "盐1/8茶匙", "糖1/2茶匙", "白胡椒粉"], "炒"],
+["剥皮辣椒鸡汤", null, "", "煮", "鸡肉", "", "烧开水，水开后放入切块鸡肉焯水至变色捞出。|水1000克煮开，焯水好的鸡肉块下锅。|加蒜及姜片。加剥皮辣椒汤汁及调料。煮开之后转小火。加盖炖40分钟。|煮至鸡肉软就将剥皮辣椒放入。盖锅小火炖10分钟。", "", "Carol 自在生活", "香辣", 2, ["切块鸡肉650克", "水1000克", "蒜7-8瓣", "姜3-4片", "剥皮辣椒汤汁100克", "剥皮辣椒6-7条", "【调味料】", "米酒2大匙", "盐3/4茶匙"], "煮"],
+["雪菜豆皮蛋炒饭", null, "", "炒", "雪菜 豆皮 皮蛋 豆腐 鸡蛋 米饭", "", "雪里红冲洗净将多余水分挤干切碎，豆腐皮切约1厘米丁状。|葱洗净沥干切葱花，鸡蛋打散。冷饭用饭匙确实翻松。|锅中倒2至3大匙油，油热下豆腐皮小火煎至金黄。依次将雪里红及豆豉下锅炒2至3分钟先盛出。|锅里再倒入2大匙油，油热下蛋液倒入炒散。|翻松的饭倒入快速翻炒。用中小火，边炒边将饭翻松捣散。|事先炒好的雪里红豆腐皮及调料加入炒匀。葱加入快速翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 3, ["雪里红80克", "豆腐皮100克", "豆豉1大匙", "冷饭400克", "鸡蛋2颗", "葱1支", "【调味料】", "盐1/2茶匙", "酱油1/2大匙"], "炒"],
+["青椒炒牛肉片", null, "", "炒", "青椒 牛肉 肉片", "", "牛肉片加入腌牛肉调料拌匀腌20分钟。青椒去籽切条再斜切菱形。红辣椒切段。|锅中倒1大匙油，油热下红辣椒及姜片爆香。牛肉片下锅，中火炒至变色后捞出。|加青椒及调料中火翻炒3分钟。牛肉片加入拌匀再炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉片200克", "青椒200克", "红辣椒1支", "姜2-3片", "【腌牛肉调味料】", "酱油1/2大匙", "米酒1/2大匙", "香油1茶匙", "淀粉1茶匙", "【调味料】", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["雪菜炒笋片", null, "", "炒", "雪菜 笋", "", "熟笋切片。雪里红洗去多余的盐份，挤干水分，切碎。|蒜切片。锅中倒2大匙油，油热下蒜炒香。|加笋片，中火翻炒1至2分钟。加调料炒匀。加雪里红，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["熟笋280克", "雪里红100克", "蒜3-4瓣", "【调味料】", "盐1/4茶匙", "糖1/2茶匙", "酱油1/2茶匙"], "炒"],
+["清汤牛腩", null, "", "煮", "牛腩 萝卜", "", "牛腩用沸水略煮，去血水。捞出沥干。|切粗块。如有肥膏，也切丢。热锅，下姜片和蒜，大火爆香。|下牛腩炒热。洒酒，炒匀。加鸡汤和水。加八角，香叶，白胡椒粒和冰糖。|加盖煮开后，煮约30分钟，关火，不拿走盖，焗15分钟。|另起油锅爆香白萝卜。加牛腩中，煮至萝卜软烂。加少许盐调味。", "", "简易食谱", "咸鲜", 2, ["牛腩820克", "姜片4至5片", "蒜4至5粒", "白米酒1汤匙", "低盐鸡汤3量杯", "水1量杯", "八角1粒", "香叶3片", "白胡椒粒20粒", "冰糖10克", "白萝卜500克", "盐"], "煮"],
+["豆腐猪肉末滑蛋饭", null, "", "", "豆腐 肉末 毛豆 鸡蛋 玉米", "", "猪肉末用腌料拌匀。|不要搞到起胶，否则很难炒得松散。置15分钟。|豆腐和枝豆分别用沸水，加少许盐，稍煮1分钟。|捞出沥干。枝豆用冷水冲。用大中火热锅，爆香蒜蓉。下猪肉末，炒散。|表面转色后，加枝豆炒匀。加豆腐。加汁料，煮开后，勾芡煮至汁浓稠。|加蛋液，待会轻轻推匀。洒下葱花。装盘配白饭。", "", "简易食谱", "咸鲜", 3, ["蒜1粒", "猪肉末150克", "豆腐2块", "枝豆80克", "鸡蛋2只", "葱花", "白饭2碗", "【腌料】", "生抽2茶匙", "绍兴酒1茶匙", "水3茶匙", "玉米淀粉1/2茶匙", "胡椒粉", "香油", "勾芡", "鸡汤50毫升", "蚝油1茶匙", "糖1茶匙", "玉米淀粉1茶匙", "水2汤匙"], ""],
+["包菜干炒木耳肉片", null, "", "炒", "木耳 包菜 肉片 猪肉", "", "猪肉片用腌肉调料腌30分钟入味。|包菜干泡清水10分钟洗净切小块。木耳切小块，红辣椒切段，蒜切片。|锅中倒2大匙油，腌好的猪肉片放入炒至变色捞出。|原锅中将红辣椒段及蒜片放入炒香。|木耳，加少许盐及白胡椒粉翻炒1至2分钟。包菜干及清水加入焖至水收干。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉片200克", "包菜干150克", "木耳1片", "红辣椒1支", "蒜1瓣", "【腌肉调味料】", "酱油1大匙", "米酒1大匙", "淀粉1/2大匙", "【调味料】", "盐", "白胡椒粉", "清水3大匙", "糖1/2茶匙"], "炒"],
+["韩国泡菜烧豆腐", null, "", "烧", "泡菜 豆腐", "", "韩国泡菜切小块，葱切小段。家常豆腐切丁状。|锅中倒1大匙油，油热下韩国泡菜翻炒1分钟。加豆腐炒匀。|韩国泡菜汤汁、葱及调料倒入，小火焖2至3分钟。加淀粉水勾芡。", "", "Carol 自在生活", "香辣", 1, ["韩国泡菜210克", "家常豆腐1盒", "葱1支", "【调味料】", "酱油1茶匙", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉", "淀粉水"], "烧"],
+["鸭肉羹", null, "", "煮", "鸭 竹笋 洋葱", "", "洋葱切丝、葱切段、蒜剁碎。熟竹笋切细丝。锅中倒3大匙油，油热下鸭肉丝。|中大火翻香至变色，加蒜末再翻炒1分钟。加洋葱丝及葱段翻炒2分钟。|加竹笋丝炒匀。加鸭骨高汤及调料，煮开。加盖，中小火焖煮15至20分钟。|调均匀淀粉水以线状倒入。边倒边搅拌煮开浓稠。", "", "Carol 自在生活", "咸鲜", 2, ["鸭胸肉200克", "熟竹笋450克", "洋葱1/4个", "葱2支", "蒜5-6瓣", "鸭高汤1200克", "【调味料】", "米酒2大匙", "盐2茶匙", "味精1/2茶匙", "糖1茶匙", "乌醋1茶匙", "勾芡", "淀粉3大匙", "水3大匙"], "煮"],
+["麻油鸡糯米饭", null, "", "", "糯米 米饭 鸡腿 鸡肉", "", "去骨鸡腿肉切一口大小块状，加上鸡肉腌料拌匀腌20分钟。|长糯米洗净将水滤掉。锅中倒入4大匙香油，下姜片爆香。|鸡肉块加入炒至变色。加长糯米及调料拌匀。|冷水加入煮开就关火。材料盛到电锅内锅中，外锅加1杯水压一次煮第一次。|跳起之后将油饭翻松，外锅再加1杯水煮第二次。第二次跳起再焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["长糯米3杯", "去骨鸡腿肉400克", "姜片5-6片", "冷水330克", "【鸡肉腌料】", "米酒1大匙", "盐1/2茶匙", "【调味料】", "香油4大匙", "盐1茶匙", "米酒1/4杯"], ""],
+["番茄洋葱炖牛肉", null, "", "炖", "洋葱 番茄 牛肉 五花肉", "", "洋葱切丝，番茄去蒂切块。蒜切末。炖锅中倒2大匙橄榄油，油热下牛肉块。|中大火翻炒4至5分钟至牛肉块变色。加洋葱丝及蒜末中小火翻炒1至2分钟。|加盐及粗粒黑胡椒粉拌匀再炒3至4分钟至洋葱软。|加番茄块拌匀，中火翻炒1至2分钟。加红葡萄酒及月桂叶煮开。|加盖小火焖1.5小时至牛肉软烂。搭配面包同食。", "", "Carol 自在生活", "咸鲜", 0, ["牛五花肉块500克", "洋葱1颗", "番茄650克", "蒜3-4瓣", "月桂叶2片", "红葡萄酒150毫升", "【调味料】", "盐1茶匙", "粗粒黑胡椒粉1/4茶匙"], "炖"],
+["芦笋炒时蔬", null, "", "炒", "芦笋", "", "芦笋洗净，尾端表皮较粗的纤维削除。斜切段。|甜红椒及甜黄椒切段，蒜切片。煮开一锅水，水中添加1/2茶匙盐。|水开后放入芦笋焯水约40秒捞出。马上冲冷水中散热。|锅中倒约1大匙油，油热下蒜片炒香。|加剥散的鸿喜菇，中小火焖煎2至3分钟至软。|下甜红椒及甜黄椒翻炒2至3分钟。加芦笋及调料中大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["芦笋150克", "甜红椒及甜黄椒各1/4个", "鸿喜菇50克", "蒜1-2瓣", "【调味料】", "盐1/3茶匙", "糖1/8茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["佛手瓜排骨汤", null, "", "煮", "排骨 佛手瓜 猪排", "", "排骨入沸水焯3至4分钟，捞出冲净。佛手瓜去皮去籽切块。|另煮开约1.2升水，加排骨、葱姜、米酒和盐。|重新煮开后加盖，中小火焖约1小时。|排骨软烂后放佛手瓜，再煮到瓜块能用筷子戳透。", "", "Carol 自在生活", "咸鲜", 2, ["佛手瓜", "排骨", "姜", "葱", "米酒", "盐"], "煮"],
+["鱼香茄子焖米粉", null, "", "焖", "米粉 茄子 猪肉 绞肉 玉米", "", "用沸水把干米粉泡水浸至变软，捞出，沥干。|茄子洗净，切去蒂部。斜切粗块，用稀盐水略浸一会，捞出。免治猪肉用腌料腌约20分钟。|热锅，下油2汤匙，加蒜蓉，干葱花，姜米和辣豆瓣酱爆香。|加猪肉末，炒至转色。加茄子继续翻炒。加鸡汤煮至茄子熟透。加米粉炒匀。|加调料，自己要试味。炒至米粉变软，并吸收汁料。|但不要煮得太干身，仍保留有少量汁，湿润些效果较佳。", "", "简易食谱", "咸鲜", 3, ["干米粉200克", "茄子400克", "免治猪肉200克", "姜米1/2汤匙", "干葱花1汤匙", "蒜蓉1汤匙", "辣豆瓣酱1汤匙", "鸡汤1/3杯", "【腌料】", "生抽1又1/2茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "菜油1/2茶匙", "水2茶匙", "胡椒粉", "【调味料】", "生抽1茶匙", "老抽1茶匙", "盐1/2茶匙", "糖1/2茶匙", "蚝油2茶匙", "水2茶匙", "香油", "胡椒粉"], "焖"],
+["节瓜粉丝虾米", null, "", "", "粉丝 虾米", "", "虾米冲水洗净。用1/2杯清水，泡浸10分钟至变软。如见虾米背有黑色肠脏物。|但若虾米太细小，就很难做，无需费神费功夫吧。虾米变软后，捞出沥干。水不要倒掉。粉丝用酌量的水泡软。捞出沥干。|用剪刀剪开两三段。水丢掉。削去节瓜外皮，斜切片，切5至6厘米幼条。|用大中火，热锅，爆香姜片和虾米。下节瓜，炒至热。加盐和糖。|加鸡汤和浸虾米的水。加盖煮至虾米变软。加粉丝，煮至粉丝完全变软，吸收汤汁。|切勿煮至汤汁全干。淋上香油，炒匀。放上香菜装饰。", "", "简易食谱", "咸鲜", 0, ["节瓜280克", "虾米35克", "水1/2杯", "姜片3至4片", "盐1/4茶匙", "糖1/2茶匙", "鸡汤1杯", "粉丝1扎50克", "香油2茶匙", "香菜"], ""],
+["土豆炒青椒丝", null, "", "炒", "土豆 青椒", "", "土豆去皮切细丝。泡在水中10分钟，换一次水放置10分钟以去除淀粉。|土豆丝捞出，水分沥干。青椒及辣椒洗净去籽，切丝。烧开水。|水开后将土豆放入焯水15秒再捞出冲冷水，沥干。|锅中倒2大匙油，油热下青椒丝及辣椒丝。|中火翻炒1至2分钟，下土豆丝炒匀。加调料，中大火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["土豆2个", "青椒1个", "辣椒1支", "【调味料】", "盐1/2茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["罗宋汤", null, "", "煮", "牛腩 洋葱 萝卜 番茄 包菜", "", "胡萝卜，洋芋，牛番茄，西芹，洋葱切小丁，包菜切丝。|牛腩切小段。锅中倒少许油，牛腩下锅，中小火炒至变色就关火。|烧开水，下炒好的牛腩煮开。煮开后放入汤汁上的浮沫捞出。|蔬菜丁放入原锅里翻炒2至3分钟。炒好的蔬菜丁及包菜丝倒入牛肉汤中煮开。|月桂叶及盐，黑胡椒，番茄酱下锅。|加盖小火熬煮约40至60分钟至材料软烂。", "", "Carol 自在生活", "咸鲜", 2, ["牛腩400克", "洋葱1/2个", "胡萝卜1/2条", "洋芋1/2个", "牛番茄3颗", "西芹2支", "包菜1/6个", "【调味料】", "月桂叶3-4片", "盐", "黑胡椒", "番茄酱5大匙"], "煮"],
+["胡萝卜鸡肉燕麦粥", null, "", "", "鸡肉 胡萝卜 燕麦 鸡胸 大米", "", "胡萝卜刨成丝。鸡胸肉切约0.5厘米丁状，加米酒、盐、淀粉拌匀。|锅中倒2至3大匙油，油热下姜片及胡萝卜丝。|中火翻炒3至4分钟，水倒入。加盖焖煮10分钟至胡萝卜软。|加鸡丁及米酒、盐、酱油、白胡椒粉拌匀，煮开再转小火再煮3分钟至鸡胸肉熟。|加即食燕麦片拌匀，度煮开。", "", "Carol 自在生活", "咸鲜", 3, ["胡萝卜150克", "鸡胸肉120克", "姜2-3片", "即食燕麦片100克", "水800克", "【调味料】", "米酒1茶匙", "盐1/4茶匙", "淀粉1/2茶匙", "盐1/2茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙"], ""],
+["泡菜萝卜焖排骨", null, "", "焖", "排骨 泡菜 萝卜", "", "排骨放入凉水中，打开火，大火煮至血水和杂质浮上水面。随即捞出冲水洗净，沥干。|用腌料拌匀。加少许油。加排骨，煎炒至表面微黄色。|下姜片和蒜蓉，炒匀。洒下绍兴酒。加萝卜炒匀。加鸡汤。加盖“密封”。煮20分钟。|待活塞下降，打开盖。加蚝油调味。加泡菜。洒下葱段装饰。|中大火，排骨煎炒至微黄色。煮开后，转中小火，焖煮排骨至变软。|滚后，转中火，煮至萝卜软烂，约20分钟。加蚝油和泡菜。洒下葱段。", "", "简易食谱", "香辣", 0, ["排骨390克", "姜3至4片", "蒜1粒", "绍兴酒2茶匙", "白萝卜660克", "低盐鸡汤1杯", "蚝油2茶匙", "葱1条", "【腌料】", "生抽2茶匙", "盐1/8茶匙", "胡椒粉", "香油"], "焖"],
+["凉拌黄豆芽", null, "", "凉拌", "黄豆 豆芽", "", "烧开水，水量要能够淹没黄豆芽。水煮开，洗净的黄豆芽下锅。|小火煮10分钟捞出沥干。调料下锅。|拌匀密封冷藏3至4小时入味。", "", "Carol 自在生活", "清淡", 1, ["黄豆芽300克", "【调味料】", "酱油2茶匙", "盐1/4茶匙", "糖1/4茶匙", "香油1大匙"], "凉拌"],
+["英伦蛤蜊浓汤", null, "", "煮", "蛤蜊 土豆 牛奶 面粉", "", "土豆去皮切约1.5厘米丁状，蘑菇切片，西芹切小丁。|土豆加入足量的水煮约12至15分钟至竹签可以轻易插入。煮软的土豆丁捞出，煮土豆余下水要保留。|无盐奶油下锅小火加热融化。面粉下锅，小火用打蛋器拌匀。|分数次将牛奶及动物性淡奶油加入拌匀。煮土豆的汤汁500克加入拌匀煮开。|依次将土豆丁，西芹，蘑菇及熟蛤蜊肉下锅。|调料下锅。中小火加热，边煮边搅拌，煮开。改转小火再煮5至6分钟。", "", "Carol 自在生活", "咸鲜", 2, ["土豆500克", "西芹1/2支", "蘑菇5-6朵", "熟海瓜子肉250克", "牛奶400克", "动物性淡奶油100克", "煮土豆水500克", "无盐奶油30克", "面粉2大匙", "【调味料】", "盐1茶匙", "黑胡椒1/4茶匙"], "煮"],
+["雪菜肉丝鸡丝汤米粉", null, "", "", "米粉 鸡丝 雪菜 肉丝 鸡胸 玉米", "", "米粉按包装的说明，加大沸水略煮软，捞出，用冷水冲净，沥干。|雪菜用淡盐水浸20分钟，用水洗净。揸干水分。切段。小棠菜洗净，切半。|肉丝和鸡丝用腌料拌匀，腌约15分钟。|用深锅，加鸡汤和水，煮开后，加雪菜，猪肉丝和鸡丝。|煮开后，加米粉。滚后，下小棠菜。加盐，香油调味。下红辣椒。", "", "简易食谱", "咸鲜", 3, ["猪肉丝120克", "鸡胸丝120克", "鸡汤500毫升", "水500毫升", "雪菜50克", "米粉330克", "小棠菜2至3棵", "香油", "盐", "红辣椒", "【腌料】", "生抽1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "菜油1茶匙", "胡椒粉"], ""],
+["笋丝豆干炒小鱼", null, "", "炒", "笋 豆干 鱼 豆腐", "", "熟笋切丝，豆腐干切丝。蒜切片、辣椒切片、葱切葱花。|锅中放3大匙油，下豆腐干翻炒2至3分钟。|加姜片、蒜片、葱花及红辣椒炒香。加小鱼干炒匀，加调料炒匀。|加笋丝翻炒1至2分钟。加酱油，中火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["熟笋250克", "豆腐干200克", "辣椒2条", "蒜4-5瓣", "姜2-3片", "葱1/2支", "小鱼干30克", "【调味料】", "米酒1大匙", "盐1/2茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙", "酱油1大匙"], "炒"],
+["鱼香油豆腐", null, "", "", "豆腐 绞肉", "", "猪肉末加上调料拌匀。|油豆腐切约1厘米厚片状，葱切葱花，姜及蒜切末。|锅中倒1大匙油，油热下肉末。将肉末炒散至变色。姜末，蒜末及葱花倒入炒匀。|依次将调料下锅，小火煮开。油豆腐倒入拌匀，略焖2至3分钟让豆腐入味。|用淀粉水加入勾薄芡。", "", "Carol 自在生活", "咸鲜", 0, ["油豆腐250克", "猪肉末50克", "葱1支", "姜2片", "蒜2瓣", "酱油1/2茶匙", "米酒1/2茶匙", "淀粉1/2茶匙", "【调味料】", "酱油1.5大匙", "米酒1大匙", "乌醋1/2大匙", "辣豆瓣酱1/2大匙", "水1大匙", "淀粉水1茶匙"], ""],
+["山药豆奶蔬菜浓汤", null, "", "煮", "山药 洋葱 萝卜 玉米 包菜", "", "洋葱切末，洋芋及胡萝卜切1厘米丁状，包菜切碎，山药磨泥。|洋芋及胡萝卜加水500毫升煮10分钟至软。|锅中倒1大匙油，油热下洋葱小火翻炒3至4分钟至洋葱呈现有一点透明的感觉。|加豆浆拌匀中火煮开。山药泥加入拌匀小火煮开。|依次将玉米粒，包菜及洋事先煮软的洋芋，胡萝卜加入拌匀。|盐及黑胡椒粉加入调味。加盖小火再煮5至6分钟。", "", "Carol 自在生活", "咸鲜", 2, ["山药250克", "洋葱1/2颗", "洋芋1颗", "胡萝卜1/3颗", "玉米粒1/2罐", "包菜150克", "无糖豆浆500毫升", "水500毫升", "【调味料】", "盐1/2茶匙", "黑胡椒粉1/8茶匙"], "煮"],
+["包菜肉丝炒乌冬", null, "", "炒", "包菜 乌冬 肉丝 香菇 玉米", "", "包菜洗净，沥干。切粗块。猪肉切丝，用腌料拌匀。|香菇榨干水分，切片，用腌料拌匀。|乌冬面跟包装上的指示，用沸水汆水至变软。|随即捞出，沥干。中火热锅。下香菇爆香。加猪肉丝，炒至熟透。盛出待用。|原锅中，加少许油。下蒜蓉爆香。加包菜，炒匀。加鸡汤。煮软。加乌冬面，炒至热。|猪肉和香菇回锅，拌入汁料炒匀。洒下葱段，炒匀。", "", "简易食谱", "咸鲜", 3, ["包菜180克", "瘦猪肉80克", "乌冬面260克", "香菇2只", "蒜蓉1茶匙", "鸡汤2汤匙", "葱1条", "【猪肉腌料】", "生抽1茶匙", "糖1/4茶匙", "玉米淀粉1/2茶匙", "香菇腌料", "生抽1/2茶匙", "油1/2茶匙", "【汁料】", "生抽2茶匙", "蚝油2茶匙", "香油"], "炒"],
+["萝卜茎雪菜炒肉末", null, "", "炒", "萝卜 雪菜 肉末", "", "萝卜茎雪菜切约0.5厘米段状。红辣椒切小段，蒜切片。|锅中倒约1大匙油，油热下肉末翻炒至变色。红辣椒及蒜片加入炒2分钟。|加盐，酱油，及白胡椒拌匀，加盖焖3分钟。萝卜茎雪菜下锅炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["萝卜茎雪菜200克", "肉末200克", "红辣椒1支", "蒜2-3瓣", "【调味料】", "盐1/4茶匙", "酱油1/2大匙", "米酒1大匙", "白胡椒1/4茶匙", "糖1/2茶匙"], "炒"],
+["凉拌花生萝卜丝", null, "", "凉拌", "花生 萝卜", "", "白萝卜及胡萝卜洗净去皮，刨成丝。熟花生放入食物料理机中搅打成泥。|白萝卜及胡萝卜丝中加入盐拌匀静置20至30分钟自然出水。|产生出来的水倒掉挤干。加花生酱及味噌、米醋、糖拌匀。", "", "Carol 自在生活", "清淡", 1, ["白萝卜500克", "胡萝卜50克", "熟花生60克", "【调味料】", "盐1/2茶匙", "味噌1茶匙", "米醋30毫升", "糖40克"], "凉拌"],
+["海鲜豆腐汤", null, "", "煮", "海鲜 豆腐 虾 鱿鱼", "", "各种海鲜洗净，沥干。太大的，可切块，配合豆腐。|用少许盐和胡椒粉略腌一会，冲水去腥味。|鸡汤和水放入一深锅中煮开后，加海鲜和豆腐，滚后续煮片刻，勾芡，汤水煮稠一些。|打散的蛋白拌入汤中。离火。下盐和胡椒粉调味，洒下香菜装饰，或加紫菜。", "", "简易食谱", "咸鲜", 2, ["豆腐3片", "带子5只", "中虾8只", "小鱿鱼1只", "史云生鲜鸡汤1罐", "水1又1/2罐", "蛋白1只", "勾芡", "马蹄粉3汤匙", "水4汤匙"], "煮"],
+["香菇焖鸡饭", null, "", "焖", "香菇 玉米 鸡腿", "", "鸡腿洗净，切块。用腌料拌匀。|香菇泡水泡软，切半，用玉米淀粉拌匀，用水冲洗，榨干水分。|爆香香菇，加鸡块。加水1杯。加一铁架，放上一浅碟，加米和水，拨平。|高压煮8分钟。自然放压12分钟。打开盖，拿出煮好的白饭，盖好保温。|捞出鸡块。加玉米淀粉水勾芡。洒下葱段。可再加老抽增色。|鸡块和汁盛入大碗中，配白饭。", "", "简易食谱", "咸鲜", 3, ["香菇4只", "玉米淀粉1茶匙", "带骨鸡腿690克", "水1杯", "老抽1茶匙", "葱段", "【腌料】", "生抽3茶匙", "老抽1茶匙", "黄糖1.5茶匙", "绍兴酒1茶匙", "白胡椒粉", "香油", "姜丝1汤匙", "白饭", "白米1/2杯", "水1/2杯", "勾芡", "玉米淀粉2茶匙", "水1汤匙"], "焖"],
+["虾米炒白花菜", null, "", "炒", "虾米 花菜", "", "虾米泡温水5分钟捞出沥干，蒜切片。|白花菜洗净，用小刀将花蕾部分一朵一朵切下。|茎的部分剥除较硬的外皮，切小块。锅中加水煮开。|分2至3次将白花菜放入沸水中煮3分钟捞出沥干。|锅中倒2大匙油，油热下虾米及蒜片炒香。|烫好的白花菜加入拌匀。调料下锅炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["虾米1大匙", "白花菜1/2颗", "蒜2-3瓣", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["白萝卜烧香菇", null, "", "烧", "白萝卜 香菇", "", "白萝卜去皮切块。新鲜香菇冲洗净，切半。水及调料下锅。|加辣椒、姜片、白萝卜及香菇拌匀，煮开。|加盖小火焖20至25分钟至白萝卜软。", "", "Carol 自在生活", "咸鲜", 1, ["白萝卜1/2条", "新鲜香菇7-8朵", "辣椒2支", "姜3-4片", "水250克", "【调味料】", "酱油2大匙", "糖1大匙", "盐1/4茶匙"], "烧"],
+["菜心丸子汤", null, "", "煮", "菜心 绞肉 鸡蛋", "", "猪肉末剁细一些至有黏性产生。葱切细碎葱花。|猪肉末，葱末2/3分量，鸡蛋、淀粉及肉丸子调料放入盆中同方向搅拌5至6分钟至均匀。|完成的肉馅可以事先做好，冷藏。用小刀辅助将菜心表面硬皮撕下。用刨刀将菜心较粗纤维削干净。削好的菜心切滚刀块。|猪骨高汤煮开后，盐调味，菜心下锅，中小火熬煮10分钟至菜心软。用手抓取肉馅，利用虎口挤出一个球型。|用汤匙将挤出的肉丸子舀起。加煮开的菜心汤中。依次将肉馅做完，加1大匙米酒。|汤煮开至肉丸子熟透。撒上些白胡椒粉及余下葱花。", "", "Carol 自在生活", "咸鲜", 2, ["菜心2支", "猪肉末300克", "葱1支", "鸡蛋1颗", "淀粉1大匙", "猪骨高汤1500毫升", "米酒1大匙", "盐3/4茶匙", "白胡椒粉1/4茶匙", "米酒1/2大匙", "盐", "白胡椒粉"], "煮"],
+["火腿蛋丝炒米粉", null, "", "炒", "米粉 火腿 洋葱", "", "米粉放入大沸水煮软，捞出过冷河。沥干。|鸡蛋打散，加少许水。中火油锅煎至两面金黄。晾凉点后，切粗丝。|热锅，放下洋葱丝，炒至变软及透明。|小心，不要炒焦。只要熟，不要焦，要好看。|洋葱拨至锅边缘，中央放入火腿丝，炒至热。|加米粉，下调味，炒匀材料。下葱段。", "", "简易食谱", "咸鲜", 3, ["米粉230克", "火腿150克", "蛋三只", "洋葱1小个", "葱", "生抽2又1/2茶匙", "鸡粉1汤匙", "盐", "胡椒粉"], "炒"],
+["蒜苗炒鱿鱼豆干丝", null, "", "炒", "鱿鱼 豆干 豆腐 萝卜", "", "豆腐干横剖成3片再切细条。鱿鱼横切3等份再对切，横切条状。|蒜苗斜切段状，红辣椒切段。|锅中倒1大匙油，油热下红辣椒，下萝卜干炒香。|加鱿鱼条及米酒翻炒2至3分钟。|加豆腐干及其他调料中火翻炒3至4分钟。加蒜苗中大火快炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["豆腐干200克", "发泡鱿鱼1只", "萝卜干100克", "蒜苗3支", "红辣椒1支", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/4茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙", "水1大匙"], "炒"],
+["四季豆炒香菇", null, "", "炒", "香菇 四季豆", "", "四季豆洗净，摘去头尾及侧边粗纤维，斜切丝。|新鲜香菇快速冲干净，切片。蒜切片。|锅中倒约1大匙油，油热下蒜片炒香。加香菇中小火翻炒1至2分钟。|加四季豆翻炒1至2分钟。加水及调料炒匀。加盖焖5至6分钟至四季豆软。", "", "Carol 自在生活", "咸鲜", 1, ["四季豆250克", "新鲜香菇100克", "蒜2-3瓣", "水50毫升", "【调味料】", "盐1/2茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["番茄乡村蔬菜汤", null, "", "煮", "番茄 包菜 杏鲍菇", "", "蔬菜洗净。牛番茄切小丁、包菜切末、杏鲍菇切小丁。|锅中倒1大匙液体植物油，油热下番茄丁，中小火翻炒4至5分钟。|加入杏鲍菇，中小火翻炒2至3分钟。加入包菜，中小火翻炒2至3分钟。|意大利综合香草、冷水及调料加入拌匀煮开。|加盖小火焖煮40分钟至材料软烂。", "", "Carol 自在生活", "清淡", 2, ["牛番茄500克", "包菜300克", "杏鲍菇200克", "意大利综合香草1茶匙", "水1600克", "【调味料】", "盐1茶匙", "番茄酱50克", "黑胡椒粉1/4茶匙"], "煮"],
+["生炒糯米饭", null, "", "炒", "糯米 米饭 腊肠 虾 香菇 鸡蛋", "", "糯米提前浸泡，香菇、虾干、干贝泡软。保留干贝水，干贝撕丝，腊肠和香菇切丁。|鸡蛋摊成蛋皮切丝。腊肠、干贝、虾干和香菇炒香后盛出。|沥干的糯米下锅，中小火不断翻炒，每次加1至2汤匙干贝水，吸干后再加。|约25分钟后尝一粒，米芯熟透后加生抽，倒回配料，撒蛋丝和葱花炒匀。", "", "简易食谱", "咸鲜", 3, ["糯米", "腊肠", "干贝", "虾干", "香菇", "鸡蛋", "葱", "生抽", "油"], "炒"],
+["虾皮土豆", null, "", "", "虾皮 土豆", "", "葱切小段、蒜剁碎。土豆去皮切块。|土豆放入沸水中煮12至15分钟至竹签能够轻松插入的程度捞出。|锅中倒3至4大匙油，油热下土豆块。中小火煎至金黄盛出。|利用锅中余油将蒜碎及虾皮炒香。|加土豆块及调料，中小火翻炒1至2分钟。葱放入，中火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["土豆420克", "葱1支", "蒜5-6瓣", "虾皮10克", "【调味料】", "盐1/3茶匙", "白胡椒粉1/4茶匙", "糖1/8茶匙"], ""],
+["照烧洋葱炒豆皮", null, "", "照烧", "洋葱 豆皮 豆腐", "", "洋葱切条，调料拌匀。|平底锅倒入浅油，油热下豆皮。中火半煎半炸至金黄捞出切条状。|锅中放入1大匙油，油热下洋葱条炒软。照烧酱汁倒入拌匀。|豆腐皮加入再翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 1, ["洋葱1颗", "豆腐皮300克", "【调味料】", "酱油2大匙", "味霖2大匙", "黄糖1大匙"], "照烧"],
+["节瓜蚝豉排骨汤", null, "", "煮", "排骨 莲子", "", "排骨跟冷水一起下锅，煮至有泡沫浮面，去血水，不用煮开。|捞出，沥干。蚝豉冲水洗净。刮去节瓜的外层皮毛。|切粗块。其他材料洗净。用一大深锅。|加材料，加盖，大火煮开后，转中小火，煲约1至1.5小时，或直至材料出味。|加盐调味。", "", "简易食谱", "咸鲜", 2, ["节瓜720克", "蚝豉4只", "瑶柱2粒", "排骨260克", "茨实40克", "莲子30克", "蜜枣2至3粒", "清水2.5升", "盐"], "煮"],
+["柴鱼花生猪骨粥", null, "", "", "猪骨 鱼 花生 大米", "", "米冲洗净，沥干。用1/2茶匙盐和少许油拌匀。|待20分钟。猪骨放入沸水中拖水，去血水。沥干待用。|花生洗净，泡水片刻。用力把柴鱼打向台边令其松散，用手撕开小块。|用一大煲，加3公升水，大火煮开。|加猪骨，滚后，加米，花生，柴鱼，转中火煮至米烂开，约11/2至2小时。|煮至猪骨和花生稔，并满意粥的浓稠度。下酌量的盐调味。", "", "简易食谱", "咸鲜", 3, ["柴鱼2条", "去衣花生60克", "猪骨500克", "米3/4米杯", "水3公升", "盐", "油"], ""],
+["芦笋炒核桃鸡柳", null, "", "炒", "芦笋 鸡柳 鸡胸 玉米", "", "中火烧热小锅，核桃烘香。离火，晾凉。鸡肉用腌料拌匀。|热锅，下鸡肉。中大火炒至转色并熟透，盛出待用。|芦笋放入沸水中，煮约2分钟。捞出，随即冲凉水。切三至四段。|在原锅中，加些少油，下芦笋，加蒜蓉爆香。|洒少许酒和盐，快手炒匀。加鸡汤和鱼露，煮2分钟。|鸡肉倒会锅中，炒匀，关火。拌入核桃。", "", "简易食谱", "咸鲜", 0, ["核桃60克", "芦笋180克", "鸡胸肉150克", "蒜蓉1茶匙", "绍兴酒1茶匙", "盐", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "香油", "胡椒粉", "【腌料】", "鱼露2茶匙", "鸡汤2汤匙"], "炒"],
+["豆腐泡焖萝卜", null, "", "焖", "豆腐 萝卜 芹菜", "", "豆腐泡冲洗，放入沸水中，煮一会，去表面油脂。|不时翻转。捞出，揸干水分。西芹切粗条。入油锅，中火，略爆香，盛出。|白萝卜去皮，洗净，用滚刀法切粗块。热锅，爆香姜片。下红，白萝卜爆透。|加汁料，煮开后，改中小火，焖煮至萝卜变软。|加豆腐泡，续煮至材料入味和变软，汁料收干一些和变浓稠。加西芹，翻炒匀。", "", "简易食谱", "咸鲜", 1, ["豆腐泡85克", "白萝卜300克", "胡萝卜155克", "西芹1条", "姜3至4片", "【汁料】", "素菜汤1杯", "生抽2茶匙", "糖1茶匙", "盐", "香油", "胡椒粉"], "焖"],
+["番茄海鲜汤", null, "", "煮", "海鲜 番茄 洋葱 蛤 虾", "", "洋葱切碎，蒜切末。番茄切块。文蛤泡在撒上少许盐的水中静置15至20分钟吐沙。|虾子去除肠线。三文鱼切块。透抽去除内脏，切段。|锅中倒2大匙橄榄油，油热下洋葱及蒜末。中火翻炒3至4分钟。加番茄块再翻炒4至5分钟。|加番茄泥、水、月桂叶及盐、黑胡椒粉拌匀煮开。|加盖小火焖40分钟。三文鱼块、白虾、文蛤及透抽放入。|加白葡萄酒、干欧芹，大火煮2至3分中至海鲜熟。搭配现烤切块面包同食。", "", "Carol 自在生活", "咸鲜", 2, ["洋葱1/4个", "蒜4-5瓣", "牛番茄3个", "文蛤200克", "白虾7-8只", "三文鱼170克", "透抽1只", "番茄泥200克", "水600毫升", "月桂叶1片", "【调味料】", "盐1.5茶匙", "黑胡椒粉1/8茶匙", "白葡萄酒30毫升", "干燥欧芹1/2茶匙"], "煮"],
+["白萝卜鸡蛋煎饼", null, "", "煎", "鸡蛋 白萝卜 韭菜 面粉", "", "白萝卜刨丝、香菜切碎、葱切碎。|白萝卜丝、香菜、葱、鸡蛋、盐、白胡椒放入盆中搅匀。|加中筋面粉拌匀。平底锅倒2至3大匙油，中火加热。|油热之后，抓取萝卜丝面糊下锅，用锅铲摊平面糊。|中火煎至底部定型再翻面。两面都煎至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["白萝卜250克", "香菜2-3棵", "葱1支", "鸡蛋2个", "中筋面粉100克", "盐1/2茶匙", "白胡椒粉1/4茶匙"], "煎"],
+["香煎火腿鸡扒蘑菇杯", null, "", "香煎", "鸡扒 火腿 蘑菇", "", "蘑菇去蒂擦干，菇蒂切碎，火腿切丁，鸡排抹盐和胡椒。|平底锅把蘑菇两面煎软，开口朝上装盘。|鸡排两面煎到熟透，切小块，和火腿丁、菇蒂碎一起炒香。|把炒好的馅舀入蘑菇杯，撒黑胡椒。", "家常改编版 · 原文未附完整步骤", "简易食谱", "咸鲜", 0, ["大蘑菇", "鸡腿排", "火腿", "盐", "黑胡椒", "油"], "香煎"],
+["凉拌腐竹黄瓜", null, "", "凉拌", "黄瓜 腐竹", "", "腐竹泡热水500克1至2小时变软，捞出。放入沸水中煮3分钟捞出，冷却。|黄瓜洗净切片、辣椒切小段、香菜切碎、姜切末。蒜磨泥，加姜末及调料拌匀。|黄瓜、腐竹、香菜放入碗中。浇淋上酱料拌匀，冷藏2至3小时入味。", "", "Carol 自在生活", "清淡", 1, ["干燥腐竹100克", "黄瓜2条", "香菜2棵", "姜2片", "蒜3-4办", "辣椒1--2支", "【调味料】", "酱油2大匙", "醋1大匙", "糖2茶匙", "辣椒油1大匙"], "凉拌"],
+["苦瓜丸子汤", null, "", "煮", "苦瓜 虾米 绞肉", "", "葱切小段，姜切末，虾米切末。猪肉末反复剁细至有黏性产生。|猪肉末加入米酒、酱油、盐、淀粉拌匀。|加葱，姜末及虾米末拌匀。苦瓜洗净，去籽切小块。|水1200毫升煮开，加姜片及苦瓜，焖15分钟。加盐、白胡椒粉、香油拌匀。|抓少许肉馅在手中，从虎口处挤出球型。用汤匙将球状肉馅括下。加煮开的苦瓜汤中。|依次将肉馅做完，加盖焖5至6分钟至肉丸熟。出锅前淋上香油。", "", "Carol 自在生活", "咸鲜", 2, ["葱1支", "姜2片", "虾米1大匙", "猪肉末180克", "苦瓜1/2条", "水1200毫升", "【调味料】", "米酒1大匙", "酱油1/2大匙", "盐1/4茶匙", "淀粉1/2大匙", "盐2/3茶匙", "白胡椒粉1/8茶匙", "香油1/2茶匙"], "煮"],
+["南瓜鲜菇鸡丝饭", null, "", "", "鸡丝 南瓜 鸡肉 玉米", "", "鸡肉用腌料拌匀，腌约20分钟。白米冲水洗净，用水泡浸20分钟。沥干。|下锅，加鸡汤或清水。中大火煮开后，转中小火，煮10分钟。|快手加南瓜在饭面，盖好，续煮。煮饭的同时，热锅，爆香蒜蓉。下鲜菇炒匀。为免用太多油。|拨至锅边，中央加少许油，下鸡肉，炒至9成熟。快手把鲜菇和鸡肉转置在饭面，盖好，续煮10分钟。|米饭水应该收干和饭熟。关火，不要打开盖，继续焗多15至20分钟。|洒下葱丝装饰。食用前，可淋上少许酱油。", "", "简易食谱", "咸鲜", 3, ["南瓜140克", "鲜菇70克", "鸡肉80克", "白米1/2量杯", "鸡汤1量杯", "蒜蓉1/2茶匙", "生抽", "葱丝", "【腌料】", "生抽1/2茶匙", "糖1/4茶匙", "玉米淀粉1/2茶匙", "绍兴酒1/2茶匙", "油1/2茶匙"], ""],
+["虾米炒脆黄瓜", null, "", "炒", "虾米 黄瓜", "", "蒜及葱切碎，虾米泡水10分钟变软捞出。黄瓜洗净，切片。|加盐拌匀，静置15至20分钟出水。黄瓜腌出的水分挤干。|锅中倒2大匙油，油热下姜片、蒜及葱碎炒香。|加虾米翻炒1分钟。加黄瓜片炒匀。加酱油、糖炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["黄瓜500克", "虾米10克", "蒜3-4瓣", "葱1支", "姜2片", "【调味料】", "盐1/2茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["香辣青椒烧豆腐", null, "", "烧", "青椒 豆腐", "", "板豆腐沥去多余水分，切厚约1厘米片状。|青椒去蒂去籽切小块，蒜切末，葱切小段。|平底锅倒2至3大匙油，油热下豆腐。中小火将豆腐煎至两面金黄。|锅中再倒少许油，下蒜末及葱花炒香。|加青椒炒匀，加盐、白胡椒粉、水焖煮1分钟。加酱油、糖、辣椒粉拌匀。|加煎好的豆腐，翻拌匀，小火煮1至2分钟至汤汁收干。", "", "Carol 自在生活", "香辣", 1, ["板豆腐400克", "青椒1个", "蒜6-7瓣", "葱1支", "【调味料】", "盐1/8茶匙", "白胡椒粉", "水50克", "酱油1大匙", "糖1/2茶匙", "辣椒粉1/2茶匙"], "烧"],
+["猪骨萝卜汤", null, "", "煮", "猪骨 萝卜", "", "葱切大段，姜切片。白萝卜去皮切片。|猪骨入沸水焯3至4分钟，捞出冲洗净。猪骨、葱及姜片放入汤锅中。|加水及调料煮开。加盖小火焖煮1.5小时。|加白萝卜煮开，加盖焖煮30分钟至萝卜软。|出锅前撒上白胡椒粉。盛入碗中再撒上一些洗净切碎香菜末。", "", "Carol 自在生活", "咸鲜", 2, ["猪骨800克", "葱2支", "姜1块", "白萝卜400克", "水2000毫升", "香菜1棵", "【调味料】", "米酒2大匙", "盐1茶匙", "白胡椒粉"], "煮"],
+["牛腩汤米粉", null, "", "", "米粉 牛腩 萝卜 青菜", "", "预先把牛腩焖稔或加热，有关焖牛腩的做法。放米粉入沸水中，煮至散开，约3分钟。|捞出，用大量冷水冲洗，直至洗米粉的水清澈后，用沸水再冲净，沥干。|分配在三个大腕中。|用一深锅，鸡汤和水开后，下些少油，加青菜煮熟后，有需要加盐调味。|汤水倒入盛米粉的碗中，铺上青菜。|用大汤杓把柱侯萝卜牛腩放在米粉上面，洒下葱花。", "", "简易食谱", "咸鲜", 3, ["柱侯萝卜牛腩500克", "孔雀牌东莞米粉250克", "鸡汤500毫升", "水500毫升", "青菜", "葱花"], ""],
+["韭黄豆干炒肉丝", null, "", "炒", "黄豆 豆干 肉丝 豆腐", "", "猪肉丝加入米酒、酱油、淀粉拌匀腌20分钟。豆腐干切细条。蒜切片。|韭黄洗净沥干，切3至4厘米段状。|锅中倒约2大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|下蒜片炒香。加豆腐干翻炒2分钟，加水及盐、酱油、糖炒匀。|加猪肉丝，大火拌匀。加韭黄快速翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝120克", "豆腐干3块", "蒜3-4瓣", "韭黄150克", "水2大匙", "【调味料】", "米酒1茶匙", "酱油1茶大匙", "淀粉1/2茶匙", "盐1/4茶匙", "酱油1大匙", "糖1/2大匙"], "炒"],
+["四季豆炒土豆", null, "", "炒", "四季豆 土豆", "", "四季豆洗净，摘去头尾及侧边粗纤维，折成二半。土豆去皮，切条。|锅中倒2大匙油，油热下土豆，中小火翻炒1分钟。|加四季豆，中火翻炒1分钟。加水调味后煮开。|加盖，中小火焖煮12至15分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["四季豆180克", "土豆1个", "水200克", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1茶匙"], "炒"],
+["西洋菜罗汉果猪骨汤", null, "", "煮", "猪骨 西洋菜 萝卜", "", "西洋菜用清水洗净，一次，下1大匙盐在清水中泡15分钟，捞出沥干。|猪骨汆水，用一锅室温水和猪骨一起下锅。|大火煮至血水和杂质浮面，约5至8分钟。捞出猪骨，冲水洗净。|在一深锅中，加2.5升清水，猪骨，西洋菜及其他材料。|大火煮开后，转中小火，煮2至2.5小时，直至材料出味。加酌量盐调味。", "", "简易食谱", "咸鲜", 2, ["西洋菜280克", "猪骨520克", "胡萝卜1个", "罗汉果1/2个", "清水2.5升", "南杏1汤匙", "北杏1茶匙", "蜜枣2粒", "姜2至3片"], "煮"],
+["紫米红枣芝麻馒头", null, "", "", "芝麻 红枣 糯米 面粉 牛奶", "", "紫糯米和圆糯米按2比1浸泡后蒸熟，焖30分钟，加糖和去核红枣碎拌成馅。|300克面粉加30克芝麻粉、酵母、糖和180克牛奶，拌成团，松弛10分钟后揉光。|面团擀开，铺紫米馅，卷紧分段，入蒸笼醒发约40分钟。|大火蒸12分钟，关火静置5至6分钟再开盖。", "", "Carol 自在生活", "咸鲜", 3, ["紫糯米", "圆糯米", "红枣", "糖", "面粉", "黑芝麻粉", "酵母", "牛奶"], ""],
+["大蒜乌鱼烧豆腐", null, "", "烧", "大蒜 鱼 豆腐", "", "乌鱼加入盐、米酒拌匀腌15分钟。豆腐切块，蒜去皮，姜切片。|锅中倒约100毫升的油，油热下大蒜，中火炸至金黄捞出，锅里留2大匙油，其余倒出。|姜片及乌鱼下锅，中火煎至两面金黄。|加水、酱油、绍兴酒、糖、陈醋及葱煮开。大蒜及豆腐下锅，煮开。|加盖，小火煨煮20至25分钟至汤汁收干至剩下1/4分量。|装盘再撒上些许葱段。", "", "Carol 自在生活", "咸鲜", 0, ["乌鱼壳700克", "板豆腐300克", "大蒜3颗", "姜1块", "葱1支", "水100毫升", "【调味料】", "盐1/2茶匙", "米酒1大匙", "酱油3大匙", "绍兴酒2大匙", "糖1.5大匙", "陈醋1大匙"], "烧"],
+["酸菜炒豆皮", null, "", "炒", "酸菜 豆皮", "", "酸菜洗净，切碎。辣椒切小段。炸豆皮切小方块。|锅中倒1大匙油，油热下红辣椒爆香。|酸菜下锅，加糖，中火翻炒2至3分钟。加炸豆皮炒匀。|加酱油及白胡椒粉，中火继续炒3至4分钟。", "", "Carol 自在生活", "咸鲜", 1, ["酸菜180克", "炸豆皮1片", "辣椒1支", "【调味料】", "糖2茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["云南酸扒菜汤", null, "", "煮", "芥菜 番茄", "", "云南干腌菜泡水变软。番茄洗净切十字、香菜将叶摘下，茎保留叶切碎、蒜切碎、辣椒切碎。|猪龙骨冲洗净放入水中，煮开后转小火。加香菜茎焖煮1小时。|加洗净剥成小块的大芥菜，煮开后转小火焖煮15分钟。|加番茄焖煮5至6分钟，番茄的皮去除再放回锅中。|加泡软的云南干腌菜，煮开后转小火再焖煮1小时。|云南干腌菜捞出去除，加盐调味。食用前撒上事先备好的蒜末、辣椒及香菜。", "", "Carol 自在生活", "咸鲜", 2, ["猪龙骨600克", "大芥菜1/2颗", "番茄1个", "云南干腌菜50克", "香菜1颗", "蒜4-5瓣", "辣椒1支", "水1500克", "【调味料】", "盐1茶匙"], "煮"],
+["照烧鸡炒乌冬", null, "", "照烧", "乌冬 鸡胸 鸡腿 洋葱", "", "鸡肉用部分汁料拌匀，以浸过鸡肉为准。|腌约30分钟。中火热锅，鸡肉煎至两面微黄。|加腌鸡的汁料。加盖转小火煮至鸡肉熟透。盛出静置10分钟。切片。|加少许油于锅中，中大火爆香洋葱，炒至透明。|加芽菜炒匀。加乌冬面，炒至热透。边炒边逐少加入煮过鸡肉的汁料和其余汁料。|留意，未必需要加入全部汁料的。加鸡肉和韮菜。炒至韮菜刚刚熟。", "", "简易食谱", "咸鲜", 3, ["乌冬面500克", "鸡胸肉150克", "洋葱1个", "芽菜100克", "韮菜50克", "【汁料】", "日式米酒1汤匙", "日式酱油2汤匙", "味醂2汤匙", "老抽2茶匙", "糖1汤匙"], "照烧"],
+["韭菜花炒鱿鱼", null, "", "炒", "韭菜 鱿鱼", "", "韭菜花洗净，尾端较老的部位折掉，切4至5厘米段状。蒜切片，红辣椒切段。|锅中倒约1大匙油，油热下将蒜片及红辣椒炒香。|加市售发泡鱿鱼炒匀。加调料拌匀，中火煮2至3分钟。|加韭菜花大火翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["韭菜花150克", "蒜3-4瓣", "红辣椒1支", "市售发泡鱿鱼250克", "【调味料】", "米酒1大匙", "盐1/3茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["白菜烧豆腐", null, "", "烧", "白菜 豆腐", "", "板豆腐切厚约1厘米片状，姜切片。|大白菜洗净沥干，剥小块。锅中倒3大匙油，油热下姜片爆香。|豆腐下锅，中火煎至两面金黄。白菜下锅，中火翻炒2至3分钟。|加调料拌匀，加盖焖煮5至6分钟。加豆腐炒匀。加盖，中火再焖煮5至6分钟。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐200克", "姜1小块", "大白菜450克", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "烧"],
+["芋头米粉汤", null, "", "煮", "米粉 芋头 虾皮 芹菜", "", "粗米粉泡水15至20分钟变软，捞出沥干。红葱头切片。|锅中倒2至3大匙油，红葱头下锅，中小火炸至金黄捞出。|锅中倒2至3大匙油，虾皮下锅，中小火炒至金黄捞出。|锅中倒4至5大匙油，芋头下锅，中小火煎至金黄捞出。|泡软的米粉放入大骨高汤中。加盐，中小火煮10分钟。|芋头及虾皮下锅，中小火焖煮30分钟至芋头软。出锅前加入白胡椒粉芹菜末及油葱酥。", "", "Carol 自在生活", "咸鲜", 2, ["粗米粉150克", "芋头200克", "红葱头20克", "虾皮2大匙", "芹菜1支", "大骨高汤1000毫升", "水1000毫升", "【调味料】", "盐1.5茶匙", "白胡椒粉1/4茶匙"], "煮"],
+["番茄红烧牛肉面", null, "", "红烧", "番茄 牛肉 面条", "", "牛腱加葱姜、八角和陈皮煮40分钟。捞出切块，过滤留汤。|热油炒香葱段、红辣椒和蒜，放牛肉炒2至3分钟，再加番茄块炒软。|加酱油和米酒调味，倒入留好的牛肉汤，煮开后小火焖约1小时至牛肉软烂。|另起锅煮熟面条，捞入碗中，浇上热汤和番茄牛肉。", "", "Carol 自在生活", "咸鲜", 3, ["牛腱", "番茄", "面条", "葱", "辣椒", "蒜", "姜", "八角", "陈皮", "酱油", "米酒", "油"], "红烧"],
+["虾米炒萝卜丝", null, "", "炒", "虾米 萝卜", "", "白萝卜去皮，刨成丝。加盐1/2茶匙拌匀，静置15分钟。|用力将白萝卜产生出来的水分挤干。虾米切碎，葱切小段。|锅中倒2大匙油，油热下虾米及葱炒香。|加萝卜丝炒匀。加调料拌匀，中火翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["白萝卜600克", "盐1/2茶匙", "虾米10克", "葱3-4支", "【调味料】", "酱油1大匙", "米酒1/2大匙", "白胡椒粉1/8茶匙", "糖1/4茶匙"], "炒"],
+["面筋烧白菜", null, "", "烧", "面筋 白菜", "", "大白菜洗净直接用手剥成块。买回来的面筋放入沸水中煮2至3分钟捞出沥干。|锅中倒1.5大匙油，下姜片炒香。下白菜翻炒2至3分钟。|加高汤及面筋拌匀，加盖焖15分钟至白菜软烂。|加调料拌匀再加盖焖1至2分钟。用淀粉水勾薄芡。", "", "Carol 自在生活", "咸鲜", 1, ["大白菜600克", "面筋50克", "姜2片", "素高汤100毫升", "【调味料】", "白酱油2茶匙", "盐1/4茶匙", "淀粉1.5茶匙", "水1茶匙"], "烧"],
+["韩式文蛤辣豆腐汤", null, "", "煮", "文蛤 豆腐 绞肉 洋葱 西葫芦 鸡蛋", "", "文蛤泡淡盐水30分钟吐砂。葱及洋葱切碎，蒜剁成泥。西葫芦切小块。|锅中倒2大匙油，油热下葱花及洋葱碎炒香。|加蒜泥翻炒1分钟。加猪肉末中火翻炒至熟。|加韩国辣椒粉、盐及酱油调味。中小火翻炒1至2分钟盛出。|韩国小砂锅加入水，煮开后放入文蛤。文蛤都开口后放入西葫芦及炒好的辣肉酱。|加豆腐煮开，尝一下是否需要加盐调味。打入鸡蛋再煮2至3分钟。出锅前撒上葱花。", "", "Carol 自在生活", "香辣", 2, ["辣肉酱", "猪肉末60克", "葱1支", "洋葱1/8个", "蒜2瓣", "韩国辣椒粉1茶匙", "盐1/4茶匙", "酱油1茶匙", "水800克", "文蛤200克", "西葫芦1条", "豆腐300克", "鸡蛋2个"], "煮"],
+["南瓜豆沙糯米饼", null, "", "", "南瓜 糯米 米粉 燕麦", "", "南瓜去皮去籽，取200克切块。|大火蒸15分钟至软烂。冷却。糯米粉+在来米粉拌匀。|加南瓜泥用手揉3至4分钟成团。南瓜米团均匀分成10等份，搓成圆形。|乌豆沙馅均匀分成10等份，搓成圆形。南瓜米团压扁成圆片状，加乌豆沙馅。收口捏紧搓圆。|南瓜米团表面刷上一层水，均匀沾上一层即食燕麦片。|米团压扁，底部垫防沾烤纸放入蒸笼中。大火蒸15分钟。", "", "Carol 自在生活", "咸鲜", 3, ["南瓜200克", "糯米粉120克", "在来米粉80克", "乌豆沙300克", "即食燕麦片3-4大匙"], ""],
+["芦笋炒鸡丁培根", null, "", "炒", "芦笋 鸡丁 鸡腿 鸡胸 培根 玉米", "", "芦笋洗净，沥干，切段。|鸡肉切块，用腌料腌约20分钟。培根切粒。热锅，培根炒至金黄，盛出待用。|鸡丁入油锅，炒至熟盛出。下较幼身的芦笋段。|洒下绍兴酒，加上汤煮至干一点，或直至芦笋熟。|鸡丁和培根回锅。勾芡并加XO酱炒匀。", "", "简易食谱", "咸鲜", 0, ["芦笋200克", "鸡腿肉100克", "培根半块", "蒜蓉1茶匙", "绍兴酒", "上汤3汤匙", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "胡椒粉", "香油", "勾芡", "玉米淀粉1/2茶匙", "水2汤匙"], "炒"],
+["毛豆烧豆腐", null, "", "烧", "毛豆 豆腐 香菇", "", "干香菇泡水10分钟变软，切小丁。姜切片。豆腐切1厘米丁状。|豆腐入沸水焯2至3分钟捞出沥干。|锅中倒2至3大匙油，油热放入姜片爆香。|加香菇丁炒1分钟。加豆腐丁，中小火煎至豆腐微上色。|加洗净沥干的毛豆炒匀。加调料及水拌匀。|加盖，中小火焖煮15至20分钟至水收干。", "", "Carol 自在生活", "咸鲜", 1, ["新鲜毛豆200克", "干香菇2朵", "板豆腐200克", "姜1小块", "水150毫升", "【调味料】", "盐1/3茶匙", "香菇粉1/4茶匙", "酱油1茶匙", "白胡椒粉"], "烧"],
+["蘑菇奶油鸡汤", null, "", "煮", "奶油 鸡肉 蘑菇 鸡胸 萝卜 洋葱 面粉 玉米", "", "鸡胸肉洗净，沥干。用腌料腌约15分钟。|在一大锅，用中小火烧热黄油和橄榄油。放下洋葱花，炒至变软后。|洋葱拨至锅的边缘，在锅的中央爆香蒜蓉。|下腌好的鸡粒，炒至转色。加胡萝卜粒，西芹粒，翻炒至鸡粒熟透。|下蘑菇片，继续炒至变软。筛下面粉炒匀。加鸡汤和百里香。|煮开后，加盖转小火，煮约15分钟，或直至蔬菜变软。加少许盐和胡椒粉调味。拌入淡奶油。加热后盛出。", "", "简易食谱", "咸鲜", 2, ["鸡胸肉200克", "胡萝卜1/2条", "西芹1条", "新现磨菇220克", "蒜1粒", "洋葱1小个", "面粉2汤匙", "无盐鸡汤3杯", "干百里香1/2茶匙", "淡奶油1/2杯", "黄油1汤匙", "橄榄油1汤匙", "盐", "鲜磨黑胡椒粉", "【腌料】", "生抽1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "白酒", "胡椒粉"], "煮"],
+["紫米红豆莲子粥", null, "", "", "红豆 莲子 糯米", "", "紫米及红豆洗净，加600毫升的冷水泡一夜。|炖前将洗净的圆糯米及干莲子加入泡胀的紫米及红豆中。|剩下700毫升的清水加入。放入电锅中，外锅1.5杯水蒸煮第一次。|电锅跳起来，外锅再加1.5杯水蒸煮第二次，焖30至40分钟。|煮到材料软烂，添加糖拌匀。", "", "Carol 自在生活", "清甜", 3, ["紫米50克", "红豆50克", "圆糯米50克", "干燥莲子30克", "冷水1300毫升", "黄糖60克"], ""],
+["洋葱猪肉烧豆腐", null, "", "烧", "猪肉 洋葱 豆腐 肉片", "", "洋葱切丝，豆腐切厚片。猪梅花肉片切小块。加腌肉片米酒、酱油、淀粉拌匀腌20分钟。|锅中倒2大匙油，油热下猪肉片，中火炒至变色后盛出。|锅里再倒入1大匙油，油热下洋葱丝。|中小火翻炒3至4分钟至软。加豆腐翻炒1至2分钟。|加盐、酱油、糖及水拌匀煮开。加盖中火焖煮5至6分钟让豆腐入味。|炒好的肉片加入炒匀。加盖中火焖煮2至3分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["洋葱1个", "板豆腐160克", "猪梅花肉片225克", "水150克", "【调味料】", "米酒1/2大匙", "酱油1/2大匙", "淀粉1/2茶匙", "盐1/3茶匙", "酱油1大匙", "糖1大匙"], "烧"],
+["炒酸菜心", null, "", "炒", "酸菜 菜心", "", "酸菜心青洗净，泡在水中一夜去除多余盐份。捞出挤干水分切碎。|红辣椒切小段。锅里不放油，酸菜下锅。|中小火不停翻炒5至6分钟，酸菜中多余的水分炒干。|锅中倒1大匙油，油热下红辣椒爆香。事先炒好的酸菜下锅。|中大火翻炒3至4分钟。加调料再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["酸菜心300克", "红辣椒2支", "【调味料】", "糖3大匙", "白醋1茶匙", "香油1/2大匙"], "炒"],
+["红薯牛奶浓汤", null, "", "煮", "红薯 牛奶", "", "红薯去皮切块。加水焖煮15分钟至叉子可轻易叉入的程度。|煮软的红薯连同煮汤一起倒入料理机中搅打成泥状。|倒入锅中，加牛奶及动物性淡奶油搅匀煮开。加盐及黑胡椒粉拌匀。", "", "Carol 自在生活", "咸鲜", 2, ["红薯300克", "水400克", "牛奶300克", "动物性淡奶油50克", "【调味料】", "盐1/3茶匙", "黑胡椒粉1/8茶匙"], "煮"],
+["香芋糯米饭", null, "", "", "糯米 米饭 肉丝 香菇 芋头", "", "猪肉丝加酱油、米酒拌匀腌15分钟。干香菇泡水5至10分钟变软，切条。|芋头去皮切粗条。红葱头切片。长糯米洗净沥干。|锅中倒约3大匙油，油热下姜片及红葱头炒香。|加猪肉丝中火炒至变色。加芋头条中火翻炒2至3分钟。|加长糯米、水及调料炒匀煮开。加电饭锅内胆。选择煮饭标准模式。|时间到内锅取出，糯米饭翻松。加电饭锅中再选择一次煮饭标准模式。时间到再保温25至30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝150克", "干香菇5-6朵", "芋头300克", "红葱头4-5瓣", "姜3-4片", "长糯米3杯", "水500毫升", "【调味料】", "酱油1茶匙", "米酒1茶匙", "米酒1大匙", "酱油2大匙", "盐1/3茶匙", "糖1茶匙", "白胡椒粉1/4茶匙"], ""],
+["香菇培根烧白菜", null, "", "烧", "香菇 培根 白菜", "", "大白菜洗净剥小块。新鲜香菇切片、培根切条、蒜切片。|锅中倒2大匙油，油热下培根。中小火将培根炒香。|蒜片及香菇下锅，中小火翻炒1至2分钟。|加白菜炒匀至变软。加调料及培根炒匀。加盖，中小火焖煮7至8分钟。", "", "Carol 自在生活", "咸鲜", 0, ["大白菜600克", "新鲜香菇100克", "培根70克", "蒜2-3瓣", "【调味料】", "盐1/3茶匙", "糖1/4茶匙", "白胡椒粉"], "烧"],
+["南瓜烩豆腐", null, "", "烩", "南瓜 豆腐 香菇 豌豆", "", "南瓜肉蒸熟，板豆腐放在盘中20至30分钟滤出多余水分再切1厘米丁状。|香菇切条状，枸杞洗净，豌豆荚切对半。蒸软的南瓜肉加水用料理机打成泥状。|锅里热1大匙油，姜片爆香之后把豆腐丁，鲜香菇加入炒至表面微黄。|南瓜泥下锅，加适当盐，白胡椒粉调味，加盖焖5分钟让豆腐入味。|加豌豆荚，枸杞煮到沸腾。出锅前滴一些香油增添香气。", "", "Carol 自在生活", "咸鲜", 1, ["南瓜1/3个", "板豆腐1块", "鲜香菇3朵", "豌豆荚", "枸杞1大匙", "姜片", "【调味料】", "盐", "白胡椒粉", "香油"], "烩"],
+["山药黑枣鸡汤", null, "", "煮", "鸡肉 山药", "", "仿土鸡入沸水焯2至3分钟去血水捞出。|山药去皮切块，黑枣及枸杞冲洗净。水2000克及姜片放入电饭锅内胆。|焯水好的仿土鸡，调料及黑枣下锅。|选择炖模式。炖时间到，表面过多的鸡油捞出去除。|山药及枸杞下锅。炖10至20分钟。", "", "Carol 自在生活", "咸鲜", 2, ["仿土鸡半只切块", "山药1/2条", "姜4-5片", "黑枣100克", "枸杞1大匙", "水2000克", "【调味料】", "盐1.5大匙", "米酒50克"], "煮"],
+["咸鱼鸡粒炒饭", null, "", "炒", "鱼 鸡胸 鸡蛋 生菜 鸡肉 米饭", "", "咸鱼加少许米酒和糖蒸软，挑去鱼刺，拆成小块。|鸡胸切小丁，用酱油、米酒、胡椒、淀粉和蛋清腌30分钟。生菜切丝。|小火炸香咸鱼，盛出。另炒熟鸡丁和蛋液，划散盛出。|米饭下锅炒散，加入咸鱼、鸡丁、鸡蛋和葱花，按咸淡调味。|最后放生菜丝，翻炒均匀热透即出锅。", "", "Carol 自在生活", "咸鲜", 3, ["咸鱼", "鸡胸肉", "鸡蛋", "葱", "生菜", "米饭", "酱油", "米酒", "白胡椒", "淀粉", "蛋清", "盐", "糖", "油"], "炒"],
+["雪菜鸡丝炒百叶豆腐", null, "", "炒", "鸡丝 雪菜 豆腐 鸡胸 玉米", "", "雪菜浸水20分钟。冲洗净，楂干水分。切粒。鸡肉用腌料腌约20分钟。|热锅，加少许油，加雪菜和少许糖，炒至闻到雪菜香味。|用原锅，加油，爆香蒜蓉，炒熟鸡肉，至转白色。|加百页豆腐。加鸡汤煮片刻。加雪菜，炒匀。装盘洒下红辣椒。", "", "简易食谱", "咸鲜", 0, ["雪菜150克", "鸡胸肉200克", "百页豆腐80克", "蒜蓉2茶匙", "红辣椒1只", "糖1/2茶匙", "鸡汤5茶匙", "【腌料】", "生抽2茶匙", "绍兴酒1茶匙", "糖1茶匙", "玉米淀粉1茶匙", "胡椒粉", "香油"], "炒"],
+["咸蛋炒四季豆", null, "", "炒", "咸蛋 四季豆", "", "四季豆洗净，摘去头尾及侧面粗丝。|四季豆切约4至5厘米段状，红辣椒去仔切末，蒜切末，咸蛋切末。|烧开水，下水开后放入四季豆煮3至4分钟捞出沥干。|锅中倒2大匙油，油热下红辣椒末及蒜末爆香。咸蛋末加入炒香。加米酒拌匀。|烫熟的四季豆及其余调料下锅炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["咸蛋1颗", "四季豆300克", "红辣椒1/3支", "蒜3-4瓣", "【调味料】", "米酒1大匙", "糖1/3茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["桂竹笋鸡翅汤", null, "", "煮", "竹笋 鸡翅", "", "鸡翅入沸水焯水3至4分钟去除血水捞出。桂竹笋切段。|水1500毫升煮开，鸡翅及桂竹笋下锅。|姜片及葱下锅。加调料煮开。加盖中小火焖30分钟至鸡翅软。", "", "Carol 自在生活", "咸鲜", 2, ["鸡翅400克", "桂竹笋500克", "姜3-4片", "葱2支", "水1500毫升", "【调味料】", "米酒1大匙", "盐1/2茶匙"], "煮"],
+["香菇鲜肉糯米烧卖", null, "", "烧", "鲜肉 香菇 糯米 洋葱 萝卜 绞肉", "", "长糯米冷藏浸泡一夜。泡好的长糯米沥干。|放入蒸笼中，大火蒸20分钟至熟。干香菇泡水15至20分钟变软，切小丁。|蒜切末、洋葱切末、胡萝卜切小丁。锅中倒1.5大匙油，油热下蒜末及洋葱末炒香。|加香菇及胡萝卜，中小火翻炒1至2分钟。加肉末中翻炒3至4分钟至熟。加调料拌匀，小火焖2至3分钟。|蒸熟的糯米饭下锅，中火翻炒3至4分钟至均匀。馅料放在馄饨皮中央，馄饨皮边缘抹一点水。|用虎口将边缘收起捏一下成花状。间隔整齐排放在蒸笼中。大火蒸12分钟。", "", "Carol 自在生活", "咸鲜", 3, ["长糯米150克", "干香菇2-3朵", "蒜2-3瓣", "洋葱1/4个", "胡萝卜50克", "猪肉末150克", "【调味料】", "米酒1大匙", "酱油1.5大匙", "盐1/3茶匙", "糖1/4茶匙", "水3大匙"], "烧"],
+["泡菜豆腐粉丝猪肉煲", null, "", "煲", "猪肉 粉丝 泡菜 豆腐 洋葱 肉片", "", "预备汁料:把白味噌放入水中，彻底拌匀。|拌入生抽和味醂。中火热锅，爆香洋葱和蒜蓉。加泡菜炒匀。|加汁料，加豆腐，和猪肉片。加盖煮开至猪肉熟透，约2至3分钟。|由于火锅猪肉片，切得很薄，所以很快煮熟的。加粉丝，滚后，洒下葱段。", "", "简易食谱", "香辣", 0, ["蒜1粒", "洋葱1/2个", "豆腐2块140克", "火锅猪肉片95克", "粉丝45克", "葱1条", "【汁料】", "水1量杯", "白味噌1汤匙", "生抽2茶匙", "味醂2茶匙"], "煲"],
+["茄子洋葱炖煮", null, "", "炖", "洋葱 茄子", "", "茄子切长段，斜划浅刀但不切断，洋葱对半切开。|锅中加水、酱油、米酒、味醂、柴鱼粉和少许盐，拌匀。|放茄子和洋葱，烧开转小火炖20分钟。|盛入浅盒，及时冷藏浸泡入味后再吃。", "", "Carol 自在生活", "咸鲜", 1, ["茄子", "洋葱", "酱油", "米酒", "味醂", "柴鱼粉", "盐"], "炖"],
+["牛蒡排骨蛤蜊汤", null, "", "煮", "排骨 蛤蜊 猪排", "", "牛蒡连皮洗净，切段。蛤蜊放入加一点盐的水中静置30分钟吐砂。|排骨入沸水焯3至4分钟去除血水捞出。|水2000克、葱及姜片放入电饭锅内胆。加焯水好的排骨、牛蒡段及调料。|选择炖模式。蛤蜊捞出放入电饭锅内胆。择炖模式至蛤蜊壳打开。", "", "Carol 自在生活", "咸鲜", 2, ["牛蒡1/2支", "猪排骨300克", "蛤蜊200克", "姜3-4片", "葱2支", "水2000毫升", "【调味料】", "米酒2大匙", "盐1.5茶匙"], "煮"],
+["牛肉玉米粥", null, "", "", "玉米 牛腩", "", "牛腩肉切约2至3厘米段状。姜片切细丝，葱切末。米洗净沥干。|材料下锅。水及调料加入拌匀煮开。|调整至小火熬煮约1至1.5个小时至材料完全软烂。食用前可以撒上些许葱花。", "", "Carol 自在生活", "咸鲜", 3, ["牛腩肉500克", "玉米粒罐头300克", "姜4-5片", "米250克", "水2300毫升", "葱", "【调味料】", "米酒2大匙", "盐1大匙", "白胡椒粉1/4茶匙"], ""],
+["黄瓜炒鸡肉片", null, "", "炒", "鸡肉 黄瓜 肉片 鸡胸", "", "鸡胸肉切片。加酱油、米酒、蛋白拌匀，腌15至20分钟入味。|黄瓜切片，蒜切片。锅中倒2大匙油，油热下腌好的鸡胸肉片。|中大火翻炒2至3分钟至7至8分熟捞出。蒜片及姜片下锅爆香。|加黄瓜片及盐、糖、白胡椒粉翻炒2至3分钟。|加鸡片，中大火翻炒1分钟至鸡肉全熟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉1块", "黄瓜1条", "蒜2-3瓣", "姜2片", "【调味料】", "酱油2茶匙", "米酒2茶匙", "蛋白1大匙", "盐1/3茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["豆腐鸡蛋丸子", null, "", "", "鸡蛋 豆腐", "", "姜切末。板豆腐用手抓碎。加姜末、鸡蛋及调料。拌匀。|抓取在手心中滚成球状。锅中倒入液体植物油，中小火加热。|待油热，豆腐丸子放入油锅中。炸至整体金黄即可捞出。", "", "Carol 自在生活", "咸鲜", 1, ["姜2-3片", "板豆腐350克", "鸡蛋1个", "【调味料】", "盐1/2茶匙", "白胡椒粉1/4茶匙"], ""],
+["韩式蛤蜊海带汤", null, "", "煮", "蛤蜊 海带", "", "蛤蜊放入加少许盐的水中，静置1小时吐砂。|干海带芽放入冷水中泡10分钟至完全膨胀。|捞出挤干多余水分。蒜切末。锅中倒香油，油温热放入蒜末炒香。|加海带芽，中火翻炒1至2分钟。加调料及水拌匀煮开。|加蛤蜊，煮至蚌壳打开。", "", "Carol 自在生活", "咸鲜", 2, ["蛤蜊150克", "干燥海带芽10克", "蒜2-3瓣", "水800毫升", "【调味料】", "香油2茶匙", "盐1/3茶匙", "酱油1茶匙"], "煮"],
+["番茄芹菜瘦肉粥", null, "", "", "瘦肉 芹菜 番茄 肉丝 糙米", "", "糙米洗净沥干，加800毫升水泡2至3小时。|加姜片焖煮1小时至软烂。猪肉丝加上米酒、盐、淀粉拌匀。|芹菜洗净摘去叶子及根部，切小段。番茄洗净切小丁。|煮好的糙米粥中加入米酒、盐、白胡椒粉中的盐及番茄丁拌匀。|焖煮15分钟至番茄软。加猪肉丝、芹菜、余下米酒、盐、白胡椒粉拌匀。|中小火焖煮3至5分钟至肉熟。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝100克", "芹菜2支", "番茄2个", "糙米1杯", "姜2-3片", "水1000毫升c", "【调味料】", "米酒1/2大匙", "盐1/4茶匙", "淀粉1/4茶匙", "米酒1茶匙", "盐3/4茶匙", "白胡椒粉1/8茶匙"], ""],
+["焗酿鸡肉番茄", null, "", "酿", "鸡肉 番茄 洋葱 肉末", "", "番茄顶部切出小部分，用来做盖子。用小刀及小匙把番茄里面的肉和汁掏出来。|番茄倒转置厨房纸上面，沥干番茄里面的水分。热锅，中火爆香洋葱，炒至变软透明。下蒜蓉和黄姜粉爆香，炒匀。|拨至锅边，中央再加少许油，加鸡肉，炒至鸡肉转色及熟透。加盐和胡椒粉调味。转至一碗中稍晾凉。|拌入果仁碎及干果碎。预热烤箱至180℃/350F。用匙羹把鸡肉混合物酿入番茄里面。|放上番茄顶部作盖子。置一焗盘中。挖出的番茄肉和汁倒回焗盘中。|在番茄表面扫上少些油。洒少些盐和胡椒粉调味。加已预热的烤箱中，焗约20至25分钟。", "", "简易食谱", "咸鲜", 0, ["番茄4个580克", "洋葱1/2个", "蒜蓉1茶匙", "黄姜粉1/2茶匙", "鸡肉末140克", "盐1/4茶匙", "胡椒粉", "果仁碎及干果碎30克"], "酿"],
+["苦瓜甘烧油豆腐", null, "", "烧", "苦瓜 豆腐", "", "苦瓜洗净剖半去籽。斜切条状。油豆腐切条状。|锅里放1大匙油，油热下苦瓜炒3至4分钟。|下油豆腐炒匀。加水及调料煮开。加盖中小火焖15至20分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["苦瓜一条", "油豆腐3块", "水250克", "【调味料】", "酱油1大匙", "味醂1大匙", "糖1/2大匙"], "烧"],
+["南瓜牛奶浓汤", null, "", "煮", "南瓜 牛奶", "", "南瓜连皮刷洗净，去仔取350克切块。|南瓜加水300克煮开，转小火再煮12至15分钟至叉子轻易叉入的程度。|晾凉，软烂的南瓜及汤汁用料理机打成细致的泥状，倒回锅中。|牛奶、动物性淡奶油及调料加入拌匀。|一边搅拌一边中小火加热煮开。|盛装碗中，可以在表面滴上动物性淡奶油，用竹签划出心形装饰。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜350克", "水300克", "牛奶200毫升", "动物性淡奶油50毫升", "【调味料】", "盐1/2茶匙", "黑胡椒1/8茶匙"], "煮"],
+["芝麻红豆馒头", null, "", "", "红豆 芝麻 面粉", "", "300克面粉拌入奶粉、酵母、芝麻粉、熟芝麻和少量糖盐，加190克牛奶揉匀。|面团揉光滑，擀开，铺蜜红豆后卷成条，切成小段。|垫纸放进蒸笼，留出空隙，醒发40至45分钟至饱满。|中大火蒸12至15分钟，关火等几分钟再慢慢揭盖。", "", "Carol 自在生活", "清甜", 3, ["面粉", "糖", "奶粉", "盐", "熟黑芝麻", "黑芝麻粉", "干酵母", "牛奶", "蜜红豆"], ""],
+["韭菜花炒肉丝", null, "", "炒", "韭菜 肉丝", "", "红辣椒切段，蒜切片。|韭菜花洗净，尾端较老的部位折掉，切4至5厘米段状。|猪肉丝加上酱油、米酒、淀粉拌匀腌20分钟。|锅中倒约1大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|下蒜片及红辣椒炒香。加韭菜花翻炒1分钟。|加盐、酱油、糖拌匀。加肉片大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["韭菜花150克", "猪肉丝120克", "蒜3-4瓣", "红辣椒1支", "【调味料】", "酱油2茶匙", "米酒1大匙", "淀粉1茶匙", "盐1/4茶匙", "酱油1茶匙", "糖1/2茶匙"], "炒"],
+["韭菜花炒皮蛋", null, "", "炒", "韭菜 皮蛋", "", "韭菜花洗净，尾端较老的部位折掉，切0.5厘米段状。|红辣椒切段，蒜切片。皮蛋切碎。|锅中倒约1大匙油，油热下红辣椒、蒜及豆豉炒香。|加皮蛋碎中火翻炒2至3分钟。|加韭菜花中火翻炒1至2分钟。加调料中大火快炒1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["韭菜花150克", "皮蛋2个", "红辣椒1支", "蒜2-3瓣", "豆豉1大匙", "【调味料】", "盐1/4茶匙", "酱油1/2茶匙"], "炒"],
+["土豆牛奶浓汤", null, "", "煮", "土豆 牛奶", "", "土豆去皮切块。洋葱去皮切碎。|土豆及洋葱下锅，加水，加盖中小火煮20分钟至土豆软。|加牛奶、动物性淡奶油及调料拌匀。|加盖，中小火煮开。吃之前表面洒些干欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["土豆2个", "洋葱1个", "水500毫升", "牛奶250毫升", "动物性淡奶油50毫升", "【调味料】", "盐1/2茶匙", "黑胡椒1/8茶匙", "干燥欧芹"], "煮"],
+["山药白果鸡肉粥", null, "", "", "鸡肉 山药 鸡腿 红枣 糯米", "", "山药去皮切丁，鸡腿肉切小块。大米和糯米按2比1混合淘净。|300克米加约2.2升水，放鸡肉、山药、熟白果、红枣和姜。|加米酒和少量盐，拌匀后用电饭锅煮粥约1至1.5小时，煮到米粒开花、鸡肉熟透。", "", "Carol 自在生活", "咸鲜", 3, ["山药", "去骨鸡腿肉", "熟白果", "红枣", "大米", "糯米", "姜", "米酒", "盐"], ""],
+["豆腐蒸鱼肉", null, "", "蒸", "豆腐 鱼 玉米", "", "白鱼肉用食物搞拌器搞烂。加玉米淀粉，少许盐和胡椒粉拌匀。|豆腐加入鱼肉中，加油拌匀。|下锅，中大火隔水蒸15分钟。洒少许葱或香菜在上面。", "", "简易食谱", "咸鲜", 0, ["豆腐165克", "白鱼肉160克", "玉米淀粉1/2茶匙", "盐", "胡椒粉", "菜油1茶匙", "生抽"], "蒸"],
+["蒸玉米豆腐蓉蘑菇杯", null, "", "蒸", "玉米 豆腐 蘑菇", "", "蘑菇去蒂，豆腐压出水分，虾仁剁碎。|豆腐压成泥，混入虾肉、玉米、盐和少量淀粉，搅匀。|菇帽内侧薄拍淀粉，填入豆腐馅，开口朝上摆盘。|水开后上锅蒸约10分钟，确认虾肉熟透、馅心凝固再取出。", "家常改编版 · 原文未附完整步骤", "简易食谱", "咸鲜", 1, ["大蘑菇", "豆腐", "玉米粒", "虾仁", "盐", "淀粉"], "蒸"],
+["牛蒡香菇鸡翅汤", null, "", "煮", "鸡翅 香菇", "", "干香菇泡水10分钟变软。牛蒡连皮洗净，切片。|鸡翅入沸水焯3至4分钟捞出。水2000克及姜片放入电饭锅内胆。|加焯水好的鸡翅、牛蒡片、变软的香菇及调料。选择炖模式。", "", "Carol 自在生活", "咸鲜", 2, ["干香菇8-10朵", "牛蒡1支", "鸡翅500克", "姜3-4片", "水2000毫升", "【调味料】", "米酒2大匙", "盐1.5茶匙"], "煮"],
+["绿豆芽鸡蛋煎饼", null, "", "煎", "鸡蛋 豆芽 面粉", "", "绿豆芽冲洗净，沥干。葱切小段。|低筋面粉加入调料、鸡蛋及水搅匀。加绿豆芽及葱拌匀。|平底锅倒3至4大匙油。油热下绿豆芽面糊到入，摊平成圆片状。|中火煎至底部金黄翻面，两面都煎至黄。", "", "Carol 自在生活", "咸鲜", 3, ["绿豆芽200克", "葱3-4支", "低筋面粉100克", "鸡蛋1个", "水60克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["炸土豆鱼饼", null, "", "炸", "土豆 鱼 鸡蛋 面粉", "", "土豆去皮切块。|加足量的水中煮15分钟至软。捞出沥干多余的水分。|鳕鱼切块，放入热水中煮熟捞出。用叉子压碎。蒜泥及调料加入土豆泥中拌匀。|鸡蛋及面粉加入拌匀。鳕鱼肉及干欧芹加入拌匀。|用汤匙舀一匙放入热油中炸至金黄即可捞出。食用前可以搭配沾酱同食。", "", "Carol 自在生活", "咸鲜", 0, ["土豆1个", "鳕鱼200克", "蒜2-3瓣", "鸡蛋2个", "面粉50克", "干燥欧芹1大匙", "炸油200克", "【调味料】", "盐1/2茶匙", "黑胡椒粉1/4茶匙", "【沾酱】", "蛋黄酱2大匙", "优格1大匙", "干燥欧芹1大匙"], "炸"],
+["凉拌海蜇", null, "", "凉拌", "萝卜 芝麻", "", "海蜇冲水多次。浸水半小时，以去除腌海蜇的咸味。|捞出，切丝。烧一锅热水，加姜片及葱段。加海蜇丝，拖水2至3分钟。捞出沥干。|加冰水中，浸20分钟，或直至海蜇冷冻，发大及爽身。|捞出沥干，用厨房纸吸干水分。下调料，海蜇拌匀。|加西芹及胡萝卜，撒上芝麻。|或用保鲜膜盖好，放入冰箱中冷藏1小时，更加冷透心。食用前，才撒上芝麻。", "", "简易食谱", "清淡", 0, ["海蜇375克", "西芹1/4条", "胡萝卜1/4条", "青瓜几片", "白芝麻1/2汤匙", "冰冻开水1公升", "【调味料】", "糖1/2茶匙", "盐1/8茶匙", "鸡粉1/2茶匙", "醋1茶匙", "香油1茶匙"], "凉拌"],
+["鸡脚竹笋汤", null, "", "煮", "鸡脚 竹笋", "", "鸡脚剁成2段，用沸水汆烫3至5分钟去除血水捞出。熟竹笋切片，姜切片。|焖烧锅内锅倒入水1300毫升煮开。姜片，鸡脚，熟竹笋及调料下锅。|移至瓦斯炉上加热至沸腾。盖好内盖，小火炖20分钟后关火。|焖烧锅内锅移至焖烧锅中。盖好焖烧锅外盖焖2小时至鸡脚软烂。", "", "Carol 自在生活", "咸鲜", 2, ["鸡脚500克", "熟竹笋300克", "姜3-4片", "水1300毫升", "【调味料】", "盐1.5茶匙", "绍兴酒1大匙"], "煮"],
+["日式炒面", null, "", "炒", "鸡肉 猪肉 肉片 洋葱 萝卜 西兰花 香菇 紫菜 面条", "", "日式炒面用热水煮1分钟，至变软。用筷子，小心地分开面条。捞出沥干。|西兰花用沸水煮1分钟。随即捞出，冲凉水。沥干。|汁料材料拌匀。中大火，热锅。加鸡肉，炒至转白色。|加洋葱，胡萝卜，炒至开始变软。加西兰花和椰菜。材料拨至锅边。锅中央加少许油，爆香姜蓉和蒜蓉。|加鲜菇，炒匀。加面条，加汁料，炒匀。下葱段。洒少许胡椒粉调味。|上面加少许红姜丝，洒下酌量紫菜粉装饰。", "", "简易食谱", "咸鲜", 3, ["日式炒面2包300克", "鸡肉200克", "洋葱1/2个", "胡萝卜1条", "西兰花1/2个", "椰菜叶4至5块", "姜蓉1茶匙", "蒜1粒", "鲜香菇3至4只", "葱1至2条", "胡椒粉", "日本红姜丝", "紫菜粉", "【汁料】", "糖3茶匙", "生抽3茶匙", "番茄汁4茶匙", "蚝油2茶匙", "喼汁3.5汤匙", "水3茶匙"], "炒"],
+["丝瓜木耳炒牛肉", null, "", "炒", "木耳 丝瓜 牛肉 萝卜 玉米", "", "丝瓜的硬边切去，略去皮，但要留下少许。|否则，煮起来会很容易烂。斜切粗块。牛肉切薄片，用腌料拌匀，约15分钟。|已泡软的木耳和木耳，切去底端小梗。洗净。大块的切小一点。放入沸水中，煮3分钟，捞出。|热锅，中大火，牛肉炒至八成熟，盛出。|加少许油在锅中，下姜片爆香。加丝瓜和胡萝卜，洒下酌量的盐，翻炒片刻。|加木耳和木耳，加鸡汤，煮至丝瓜熟和变软，汤水减大半。倒回牛肉，勾芡。", "", "简易食谱", "咸鲜", 0, ["丝瓜1条400克", "牛肉110克", "木耳10至12只", "木耳6至8只", "胡萝卜1/2条", "鸡汤70毫升", "姜片3片", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "水2茶匙", "香油", "勾芡", "糖1茶匙", "蚝油1汤匙", "水2汤匙", "胡椒粉"], "炒"],
+["素烧笋丝面轮海带", null, "", "烧", "笋 海带", "", "笋丝及干面轮冷藏浸泡一夜。面轮的水挤干，切条。笋干切约4至5厘米段状。|加煮开的水中煮3至5分钟捞出再换水重复煮一次去除酸味。|锅中倒1大匙油，油热下笋丝翻炒2至3分钟。|面轮及海带结放入拌匀。调料及水倒入拌匀煮开。|加盖调整为小火焖30至35分钟至汤汁收干。此料理热吃冷吃皆宜。", "", "Carol 自在生活", "咸鲜", 1, ["笋丝200克", "干燥面轮100克", "海带结200克", "水300克", "【调味料】", "酱油5大匙", "糖4大匙"], "烧"],
+["香菇蒜头鸡汤", null, "", "煮", "鸡肉 香菇 鸡腿", "", "干香菇冲洗净，泡冷水15至20分钟变软。|鸡腿肉用沸水焯水3至5分钟去除血水捞出。|焖烧锅内锅倒入水1300毫升煮开。鸡腿，香菇，姜片，蒜及调料下锅。|移至瓦斯炉上加热至沸腾。盖好内盖，小火炖20分钟后关火。|焖烧锅内锅移至焖烧锅中。盖好焖烧锅外盖焖40至50分钟至鸡腿软熟。", "", "Carol 自在生活", "咸鲜", 2, ["鸡腿肉500克", "干香菇8-10朵", "蒜10-12瓣", "姜2-3片", "水1300克", "【调味料】", "米酒2大匙", "盐1.5茶匙"], "煮"],
+["家常鸡蛋炒河粉", null, "", "炒", "鸡蛋 河粉 韭菜 萝卜 洋葱", "", "韭菜洗净沥干切段、胡萝卜去皮切丝、洋葱切丝。|鸡蛋加1/8茶匙盐打散。锅中倒2大匙油，油热下鸡蛋液。|中火煎至定型就翻面，煎熟就将鸡蛋切小块。|锅中再倒2大匙油，油热下胡萝卜丝及洋葱丝。中小火翻炒3至4分钟至软，加盐炒匀。|加炒好的鸡蛋炒匀。加河粉及水翻炒2至3分钟。|加余下调料中大火炒匀。加韭菜大火翻炒15至20秒。", "", "Carol 自在生活", "咸鲜", 3, ["新鲜河粉250克", "韭菜1把", "胡萝卜50克", "洋葱1/6个", "鸡蛋2个", "水50克", "【调味料】", "盐1/4茶匙", "酱油1/2大匙", "蚝油1/2大匙", "白胡椒粉"], "炒"],
+["苦瓜焖排骨", null, "", "焖", "排骨 苦瓜 玉米", "", "排骨用腌料拌匀，腌约20分钟。苦瓜洗净，抹干水分。直向切半，用匙羹刮去囊和籽。|切5厘米/2吋粗块。中大火热锅，苦瓜两面煎香。盛出待用。|在原锅中，加少许油，排骨两面煎至微黄色。|拨至锅边，中央加油，爆香蒜蓉，姜蓉，豆豉酱和磨豉酱。炒匀。|苦瓜回锅，加水分，加片糖，加盖煮约12至15分钟，或直至排骨软烂。|加汁料。", "", "简易食谱", "咸鲜", 0, ["苦瓜1个330克", "排骨270克", "蒜2粒", "姜蓉1茶匙", "豆豉酱1茶匙", "磨豉酱1茶匙", "水1/2量杯", "片糖20克", "【腌料】", "生抽2茶匙", "绍兴酒1茶匙", "糖1/2茶匙", "蚝油2茶匙", "玉米淀粉1茶匙", "盐1/8茶匙", "胡椒粉", "【汁料】", "生抽1茶匙", "玉米淀粉1茶匙", "水2汤匙", "香油"], "焖"],
+["豆干香菜木耳小炒", null, "", "炒", "香菜 木耳 豆干 豆腐", "", "豆腐干横剖成3至4片，切细条。木耳切丝，香菜切段，红辣椒切片。|锅中倒1大匙油，中火将油温热，下红辣椒炒香。|加黑木耳丝中火翻炒2分钟。加豆腐干拌匀。|加水及调料大火翻炒3至4分钟至水收干。加香菜大火快炒30秒。", "", "Carol 自在生活", "咸鲜", 1, ["豆腐干300克", "香菜50克", "黑木耳100克", "红辣椒1支", "水2大匙", "【调味料】", "盐1/2茶匙", "酱油膏1大匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["紫薯牛奶浓汤", null, "", "煮", "紫薯 牛奶 面粉", "", "紫薯去皮切块大火蒸10分钟至软烂。|紫薯泥+牛奶+动物性淡奶油+冷水放入料理机中搅打成细致的泥状。|奶油下锅小火加热至融化。面粉下锅，用打蛋器拌匀。|紫薯牛奶分次加入，牛奶加完。调料下锅，中小火煮开。|盛入碗中可以淋洒些许动物性淡奶油。", "", "Carol 自在生活", "清甜", 2, ["紫薯泥200克", "无盐奶油15克", "低筋面粉15克", "牛奶200毫升", "动物性淡奶油50毫升", "水300毫升", "【调味料】", "盐1/2大匙", "黑胡椒1/4茶匙"], "煮"],
+["丝瓜鸡蛋粉丝饺子", null, "", "", "粉丝 鸡蛋 丝瓜 饺子皮 红薯 面粉", "", "红薯叶加水打汁。面粉分两份，分别用蔬菜汁和清水和面，醒30分钟。|粉丝泡软剪碎，丝瓜去皮切丁，鸡蛋炒成碎块放凉。|馅料拌入香油、白胡椒，包前加盐。|两色面团合在一起搓条切剂，擀成饺子皮，包馅捏紧。|沸水下锅，轻推防粘，煮开后添半杯凉水，再煮至皮馅熟透。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "红薯叶", "鸡蛋", "丝瓜", "粉丝", "盐", "白胡椒", "香油"], ""],
+["酱炒黄瓜鸡丁", null, "", "炒", "鸡丁 黄瓜 鸡腿", "", "鸡腿肉切丁，加酱油、米酒、白胡椒粉、淀粉拌匀腌15至20分钟入味。|黄瓜切丁。葱白切葱花，蒜切片。|锅中倒3大匙油，油热下腌好的鸡肉，中大火翻炒2至3分钟至变色。|加葱白及蒜片翻炒1分钟。加黄瓜丁及1大匙水翻炒2至3分钟。|加甜面酱、酱油翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿肉300克", "黄瓜1条", "葱白2小段", "蒜3-4瓣", "【调味料】", "酱油1大匙", "米酒1大匙", "白胡椒粉", "淀粉1/2茶匙", "甜面酱1.5大匙", "酱油1茶匙"], "炒"],
+["红枣蒸南瓜", null, "", "蒸", "南瓜 红枣", "", "南瓜连皮刷洗净，切大块。红枣及枸杞冲洗净。|南瓜，红枣，枸杞及姜入盆中，撒上水1大匙。|放入电锅中，外锅1杯水蒸30分钟至南瓜熟软。|南瓜蒸出来产生的水下锅。加盐拌匀煮开。|用淀粉水勾芡煮开。汤汁淋在蒸好的南瓜上。", "", "Carol 自在生活", "咸鲜", 1, ["南瓜500克", "红枣10-12粒", "枸杞1茶匙", "姜2-3片", "水1大匙", "【调味料】", "水100克", "盐1/4茶匙", "淀粉1茶匙", "冷开水1茶匙"], "蒸"],
+["姜黄菌菇鸡汤", null, "", "煮", "鸡肉 鸡腿 香菇 木耳", "", "鸡腿块入沸水焯2至3分钟至变色捞出。新鲜香菇对切，新鲜木耳切块。|锅中放入水、焯水过的鸡腿及葱。加姜黄粉及调料煮开。|盖锅小火炖40分钟，至鸡腿软。", "", "Carol 自在生活", "咸鲜", 2, ["鸡腿3支", "新鲜香菇5-6朵", "新鲜木耳100克", "葱1支", "姜黄粉1/2茶匙", "水1300克", "【调味料】", "盐1茶匙", "米酒1大匙"], "煮"],
+["香菇鸡肉焖饭", null, "", "焖", "鸡肉 香菇 洋葱 甜椒 米饭", "", "鸡块加入酱油、米酒拌匀腌20分钟。干香菇泡水15至20分钟变软，切条。|洋葱切小丁、红甜椒切小丁、姜切片。白米洗净沥干。|锅中倒2大匙油，油热下姜片、红甜椒、洋葱及香菇，中火翻炒1至2分钟。|加鸡块，中大火翻炒2至3分钟至鸡皮微煎至金黄。|加白米，中火翻炒1至2分钟。加水及酱油、米酒、盐、白胡椒粉拌匀煮开。|加电饭锅内胆。选择标准煮饭模式。时间到再焖30分钟。出锅前撒上些许葱装饰。", "", "Carol 自在生活", "咸鲜", 3, ["半只鸡切块", "干香菇3-4朵", "洋葱1/4个", "红甜椒1/2个", "姜一块", "白米2杯", "水450克", "【调味料】", "酱油2大匙", "米酒2大匙", "酱油1大匙", "米酒1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙"], "焖"],
+["香辣肉松粉丝生菜包", null, "", "", "粉丝 生菜 猪肉 玉米", "", "碎猪肉用腌料腌约15分钟。用水泡软粉丝，沥干。|热锅，中火爆香姜蓉，蒜蓉和磨豉酱。加碎猪肉，炒匀，直至熟透，约5分钟。|边炒，边分散猪肉，以免猪肉黏在一起。下西芹，马蒂和小玉米，继续炒多2至3分钟。|自己调较煮的时间长短。不要煮过头。熄炉火。拌入粉丝，葱花和香菜。洒下青柠汁，鱼露和香油调味，拌匀。|修剪好的生菜叶铺在碟上。用匙羹把炒好的碎猪肉和粉丝馅料平均分在生菜中。|用红辣椒装饰。食时，可淋上辣椒酱。", "", "简易食谱", "香辣", 0, ["粉丝75克", "碎猪肉375克", "蒜2粒", "姜蓉1汤匙", "磨豉酱1汤匙", "西芹1条", "马蒂70克", "小玉米35克", "葱2条", "香菜", "鱼露2汤匙", "青柠1又1/2汤匙", "香油", "生菜1个", "红辣椒1只", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "盐1/4茶匙", "玉米淀粉2茶匙", "水1汤匙", "胡椒粉"], ""],
+["凉拌洋葱黑木耳", null, "", "凉拌", "木耳 洋葱 苹果", "", "洋葱去皮切细丝，泡在冷开水中，冷藏1小时。辣椒切小段。|干黑木耳洗净，加500毫升水泡30分钟至膨胀。|加煮开的水中烹煮10分钟捞出沥干，冷却。|洋葱丝捞出沥干，与黑木耳及红辣椒放入大碗中。|加调料拌匀。放冰箱密封冷藏1天入味。", "", "Carol 自在生活", "清淡", 1, ["洋葱1/2个", "干燥黑木耳20克", "辣椒1支", "【调味料】", "酱油2大匙", "苹果醋1大匙", "糖1/2大匙", "香油1大匙"], "凉拌"],
+["韩式土豆丸子汤", null, "", "煮", "土豆 萝卜 西葫芦 海带", "", "土豆去皮切块，加食物料理机中。加水200克打成泥状。加豆浆袋中将水挤出，土豆泥取出。|挤出的土豆水静置15分钟沉淀，上方的水倒掉，保留底部白色土豆淀粉。|土豆淀粉、淀粉及盐加入土豆泥中拌匀成团。胡萝卜及西葫芦切丝。土豆团捏小块搓圆。|姜片、鱼干、海带放入600克水中，煮开再小火煮5至6分钟。|鱼干及海带捞出舍弃。土豆丸子放入高汤中煮至浮起。|加蔬菜丝、盐及鱼露煮开。出锅前撒上葱花及红辣椒，淋上香油。", "", "Carol 自在生活", "咸鲜", 2, ["土豆丸子", "土豆2-3个", "水200克", "淀粉40-50克", "盐1/3茶匙", "蔬菜汤", "胡萝卜1/4个", "西葫芦1/2个", "姜2-3片", "鱼干4-5个", "海带芽1小把", "水800克", "【调味料】", "盐1/4茶匙", "鱼露1/2大匙", "香油1茶匙"], "煮"],
+["桂花南瓜包子", null, "", "", "南瓜 面粉", "", "南瓜蒸熟压泥，小火炒干多余水分，拌入糖桂花，晾凉。|150克面粉加50克老面、酵母、糖、油和盐，分次加入90克牛奶，揉匀后盖好发约2小时。|排气分成8份，擀成中间厚的圆片，包馅收口，放进蒸笼再醒至饱满。|中火蒸约12分钟，关火稍焖再揭盖。", "", "Carol 自在生活", "清甜", 3, ["南瓜", "糖桂花", "老面", "面粉", "干酵母", "牛奶", "糖", "油", "盐"], ""],
+["冬瓜烩虾仁", null, "", "烩", "虾仁 冬瓜", "", "虾仁加入腌虾仁调料拌匀腌20分钟。冬瓜去皮去籽，切块。姜切丝。|锅中放1大匙油，油热下姜中火炒香。加冬瓜翻炒1至2分钟。加水及调料拌匀。|加盖中小火焖20分钟至冬瓜软。|腌好的虾仁下锅，中大火翻炒至虾仁熟。用淀粉水勾芡。", "", "Carol 自在生活", "咸鲜", 0, ["虾仁150克", "冬瓜600克", "姜3-4片", "水150-200克", "盐1/4茶匙", "米酒1茶匙", "淀粉1/2茶匙", "【调味料】", "盐1/2茶匙", "米酒1大匙", "酱油1茶匙", "糖1/4茶匙", "淀粉水1茶匙"], "烩"],
+["咸蛋蒜茸炒杏鲍菇", null, "", "炒", "咸蛋 杏鲍菇", "", "杏鲍菇洗净切滚刀块。咸蛋切半，取全部蛋黄及1/2个蛋白切末。蒜切末。|锅中烧油，杏鲍菇下锅，小火煎到金黄盛出。|利用原锅余下油将咸蛋末及蒜末炒香。煎好的杏鲍菇加入与咸蛋蒜末拌匀。|少许白胡椒粉、糖及干欧芹调味。", "", "Carol 自在生活", "咸鲜", 1, ["杏鲍菇3朵", "咸蛋1个", "蒜1瓣", "自制咸蛋", "【调味料】", "白胡椒粉1/8茶匙", "糖1/2茶匙", "干燥欧芹1/4茶匙"], "炒"],
+["无油豆浆土豆浓汤", null, "", "煮", "豆浆 土豆", "", "土豆去皮切块。加水300克煮12至15分钟至筷子能插透。|煮软的土豆及煮土豆余下水200克及无糖豆浆放入料理机中。|搅打2至3分钟至细泥再倒回锅中。|加调料拌匀。中小火加热至沸腾。盛装后可以撒上些许干欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["无糖豆浆250克", "土豆200克", "水300克", "干燥欧芹", "【调味料】", "盐1/3茶匙", "黑胡椒粉1/8茶匙"], "煮"],
+["豆角焖面", null, "", "焖", "豆角 肉丝 香菇 面条", "", "猪肉丝加入米酒、酱油、淀粉拌匀腌20分钟。|豆角洗净切段。新鲜香菇切片，蒜切片。|锅中倒约2大匙油，油热下蒜瓣炒香。加猪肉丝，中火翻炒3至4分钟至变色。|加豆角中火翻炒2至3分钟。加调料及水拌匀煮开。|加干面条煮开。加盖，中小火焖煮15至20分钟至面条软。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝80克", "豆角150克", "新鲜香菇4-5朵", "蒜3-4瓣", "水200-250毫升", "干燥面条100克", "【调味料】", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "盐1/3茶匙", "酱油1/2大匙", "糖1/4茶匙", "白胡椒粉1/4茶匙"], "焖"],
+["香煎鲷鱼片", null, "", "香煎", "鱼片 鲷", "", "蒜切片、姜切片。|蒜片、姜片及调料加入鲷鱼片中揉均匀。腌20分钟入味。|锅中倒2至3大匙油，油热下鱼片。|中小火煎3至4分钟翻面，煎3至4分钟至两面金黄。|盛盘可以撒上少许葱花及辣椒圈。", "", "Carol 自在生活", "咸鲜", 0, ["鲷鱼片300克", "蒜4-5瓣", "姜1小块", "【调味料】", "米酒1大匙", "酱油1大匙", "蚝油1大匙", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "香煎"],
+["香菇烧白萝卜", null, "", "烧", "白萝卜 香菇", "", "干香菇泡冷水10分钟变软，切小块。白萝卜去皮切块。|锅中倒2大匙油，油热下姜片爆香。加白萝卜，翻炒1至2分钟。|加香菇再翻炒1分钟。加水及调料，煮开。|加盖，中小火焖煮20至25分钟至萝卜软。", "", "Carol 自在生活", "咸鲜", 1, ["干香菇3-4朵", "姜2-3片", "白萝卜400克", "水250毫升", "【调味料】", "酱油1.5大匙", "糖2茶匙", "白胡椒粉1/8茶匙"], "烧"],
+["蒜头酒排骨汤", null, "", "煮", "排骨", "", "排骨入沸水焯2至3分钟去血水捞出。|姜片放入电饭锅内胆。焯水好的排骨，蒜酒及盐下锅。|选择炖模式至排骨软。", "", "Carol 自在生活", "咸鲜", 2, ["排骨600克", "蒜酒250克", "姜3-4片", "水1500毫升", "盐1.5茶匙"], "煮"],
+["泡菜饺子", null, "", "", "泡菜 肉末 饺子皮 玉米", "", "戴上胶手套，泡菜轻轻榨出一些水，切碎。|猪肉末加腌料和泡菜，用筷子顺着一个方向拌匀，至起胶。|逐少加泡菜汁和水，让猪肉末吸收水分，令馅料更软滑。|置冰箱中30分钟。一大匙馅料包入饺子皮中。包饺子的方法。|加少许油在平底易洁锅，中大火烧热。置饺子于锅中，不彼此重叠。煎至底部金黄。|加1/4量杯沸水，加盖，煮至水收干。淋少许香油。", "", "简易食谱", "香辣", 3, ["猪肉末390克", "饺子皮1包40块", "水2至3汤匙", "【腌料】", "生抽1.5汤匙", "糖2茶匙", "玉米淀粉3.5茶匙", "绍兴酒1茶匙", "香油", "胡椒粉"], ""],
+["蘑菇白汁焗鸡", null, "", "焗", "蘑菇 鸡腿 洋葱", "", "鸡肉切块，薄裹面粉、盐和胡椒，平底锅内煎至表面上色。|烤盘抹黄油，排入鸡肉，放入预热至200℃的烤箱，烤40至45分钟至熟透。|烤制期间炒软洋葱，加蘑菇和蒜炒香。|调小火加入酸奶油、淡奶油、盐和胡椒，搅至顺滑，不要煮沸。鸡块烤好后浇上白汁。", "", "简易食谱", "咸鲜", 0, ["鸡肉", "面粉", "盐", "黑胡椒", "黄油", "洋葱", "蘑菇", "蒜", "酸奶油", "淡奶油", "油"], "焗"],
+["黄瓜炒豆皮", null, "", "炒", "黄瓜 豆皮 香菇", "", "豆皮用少许油煎至两面金黄，切方块状。|黄瓜洗净，切滚刀块。锅中倒约1/2大匙油，下姜片炒香。|黄瓜下锅，加清水炒3分钟。调料下锅，炒匀。加豆皮再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["黄瓜300克", "豆皮100克", "姜2片", "【调味料】", "酱油1大匙", "香菇酱油膏1茶匙", "清水2大匙", "糖1/4茶匙"], "炒"],
+["韩式泡菜火锅", null, "", "煮", "泡菜 番茄 白菜 豆腐 玉米 金针菇 肉片", "", "锅中先倒一些油，葱及青蒜下锅，小火炒香。下韩式泡菜及高汤煮开。|番茄，大白菜，豆腐这些需要时间煮的材料及盐先放入煮到软及入味。|下其余材料煮熟。", "", "Carol 自在生活", "香辣", 2, ["韩式泡菜250克", "葱3-4支", "青蒜3-4支", "高汤1000毫升", "盐", "番茄", "大白菜", "豆腐", "玉米", "金针菇", "式各样丸子", "饺类", "海鲜或肉片", "粉丝"], "煮"],
+["茄子肉末蛋炒饭", null, "", "炒", "茄子 绞肉 鸡蛋 米饭", "", "茄子洗净去蒂头切小丁，葱切葱花。鸡蛋打散。|锅中倒3大匙油，蛋液倒入炒熟先盛出。加肉末，中火炒熟。|加一半的葱及茄子炒匀，加米酒加盖小火焖3至4分钟至茄子软。|加其余调料炒匀。加炒好的蛋及翻松的隔夜饭，中火翻炒2至3分钟。|余下葱下锅，大火炒匀。", "", "Carol 自在生活", "咸鲜", 3, ["茄子1条", "猪肉末100克", "葱1支", "鸡蛋2个", "隔夜饭2碗", "【调味料】", "米酒1大匙", "盐1/4茶匙", "酱油1大匙", "甜面酱1/2大匙", "白胡椒粉1/8茶匙"], "炒"],
+["鲜虾豆腐煲", null, "", "煲", "鲜虾 豆腐", "", "葱切葱花，蒜磨泥。板豆腐切厚片。草虾去肠线，去壳，头剥下保留。|虾头及虾肉分别淋1大匙米酒拌匀腌10分钟。|锅中倒2大匙油，油热下姜片及蒜泥炒香。加虾头翻炒至变色。加板豆腐，炒匀。|加水及调料拌匀，中火焖煮5至6分钟让豆腐入味。|虾头捞出丢弃，加虾仁拌匀至熟。|洒入葱花炒匀。出锅前用淀粉水勾芡。", "", "Carol 自在生活", "咸鲜", 0, ["板豆腐400克", "草虾250克", "葱1支", "姜2-3片", "蒜3-4瓣", "水150克", "【调味料】", "米酒1大匙", "盐1/3茶匙", "蚝油1/2茶匙", "白胡椒粉1/8茶匙", "淀粉1/2茶匙", "水1茶匙"], "煲"],
+["蒸豆腐香菇饼", null, "", "蒸", "香菇 豆腐 榨菜", "", "板豆腐用重物压20分钟，压出的水倒掉。豆腐压成泥状。|新鲜香菇切末、榨菜冲水沥干切末、姜切末。淋酱的材料拌匀。|锅中倒1大匙油，油热下姜末爆香。香菇末及榨菜末下锅，中小火翻炒2至3分钟。|炒好的香菇榨菜末放入豆腐泥中，加调料拌匀。|豆腐泥倒入耐热容器中压平整。表面覆盖一个盘子避免滴水。大火蒸15至20分钟。|出锅前淋上事先调好的酱汁，撒上香菜末。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐1块", "新鲜香菇1朵", "榨菜15克", "姜1-2片", "香菜", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙", "酱油1茶匙", "糖1/4茶匙", "香油1/2茶匙"], "蒸"],
+["南瓜甜薯汤", null, "", "煮", "南瓜 洋葱", "", "中火热锅，下黄油和菜油。|加姜蓉和蒜蓉爆香。下洋葱，炒至变软。加南瓜和番薯炒至热。|加鸡汤，加盖，煮开后，转中小火，煮至全部材料软烂。|关火，稍晾凉些。用食物搞拌器搞烂成浓稠的汤，撒上盐调味。|配法国面包，认真一流。", "", "简易食谱", "咸鲜", 2, ["南瓜500克", "红番薯500克", "洋葱1个", "姜蓉1/2茶匙", "蒜蓉1/2茶匙", "黄油40克", "菜油1汤匙", "鸡汤4又1/2杯"], "煮"],
+["什锦素炒米粉", null, "", "炒", "米粉 香菇 芹菜 木耳 萝卜 包菜", "", "米粉泡水5至10分钟变软捞出，沥干剪段。|干香菇泡水10至15分钟变软，切条。芹菜洗净切除根部，摘去叶子切段。|黑木耳切丝，胡萝卜刨丝，包菜切丝。|锅中倒4至5大匙植物油，油热下胡萝卜丝，中小火翻炒3至4分钟。|加香菇及黑木耳，翻炒1至2分钟。加包菜丝翻炒3至4分钟，加调料及水拌匀。|中火煮开。米粉下锅，用筷子不停的翻拌，炒至汤汁收干。加芹菜，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 3, ["米粉250克", "干香菇5-6朵", "芹菜2-3支", "黑木耳2-3片", "胡萝卜130克", "包菜1/4颗", "水300毫升", "【调味料】", "酱油2大匙", "素香菇膏1大匙", "盐1茶匙", "白胡椒粉1/4茶匙", "香油1/2茶匙"], "炒"],
+["韭菜肉丝炒粉条", null, "", "炒", "韭菜 肉丝 鸡蛋", "", "猪肉丝加入米酒、酱油、淀粉拌匀腌20分钟。|韭菜洗净切段。鸡蛋打散。干番薯粉条泡水10分钟变软。|放入沸水中煮3分钟捞出。|锅中倒约3大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|鸡蛋液倒入炒熟。加红薯粉条及韭菜翻炒1至2分钟。|加盐、酱油、糖、白胡椒粉炒匀。加猪肉丝，大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝100克", "韭菜80克", "鸡蛋2个", "干燥番薯粉条120克", "【调味料】", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "盐1/4茶匙", "酱油1大匙", "糖1/2茶匙", "白胡椒粉"], "炒"],
+["糯米椒豆皮卷", null, "", "", "糯米 豆皮", "", "糯米椒洗净去蒂头。豆皮切两半，撕开成长条状。|糯米椒用豆皮包起来。锅中放2大匙油，油热下豆皮卷收口朝下放置。|小火煎至收口处固定再翻面煎至金黄盛出。|原锅中再倒约0.5大匙油，下姜片爆香。|加调料煮开。豆皮卷放入与酱汁拌匀。加盖焖至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["糯米椒10条", "豆皮5片", "姜2-3片", "【调味料】", "酱油2大匙", "味霖2大匙", "糖1.5茶匙", "水1.5大匙"], ""],
+["奶油杂菜鱼汤", null, "", "煮", "奶油 鱼 洋葱 培根 土豆 萝卜 面粉", "", "鱼肉洗净，用厨房纸抹干水分。用盐和胡椒粉拌匀。|烧热一大锅，加菜油和黄油。中火煮至黄油融解。加蒜蓉，洋葱爆香炒匀。洋葱煮软及透明。|加培根，土豆炒匀，煮片刻。加白酒。转大火，酒收干一大半。|加西芹，胡萝卜和干百里香。洒下面粉炒匀。加上汤，煮开后，转中小火。|续煮至土豆开始转变软，约10至15分钟。加鱼肉，煮至转色。加奶油，快要滚时就关火。|加盐，胡椒粉调味。可配脆皮面包，或蒜蓉包享用。", "", "简易食谱", "咸鲜", 2, ["白鱼肉200克", "盐", "胡椒粉", "菜油1汤匙", "黄油1小粒", "蒜1粒", "洋葱1个", "培根2条", "土豆1个", "西芹1至2条", "胡萝卜1至2条", "白酒80毫升", "面粉2汤匙", "上汤3量杯", "淡奶油120毫升", "干百里香1茶匙"], "煮"],
+["南瓜百合粥", null, "", "", "百合 南瓜 大米", "", "米冲洗净，沥干。加油和盐拌匀。腌约30分钟。|干百合泡水泡软，冲洗净。南瓜切幼条。|大火把水煮开，放下米，盖锅煮开，转中小火，煮至米开花，约1.5小时。|加南瓜和百合，续煮至南瓜变软，约20至25分钟。", "", "简易食谱", "咸鲜", 3, ["米100克", "油1茶匙", "盐1/2茶匙", "水2公升", "南瓜250克", "干百合30克", "米加盐和油"], ""],
+["腊肉炒包菜芽", null, "", "炒", "包菜 腊肉", "", "包菜芽一片一剥下洗净，青蒜苗切斜片，红辣椒切片。|在腊肉上淋上一些米酒及撒上一大匙冰糖放电锅蒸熟，晾凉取切薄片。|锅中倒入3大匙油，青蒜苗，下红辣椒炒香。|包菜芽下锅炒2分钟，加调料。下切片的腊肉炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["腊肉1块", "包菜芽4-5朵", "青蒜苗1支", "红辣椒1支", "【调味料】", "盐", "糖", "米酒", "白胡椒粉"], "炒"],
+["冬瓜香菇煮", null, "", "煮", "冬瓜 香菇", "", "干香菇泡足量的冷水10至15分钟变软，切条。冬瓜去皮去芯，切块。|姜切细丝。鸿喜菇切去底部，剥成小块。依次将冬瓜，姜丝及香菇下锅。|加调料。中火煮开。加盖，中小火焖40分钟至冬瓜软烂。此料理热吃冷吃均可。", "", "Carol 自在生活", "咸鲜", 1, ["干香菇2-3朵", "冬瓜600克", "鸿喜菇100克", "姜5-6片", "水400克", "【调味料】", "盐1/4茶匙", "酱油1大匙", "味醂1大匙"], "煮"],
+["韩式清炖鸡汤", null, "", "炖", "鸡肉 洋葱 大蒜", "", "全鸡剪开成蝴蝶状，冲洗净。油脂切掉。一半的葱洗净切大段，余下切葱花。|水、洋葱、大蒜粒、葱段、黑胡椒粒及月桂叶下锅煮开。全鸡下锅，中火煮开。加盖转中小火煮30分钟至鸡肉熟。|鸡肉捞出冷却，鸡肉剥下与鸡骨分开。鸡骨再放回锅中继续熬煮40分钟。鸡汤表面的油脂可以撇净。韩国粉丝预先泡水变软。|取粉丝及剥下的鸡肉放在砂锅中。舀入鸡汤。加热4至5分钟至鸡汤沸腾，盐及胡椒粉调味。|撒上葱花即完成酱油1茶匙辣椒粉1茶匙蒜2瓣鸡汤2大匙。|蒜磨泥状。材料放入碗中拌匀。此酱料可以沾鸡肉或加入汤中混合食用。", "", "Carol 自在生活", "清淡", 2, ["全鸡1只", "洋葱1个", "大蒜8-10粒", "葱2支", "黑胡椒粒1/4茶匙", "月桂叶2片", "水2500克", "盐"], "炖"],
+["芝麻香葱烧饼", null, "", "烧", "香葱 芝麻 面粉 面皮", "", "50克低筋面粉加盐、白胡椒，淋40克热油搅匀成油酥。|300克中筋面粉加150克热水拌成絮，稍凉后加50克冷水、油和盐，揉光醒面。|面团擀成长片，抹油酥撒葱花，卷紧分段，松弛10分钟。|压扁擀成长饼，沾上芝麻，180℃烤10分钟，翻面再烤8至10分钟至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["盐", "白胡椒", "低筋面粉", "中筋面粉", "油", "葱", "白芝麻"], "烧"],
+["南瓜焖排骨", null, "", "焖", "排骨 南瓜", "", "排骨洗净，沥干，用腌料腌约30分钟。南瓜洗净，去籽切件。|热锅，爆香蒜蓉豆豉酱，下腌好的排骨，煎炒至表面微黄。|加南瓜，翻炒片刻后，加水，大火煮开后，转中小火煮至材料变软，排骨熟透。|但小心南瓜煮得太烂。勾芡装盘。", "", "简易食谱", "咸鲜", 0, ["南瓜330克", "排骨320克", "蒜蓉豆豉酱2茶匙", "水", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "绍兴酒1/2茶匙", "香油", "胡椒粉", "勾芡", "生抽1茶匙", "水2汤匙"], "焖"],
+["麻酱茭白", null, "", "", "茭白 笋 芝麻", "", "茭白去掉外皮，切段再切条状。|用铝箔纸紧密包覆，送入预热至200℃的烤箱烤10分钟取出晾凉，冷藏。|茭白切片或切条，用沸水川烫1分钟捞出沥干晾凉，冷藏。|麻酱酱料中的芝麻酱放入碗中，加2大匙热开水拌匀。|依次将其余材料加入拌匀。|吃之前将冰透的茭白从冰箱取出，淋上麻酱酱料，撒上些许熟芝麻。", "", "Carol 自在生活", "咸鲜", 1, ["茭白200克", "麻酱酱料", "芝麻酱1大匙", "热开水2大匙", "酱油1茶匙", "白醋1茶匙", "味醂1茶匙", "糖1茶匙", "熟芝麻1茶匙"], ""],
+["花菜奶油浓汤", null, "", "煮", "奶油 花菜 牛奶 面粉", "", "白花菜洗净，切小朵。加水1500毫升，焖15至20分钟至软烂。|白花菜连同煮的水放入料理机中，充分搅打成泥状。|无盐奶油下锅小火加热至融化。加低筋面粉，用打蛋器拌匀。|牛奶分3至4次加入，每一次加入都要搅匀再加下一次。|煮开后加入花菜泥及调料拌匀。|中小火加热，边加热边搅拌煮开。盛装可以撒上少许干欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["白花菜400克", "水1500毫升", "牛奶300毫升", "无盐奶油30克", "低筋面粉30克", "【调味料】", "盐1茶匙", "粗黑胡椒1/8茶匙"], "煮"],
+["生炒牛肉饭", null, "", "炒", "牛肉 生菜 鸡蛋 玉米", "", "碎牛肉用腌料腌约15分钟。热锅，中火下碎牛肉炒至8成熟，盛出。|下油热，下蛋液，一边炒一边炒匀，至6成熟，加饭。|快手炒匀。洒下酌量的盐和糖，炒匀。|饭炒至粒粒热腾腾。加少许生抽调味。倒回牛肉入饭中，炒匀。|加生菜丝和葱花，炒至菜微软。所以不炒太久。", "", "简易食谱", "咸鲜", 3, ["碎牛肉200克", "生菜丝150克", "鸡蛋2只", "葱2条", "白饭2碗", "生抽2茶匙", "盐", "糖", "【腌料】", "生抽1汤匙", "玉米淀粉1茶匙", "鸡粉1/4茶匙", "糖2/3茶匙", "水1茶匙", "菜油1/2茶匙", "绍兴酒1/2茶匙", "胡椒粉"], "炒"],
+["肉末酸菜炒粉丝", null, "", "炒", "粉丝 肉末 酸菜", "", "猪肉末加入米酒、酱油拌匀。|粉丝泡水10分钟变软。捞出沥干，切小段。|蒜切片，红辣椒切段，酸菜洗净切碎，锅中倒1大匙油，油热下猪肉末炒散。|炒至猪肉末变色将红辣椒及蒜放入炒匀。加酸菜，中火翻炒2至3分钟。|加粉丝及水、米酒、酱油、盐、糖、白胡椒粉，中火拌炒匀收干水分。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末50克", "酸菜200克", "粉丝1把", "蒜2-3瓣", "红辣椒1-2支", "【调味料】", "米酒1/2茶匙", "酱油1/2茶匙", "水2大匙", "米酒1/2大匙", "酱油1茶匙", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["凉拌包菜豆干", null, "", "凉拌", "包菜 豆干", "", "豆干放入卤汤中小火煮15分钟再冷藏浸泡一夜入味捞出。|包菜洗净沥干，切丝。加盐拌匀，放置2至3小时自然出水。|产生的水倒掉挤干。红辣椒及蒜切末，香菜切段。|卤好的豆干切丝。材料及调料依次放入盆中拌匀。|密封冷藏一天入味。", "", "Carol 自在生活", "清淡", 1, ["豆干200克", "包菜500克", "盐5克", "红辣椒2支", "蒜2瓣", "香菜1小把", "【调味料】", "酱油1/2大匙", "糖1大匙", "白醋1.5大匙", "香油1.5大匙"], "凉拌"],
+["奶油玉米浓汤", null, "", "煮", "奶油 玉米 面粉", "", "奶油切小块下锅，小火加热至融化。面粉下锅，用打蛋器拌匀。|高汤分3至4次加入，每一次加入都要搅匀才加下一次。|高汤加完，中火煮开。玉米酱及调料加入拌匀。|一边煮一边搅拌，煮开。盛入碗中可以撒上少许干欧芹。", "", "Carol 自在生活", "咸鲜", 2, ["玉米酱300克", "鸡高汤500克", "无盐奶油20克", "低筋面粉20克", "【调味料】", "盐1/3茶匙", "黑胡椒粉", "干燥欧芹"], "煮"],
+["蒲瓜肉丝焖面", null, "", "焖", "蒲瓜 肉丝 虾米 面条", "", "猪肉丝加入米酒/、酱油、淀粉拌匀腌20分钟。蒲瓜切粗条。蒜切片。|锅中倒约2大匙油，油热下蒜瓣炒香。加猪肉丝，中火翻炒3至4分钟至变色。|加蒲瓜条中火翻炒2至3分钟。加水调味后煮开。加干面条煮开。|加盖，中小火焖煮15至20分钟至面条软。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝100克", "蒲瓜400克", "虾米1小把", "蒜3-4瓣", "水400-500毫升", "干燥面条200克", "【调味料】", "米酒/1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "盐1/3茶匙", "酱油1大匙", "糖1/2茶匙", "白胡椒粉1/4茶匙"], "焖"],
+["虾皮蒸蛋", null, "", "蒸", "虾皮 鸡蛋", "", "盐加入鸡蛋中搅匀。加水拌匀，过筛。蛋液倒入耐热容器中，加盖。|大火蒸5分钟，调整至小火再蒸20分钟，关火焖15至20分钟。|2茶匙油倒入锅中，油热将虾皮下锅，中小火炒至金黄盛出。|淋酱中的酱油及冷开水拌匀。蛋蒸好，淋酱及炒香的虾皮洒在表面。", "", "Carol 自在生活", "清淡", 0, ["鸡蛋2个", "盐1/8茶匙", "水250克", "虾皮2茶匙", "油2茶匙", "淋酱", "酱油1茶匙", "冷开水1茶匙"], "蒸"],
+["香蒜粉丝蒸娃娃菜", null, "", "蒸", "粉丝 娃娃菜", "", "干粉丝泡水10分钟变软。娃娃菜洗净，每一颗切4等份。蒜切末，红辣椒切末。|锅中倒1大匙油，下蒜末及红辣椒末炒香。调料加入炒香的蒜末及红辣椒末拌匀。|泡软的粉丝捞出切段，铺放在盘子中。粉丝上方铺放娃娃菜。|香蒜酱均匀淋洒在娃娃菜上。大火蒸20分钟。", "", "Carol 自在生活", "咸鲜", 1, ["干燥粉丝1把", "娃娃菜3-4颗", "蒜3-4瓣", "辣椒1-2支", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1/4茶匙", "香油1/2大匙"], "蒸"],
+["蒜头鸡汤", null, "", "煮", "鸡肉 鸡腿", "", "鸡腿骨切块，蒜剥皮，清葱切大段。|锅里放1/2大匙油，油热下鸡腿块炒至变色后盛出。|蒜放入，中小火炒5至6分钟至表面微金黄。|鸡腿肉及炒香的蒜放入深锅中，加水。葱段，米酒及盐下锅。|中火煮开，表面浮沫捞出。加盖，小火炖40至50分钟。", "", "Carol 自在生活", "咸鲜", 2, ["鸡腿骨5支", "蒜100克", "葱2支", "水2000毫升", "【调味料】", "米酒50毫升", "盐1.5茶匙"], "煮"],
+["土豆起士青葱煎饼", null, "", "煎", "土豆 面粉 牛奶", "", "土豆去皮切块，放入盆中加上水。放上瓦斯炉上中火煮10至12分钟至筷子可以能插透。煮软的土豆捞出，沥干。|中筋面粉、全麦面粉、橄榄油及调料放入，加入热牛奶。用手慢慢将材料拌匀揉5至6分钟成一个团状。|葱花及比萨芝士丝下锅。用手慢慢将材料与面团拌匀。盖好拧干的湿布醒置30分钟。|桌上洒一些中筋面粉，醒置完成的面团放上，面团上也洒一些中筋面粉。|面团平均切6个小面团，滚成圆形。用手将小面团压扁，用擀面杖慢慢将面团擀成直径约15厘米薄片。|平底锅加入少量油，油热下饼。用中小火煎到两面呈金黄。", "", "Carol 自在生活", "咸鲜", 3, ["土豆1颗", "中筋面粉100克", "全麦面粉50克", "热牛奶45毫升", "橄榄油2大匙", "葱2支切葱花", "比萨芝士丝30克", "【调味料】", "盐1/4茶匙", "白胡椒粉"], "煎"],
+["白萝卜烧鸡", null, "", "烧", "白萝卜 鸡腿", "", "白萝卜去皮切块。去骨鸡腿肉切块。|锅中倒1/2大匙油，油热下去骨鸡腿肉炒至变色取出。|加姜片炒香。加白萝卜翻炒1至2分钟。|加水及调料煮开。加盖小火焖15分钟。加去骨鸡腿肉拌匀。|加盖小火再焖10分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["白萝卜1条", "去骨鸡腿肉250克", "姜3-4片", "水200克", "【调味料】", "酱油2大匙", "米酒1大匙", "味醂1大匙"], "烧"],
+["番茄烧豆腐", null, "", "烧", "番茄 豆腐 鸡蛋", "", "鸡蛋打散。蒜切末，葱切葱花。番茄切小丁。|豆腐先沾上一层淀粉5再沾裹上一层蛋液。锅中倒入约2大匙油，油热下豆腐。|中火将豆腐煎至两面金黄盛出。蒜末下锅炒香。|加番茄丁，中火翻炒2至3分钟至软。|加调料拌匀，加盖小火焖煮3至4分钟至产生汤汁。|加煎好的豆腐，加盖小火焖煮3至4分钟至汤汁收干至浓稠。出锅前加入葱炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐400克", "牛番茄2颗", "蒜3-4瓣", "葱1支", "鸡蛋1个", "淀粉2大匙", "【调味料】", "番茄酱2大匙", "酱油1大匙", "糖1大匙", "米醋1/2大匙"], "烧"],
+["黑蒜头鸡汤", null, "", "煮", "鸡肉 鸡腿", "", "鸡腿块入沸水焯水3至4分钟去除血水捞出。|水1500毫升煮开，黑蒜及新鲜蒜下锅。|加切块鸡腿。加调料煮开。加盖中小火焖1.5小时。", "", "Carol 自在生活", "咸鲜", 2, ["切块鸡腿900克", "黑蒜2球", "新鲜蒜1球", "水1500毫升", "【调味料】", "米酒50毫升", "盐1茶匙"], "煮"],
+["酸白菜鲜肉饺子", null, "", "", "鲜肉 白菜 绞肉 鸡蛋 饺子皮", "", "花椒放入芥花油中。小火加热2至3分钟，放凉后将花椒粒捞出。|葱切葱花，姜切末。酸白菜切碎。猪肉末剁细至有黏性产生。调料加入肉末中拌匀。|加姜末及鸡蛋搅匀。加葱及酸白菜搅匀。加花椒油拌匀。|面皮边缘抹一点水，中间放上适当馅料。中间的面皮捏紧。两手虎口压在饺子皮边缘，往中间用力捏紧。|盘子上洒一些中筋面粉，包好的饺子放在撒上面粉的盘子中。|煮开一锅水。水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。中火煮开。水开之后加入1/2杯水再次煮开即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["葱2支", "姜2-3片", "酸白菜180克", "猪肉末300克", "鸡蛋1个", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "花椒1/4茶匙", "芥花油3大匙"], ""],
+["蚝油烧豆腐肉片", null, "", "烧", "豆腐 肉片 猪肉", "", "肉片加入米酒、酱油、淀粉拌匀腌20分钟。豆腐切厚约1厘米片状。葱切小段。|锅中倒约1大匙油，油热下猪肉片翻炒3至4分钟至熟先盛出。|下姜片炒香。加豆腐中小火煎至上色。|加水调味后煮开。加盖焖至汤汁收干。加肉片。|中大火快炒1分钟。下出锅前将葱段炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉片100克", "豆腐250克", "葱1支", "姜2片", "水50毫升", "【调味料】", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "蚝油1大匙", "白胡椒粉1/8茶匙", "香油1茶匙"], "烧"],
+["番茄炒金针菇", null, "", "炒", "番茄 金针菇", "", "金针菇切去尾部，平均切两半。牛番茄洗净去蒂头，切块。葱切小段。|锅中倒约1.5大匙油，油热下番茄块。中火翻炒1至2分钟，加盐拌匀。|加盖小火焖7至8分钟至番茄软烂。下金针菇炒匀。加酱油、糖及葱拌匀。|翻炒2至3分钟至金针菇软。", "", "Carol 自在生活", "咸鲜", 1, ["金针菇200克", "牛番茄2颗", "葱1/2支", "【调味料】", "盐1/2茶匙", "酱油1/2茶匙", "糖1/2大匙"], "炒"],
+["奶油南瓜浓汤", null, "", "煮", "奶油 南瓜 洋葱 大蒜", "", "南瓜去皮去仔切块，洋葱切大块，大蒜切片。|奶油下锅融化，蒜片及洋葱下锅，小火炒2至3分钟。南瓜块下锅炒一会。|加高汤，盐及黑胡椒调味，加盖小火焖约15分钟至南瓜软烂就关火。|放至微凉就将全部材料放入料理机中打成细致的泥状。|动物性淡奶油加入搅打均匀。打成泥状的南瓜汤倒回锅中煮开。|食用前撒上些许面包丁及干欧芹，淡奶油。", "", "Carol 自在生活", "咸鲜", 2, ["南瓜1/2个", "洋葱1颗", "大蒜2-3瓣", "奶油20克", "动物性淡奶油120克", "鸡高汤1200毫升", "【调味料】", "盐", "黑胡椒粒"], "煮"],
+["家常牛肉卷饼", null, "", "", "牛肉 面粉 黄瓜", "", "材料放入钢盆中搅拌揉成一个光滑不黏手的面团。面团筋性变大后继续揉6至7分钟成光滑的面团。|加抹少许油的盆中，喷洒些水，表面罩上湿布或放保鲜盒中松弛40分钟。桌上洒一些中筋面粉，醒好的面团揉成圆棒状，分割成16等份。|小面团相同大小配对，用手压扁。2个压扁的小面团上刷上一些沙拉油，2个面团重叠。|面团橄开成一张大圆饼。圆饼放入不放油的生铁锅中，小火干烙到两面金黄。|烙好的饼用干净的棉布覆盖保温。食用前将饼从中间撕开成2张。在饼皮均匀抹上一层甜面酱。|铺上切薄片的卤牛腱。放上黄瓜，葱白，香菜。饼紧密的卷起成条状。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉270克", "全麦面粉30克", "红米麸2大匙", "盐1/8茶匙", "卤牛腱", "黄瓜条", "葱白", "香菜", "甜面酱"], ""],
+["豉汁蒸鲳鱼", null, "", "蒸", "鲳鱼", "", "鱼洗净，用厨房纸抹干水分。鱼的两面和鱼肚，洒少许盐和胡椒粉。|烧热小锅，用中小火烧热少许油，加蒜蓉，蒜蓉豆豉酱，甜面酱爆香。|闻到香味，就离火，不用很久。用匙羹把酱料均匀铺在鱼的表面上。|下锅，大火隔水蒸约8至10分钟。用筷子可轻易穿过最厚肉部分。|用小锅把油煮至热，一开始略出烟，就淋在鱼表面上。洒下香菜，淋上生抽。", "", "简易食谱", "咸鲜", 0, ["鲳鱼2条450克", "盐", "胡椒粉", "蒜蓉1/2茶匙", "蒜蓉豆豉酱1汤匙", "甜面酱2茶匙", "热油1汤匙", "香菜", "生抽1汤匙"], "蒸"],
+["豆瓣茄子青椒", null, "", "", "茄子 青椒", "", "茄子斜切片状，青椒去籽切小块，红辣椒切段。|调料材料放入碗中拌匀。锅里到2大匙油，油热下茄子炒匀。|加1大匙水拌匀，加盖中火焖3分钟。青椒下锅，中火翻炒1至2分钟。|调料倒入拌匀再炒1至2分钟。茄子加入拌匀翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["茄子2条", "青椒1个", "红辣椒1/2支", "【调味料】", "辣豆瓣酱1/2大匙", "甜面酱1大匙", "糖1茶匙", "酱油1茶匙", "水1大匙"], ""],
+["韩式土豆猪骨汤", null, "", "煮", "猪骨 土豆 猪排 排骨 黄豆", "", "排骨入沸水焯水3至4分钟去除血水捞出。葱切大段。土豆去皮切块，蒜切片。|水1200毫升煮开，猪排骨下锅。|葱放入。加米酒煮开。加盖中小火焖1小时至排骨软烂。|葱捞出去除。剩下调料下锅。加土豆块及蒜片煮开。|加盖中小火焖12至15分钟至土豆软。上桌撒上少许葱末。", "", "Carol 自在生活", "咸鲜", 2, ["猪排骨600克", "葱2支", "土豆1-2个", "蒜2-3瓣", "水1500毫升", "【调味料】", "米酒1大匙", "韩国辣椒酱2大匙", "韩国黄豆酱2大匙", "韩国辣椒粉1大匙", "酱油1茶匙", "糖1/2茶匙"], "煮"],
+["南瓜炖饭", null, "", "炖", "南瓜 洋葱 米饭", "", "南瓜去皮切块。洋葱切末。米淘洗2至3次沥干。|平底锅加热至水滴入成水珠滚动的程度。|加1大匙橄榄油，加洋葱末。小火炒3至4分钟。加米炒匀。|加一半的鸡高汤拌匀。加南瓜炒匀。加一些高汤加盖微小火焖至汤汁收干。|继续将鸡高汤分成数次加入焖。加盐及黑胡椒拌匀。|出锅前将无盐奶油及奶酪粉加入拌匀。盛盘可以洒些干欧芹装饰。", "", "Carol 自在生活", "咸鲜", 3, ["南瓜200克", "洋葱75克", "米150克", "橄榄油1大匙", "西式鸡高汤550-600克", "盐1/2t", "黑胡椒1/8t", "无盐奶油20克", "帕米桑奶酪粉2大匙", "干燥欧芹"], "炖"],
+["洋葱炒鸡丁", null, "", "炒", "鸡丁 洋葱 木耳 鸡肉", "", "洋葱及黑木耳切约2厘米块状。青蒜及红辣椒切段。|鸡胸肉切约2厘米块状，加腌肉料拌匀腌30分钟入味。|锅中倒2大匙油，腌好的鸡肉丁放入炒至变色就盛出。|下原锅将红辣椒及洋葱翻炒3至4分钟。|下黑木耳翻炒1至2分钟。加调料拌匀续炒1至2分钟。|炒至半熟的鸡肉丁放入拌匀。加青蒜翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡小里脊200克", "洋葱200克", "黑木耳50克", "青蒜1支", "红辣椒1支", "酱油1茶匙", "米酒1茶匙", "淀粉1茶匙", "白胡椒粉1/4茶匙", "蛋白1茶匙", "【调味料】", "酱油2大匙", "糖1/2大匙"], "炒"],
+["咸蛋白炒丝瓜", null, "", "炒", "咸蛋 丝瓜", "", "丝瓜去皮对剖，切厚约1厘米片状。蒜切片。|锅中倒约1大匙油，油热下蒜炒香。加丝瓜炒匀。加盐及水炒匀。|加盖中小火焖约3分钟。咸蛋白及米酒加入炒匀。焖2至3分钟至丝瓜软。", "", "Carol 自在生活", "咸鲜", 1, ["丝瓜1条", "蒜3-4瓣", "咸蛋白35克", "水50克", "【调味料】", "盐1/8茶匙", "米酒1大匙"], "炒"],
+["韩式牛肉大酱汤", null, "", "煮", "牛肉 海带 豆腐 土豆 西葫芦 洋葱 香菇", "", "洗米水淘洗第2遍的留下。土豆去皮切小块、西葫芦剖半再切片、洋葱切丝、鲜香菇切片。|蒜磨泥、辣椒切圈、葱切小段。牛肉片切段、豆腐切块。|干海带及鱼干放入洗米水中煮开。小火煮10分钟将汤汁沥出。|锅中倒1大匙香油，加牛肉片翻炒1至2分钟。加土豆再炒匀。加辣椒粉、蒜泥及韩国大酱炒匀。|加高汤煮开，加盖小火烹煮10分钟。加洋葱丝、香菇片及西葫芦片煮2至3分钟。|加豆腐、葱及辣椒圈再煮2至3分钟。", "", "Carol 自在生活", "咸鲜", 2, ["干海带1片", "鱼干2-3条", "牛肉160克", "豆腐200克", "土豆1个", "西葫芦1/2条", "洋葱1/4个", "鲜香菇1朵", "蒜4-5瓣", "青红辣椒2-3支", "葱1支", "【调味料】", "韩国辣椒粉1茶匙", "韩国大酱2大匙", "酱油1茶匙", "糖1/4茶匙"], "煮"],
+["萝卜丝鲜肉水煎包", null, "", "煎", "鲜肉 萝卜 肉馅 虾米 面粉", "", "300克面粉加160克水、酵母、少量糖盐揉匀，发到两倍大。|萝卜擦丝挤干，虾米泡软切碎，肉末加米酒、酱油和葱姜搅上劲，拌入萝卜、虾米及香油。|面团排气，分剂擀圆，包入馅料，捏紧收口稍醒。|少油煎包子底部，用5克面粉和100克水调成面粉水，沿锅边倒入。|加盖小火焖10至12分钟，肉熟水干后煎脆底部。", "", "Carol 自在生活", "咸鲜", 3, ["白萝卜", "猪肉末", "虾米", "葱", "姜", "酱油", "米酒", "香油", "面粉", "酵母", "糖", "盐", "油"], "煎"],
+["培根炒青豌豆", null, "", "炒", "豌豆 培根", "", "厚培根切条，蒜切片。|锅中倒1大匙油，油热下培根，中小火煎至出油。|加蒜片，中火炒香。加冷冻青豌豆炒匀。加调料拌匀。|中火煮至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["厚培根2片", "冷冻青豌豆200克", "蒜2-3瓣", "【调味料】", "盐1/3茶匙", "黑胡椒粉1/8茶匙", "水50毫升"], "炒"],
+["胡萝卜炒香菇", null, "", "炒", "胡萝卜 香菇", "", "胡萝卜去皮切细丝。鲜香菇快速冲水，切条状。|锅里热3大匙油，胡萝卜丝放入转小火慢慢炒软。|鲜香菇放入拌匀，翻炒1分钟。盖锅，小火焖至香菇出水变软。加调料拌匀。|翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜200克", "鲜香菇150克", "【调味料】", "酱油2茶匙", "糖1茶匙", "盐1/4茶匙"], "炒"],
+["奶油菠菜浓汤", null, "", "煮", "奶油 菠菜 面粉", "", "菠菜洗净切短段，加200克水用料理机打成泥状。|无盐奶油下锅小火加热融化。面粉下锅，小火用打蛋器拌匀。|分数次将剩下400克冷水加入拌匀。|菠菜泥加入搅匀。调料下锅，中小火加热边煮边搅拌，煮开。|盛入碗中，表面可以添加一些动物性淡奶油划出花纹。", "", "Carol 自在生活", "咸鲜", 2, ["菠菜250克", "水600克", "无盐奶油20克", "面粉20克", "【调味料】", "盐3/4茶匙", "黑胡椒粉1/8茶匙"], "煮"],
+["芝麻酱烧饼", null, "", "酱烧", "芝麻 面粉", "", "3杯面粉先用1杯热水拌成絮，再用半杯凉水揉成团，盖好醒20至30分钟。|擀大薄片，撒盐和花椒粉，抹芝麻酱。|卷紧切16段，捏住两端压扁，表面刷少许水再蘸芝麻。|烤箱预热到200℃，烤8至10分钟至熟香。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "芝麻酱", "白芝麻", "花椒粉", "盐"], "酱烧"],
+["绍菜木耳鸡片", null, "", "", "木耳 白菜 鸡胸 萝卜 玉米", "", "绍菜洗净，沥干，切段。|木耳泡水泡软后，放入沸水中，煮约10分钟，捞出沥干。|鸡肉切片，用腌料拌匀，腌约15分钟。中火热锅，下鸡肉炒至刚熟，盛出待用。|用原锅，加少许油爆香姜，蒜蓉。下胡萝卜，炒匀。|转大火，加绍菜和木耳，加鸡汤，煮软。|洒下酌量的盐调味。鸡片回锅，加汁料，煮开后炒匀。", "", "简易食谱", "咸鲜", 0, ["绍菜420克", "木耳丝10克", "鸡胸肉125克", "胡萝卜1条", "姜3片", "蒜1粒", "低盐鸡汤100毫升", "盐", "【腌料】", "生抽1茶匙", "糖1/4茶匙", "绍兴酒1/2茶匙", "玉米淀粉1/2茶匙", "胡椒粉", "【汁料】", "生抽1茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "水2汤匙", "香油1/2茶匙"], ""],
+["杂菇豆腐配芝麻汁", null, "", "", "芝麻 豆腐", "", "炸豆腐切块，放入沸水中煮2分钟，去油分。|沥干。汁料材料。中大火热锅，放下炸豆腐和蒜蓉爆香。|加鲜菇和蚝菇，炒至闻到香味。加芽菜，葱段。洒少许盐调味。加汁料，煮开。", "", "简易食谱", "咸鲜", 1, ["炸豆腐2块200克", "蒜1粒", "鲜菇6只135克", "蚝菇4只60克", "芽菜100克", "盐", "葱1条", "【汁料】", "生抽2茶匙", "白味噌2汤匙", "芝麻酱3汤匙", "糖1/2茶匙", "味醂3茶匙", "水2.5汤匙", "芝麻油2茶匙"], ""],
+["香菇蒸鱼扒", null, "", "蒸", "香菇 鱼 玉米", "", "鱼打鳞洗净，用厨房纸抹干水分。两面撒上少许盐和胡椒粉，加少许姜丝。|香菇泡水泡软后，沥干。用腌料拌匀。|下锅，隔水大火蒸约20分钟，闻到香菇的香味。|取出，晾凉一点。铺在鱼扒上面。|鱼扒下锅，大火蒸约15分钟。用筷子可容易穿透鱼肉。|淋上酌量热油和酱油，洒下葱花。", "", "简易食谱", "咸鲜", 0, ["白鱼肉300克", "香菇60克", "热油", "生抽", "姜丝", "葱花", "【腌料】", "生抽1/2茶匙", "玉米淀粉1/2茶匙", "菜油", "糖1/4茶匙"], "蒸"],
+["包菜饭", null, "", "", "包菜 萝卜 肉丝 香菇 虾米", "", "干香菇泡水变软，切丝，红葱头切片。猪肉丝加上酱油、米酒拌匀腌20分钟。|胡萝卜切丝。包菜洗净剥成小块。白米洗净将水滤掉。锅中倒入3至4大匙油，下红葱头炒香。|加胡萝卜丝，香菇及虾米翻炒1至2分钟。加猪肉丝炒2至3分钟。|加包菜及香油、酱油、米酒、盐、白胡椒粉翻炒3至4分钟至软。|加白米及水拌匀煮开。加电饭锅内胆。内锅放入电饭锅中，按下标准煮饭开关。|蒸煮好将米饭由底部翻上来拌匀。盖好盖子再焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["白米2杯", "冷水400克", "包菜500克", "胡萝卜50克", "猪肉丝150克", "干香菇6-7朵", "虾米1大匙", "红葱头3-4颗", "【调味料】", "酱油1/2茶匙", "米酒1/2茶匙", "香油1大匙", "酱油1大匙", "米酒1.5大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["翠玉瓜秀珍菇炒鸡片", null, "", "炒", "秀珍菇 鸡胸 玉米", "", "鸡肉用腌料拌匀。用水冲洗秀珍菇。在一锅沸水中，加约半茶匙盐。|放下秀珍菇略煮1至2分钟。捞出沥干。|翠玉瓜洗净，抹干水分。用滚刀法切件。|热锅，加鸡肉。中火炒熟。加少许油，爆香蒜蓉。下翠玉瓜炒匀。|加鸡汤，煮至汤收干一半。加秀珍菇炒匀，鸡片回锅。加汁料。", "", "简易食谱", "咸鲜", 0, ["鸡胸肉120克", "秀珍菇150克", "翠玉瓜240克", "蒜蓉1/2茶匙", "鸡汤6汤匙", "【腌料】", "生抽1茶匙", "玉米淀粉1/2茶匙", "糖1/2茶匙", "绍兴酒1茶匙", "胡椒粉", "香油", "【汁料】", "生抽1茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "水1汤匙", "香油"], "炒"],
+["雪菜炒豆皮", null, "", "炒", "雪菜 豆皮", "", "雪里红洗净切细末，豆皮切1厘米丁状，辣椒切片，蒜切片。|锅中放2大匙油，下蒜及红辣椒炒香。下继续将豆皮略炒儿至豆皮有微金黄。|加盐，白胡椒粉调味。雪里红末下锅炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 1, ["雪里红250克", "豆皮3片", "辣椒1支", "蒜2瓣", "自制雪里红", "【调味料】", "盐", "糖", "白胡椒粉"], "炒"],
+["青豆炒虾仁", null, "", "炒", "虾仁 青豆", "", "虾仁加入虾仁腌料腌20分钟。冷冻青豆解冻回温。|锅中倒入1大匙油，中火加温至油热。虾仁下锅，中大火翻炒至变色捞出。|下葱及姜炒香。加青豆及调料中火翻炒2分钟。|加入虾仁，大火再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["冷冻青豆150克", "虾仁200克", "葱1支", "姜2-3片", "虾仁腌渍料", "盐1/8茶匙", "米酒1/2大匙", "蛋白1茶匙", "淀粉1/2茶匙", "【调味料】", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["蒸玉米面饼", null, "", "蒸", "玉米 面粉", "", "新鲜甜玉米将外皮完整剥下，玉米粒剥下。|加食物料理机中打成泥状。细糖及速发干酵母加入玉米糊中搅匀。|加低筋面粉及液体植物油搅匀。密封发酵1.5至2小时至2倍大。|发酵期间将事先剥下的外皮洗净晾干。|发好的面糊搅拌排气，舀取放在玉米叶中，对折包起。|排放在蒸笼中，发酵30分钟。大火蒸12分钟，关火焖3分钟。", "", "Carol 自在生活", "咸鲜", 3, ["新鲜甜玉米2根", "低筋面粉180克", "细糖20克", "速发干酵母3克", "液体植物油1大匙"], "蒸"],
+["辣炒秋葵鸡丁", null, "", "炒", "鸡丁 秋葵 鸡腿 鸡肉", "", "去骨鸡腿肉切小块。加腌鸡肉调料拌匀腌15至20分钟入味。|红辣椒切段，蒜切片。秋葵斜切段。|锅中倒1大匙油，油温热腌好的鸡肉下锅。|中大火翻炒2至3分钟至7至8分熟捞出。|下红辣椒及-蒜片爆香。加秋葵快速炒匀。加调料及1大匙水，中大火翻炒1分钟。|鸡肉下锅，大火翻炒1至2分钟至鸡肉全熟。", "", "Carol 自在生活", "香辣", 0, ["去骨鸡腿肉1片", "红辣椒1支", "蒜3-4瓣", "秋葵150克", "酱油1/2大匙", "米酒1/2大匙", "淀粉1/2茶匙", "【调味料】", "酱油1/2大匙", "辣豆瓣酱1/2大匙", "糖1茶匙"], "炒"],
+["香菇面轮烧白菜", null, "", "烧", "香菇 白菜", "", "干面轮完全泡在足量的水中一夜充分吸水变软。|泡变软的干面轮将多余的水分挤出。干香菇泡在冷水中1小时变软切条状。|大白菜一叶一叶剥开洗净，撕成小块。|锅中倒1大匙油，下油温热中火将姜片炒香。香菇下锅，中火翻炒2至3分钟。|白菜放入拌匀炒3至4分钟。调料加入拌匀。|面轮放入拌匀。加盖小火焖8至10分钟至白菜软。", "", "Carol 自在生活", "咸鲜", 1, ["大白菜1颗", "干燥面轮80克", "干香菇2-3朵", "姜3-4片", "【调味料】", "盐1/2茶匙", "酱油2茶匙", "白胡椒粉1/8茶匙"], "烧"],
+["小鱼炒豆干", null, "", "炒", "鱼 豆干", "", "丁香小鱼干用温水洗净沥干。豆干切细条、辣椒切片、蒜切片。|锅中放2大匙油，下蒜及红辣椒炒香。|下丁香小鱼干翻炒2分钟。豆干、豆鼓及调料加入炒香。", "", "Carol 自在生活", "咸鲜", 0, ["五香豆干200克", "丁香小鱼干40克", "豆鼓30克", "红辣椒2-3支", "蒜3-4瓣", "【调味料】", "酱油1大匙", "米酒1大匙", "糖1茶匙", "盐1/4茶匙", "白胡椒粉"], "炒"],
+["河粉香葱蛋饼", null, "", "", "香葱 河粉 玉米 鸡蛋", "", "在来米粉+玉米粉+盐拌匀。加水搅匀。加液体植物油搅匀4.6吋蛋糕模底部涂抹一层液体植物油。|加一层米浆，厚度约0.3厘米。大火蒸6分钟。|取出在蒸好的河粉表面涂刷上一层液体植物油。略放凉后利用筷子将河粉皮取出。|完成的河粉皮可以冷藏保存一星期。鸡蛋1个+葱末+盐1/8茶匙打散。|平底锅热少许油，蛋液倒入摊平。葱花蛋煎到半熟就将河粉皮盖好。|鸡蛋煎熟就翻面，两面煎到金黄。将河粉蛋饼卷起来成条状。", "", "Carol 自在生活", "咸鲜", 3, ["河粉皮", "在来米粉75克", "玉米粉10克", "盐1/8茶匙", "水150毫升", "液体植物油1/2大匙", "葱1/2支", "鸡蛋1个"], ""],
+["蘑菇牛肉饼", null, "", "", "蘑菇 牛肉 洋葱 肉末 鸡蛋", "", "中大火烧热橄榄油。下洋葱炒至透明。加蘑菇炒至干身和变软。盛出晾凉。|深盘中，加洋葱，蘑菇，牛肉末。|加面包糠，鸡蛋，番茄汁，中筋粉，红酒醋，芥末酱，盐和胡椒粉。|分成6等分。用手捏成圆饼形。在原锅中，加少许油。|中火煎牛肉饼至两面微黄和熟透。做汉堡包，或以沙拉佐吃。", "", "简易食谱", "咸鲜", 0, ["橄榄油2茶匙", "洋葱1个", "蘑菇5个200克", "瘦牛肉末500克", "面包糠4汤匙", "大鸡蛋1只", "番茄汁1汤匙", "中筋粉1汤匙", "李派林喼汁2茶匙", "红酒醋1茶匙", "芥末酱1/2茶匙", "盐1/4茶匙", "鲜磨黑胡椒粉"], ""],
+["雪菜炒豆干", null, "", "炒", "雪菜 豆干 萝卜", "", "雪里红洗净切小段，豆干切0.5厘米丁状，辣椒切片，蒜切片。|锅中放2大匙油，油热下蒜及红辣椒炒香。|下豆干丁翻炒2至3分钟。加盐，白胡椒粉调味。雪里红末下锅炒3至4分钟。|此料理可以当配菜或放上汤面上方配面吃都适合。", "", "Carol 自在生活", "咸鲜", 1, ["雪里红200克", "豆干200克", "蒜2-3瓣", "红辣椒1支", "自制雪里红", "【调味料】", "盐1/3茶匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["鲜辣黄瓜炒鸡丁", null, "", "炒", "鸡丁 黄瓜 鸡胸", "", "鸡胸肉切约2厘米块状，加腌肉料a拌匀腌30分钟入味。|葱切段，黄瓜切滚刀块，干辣椒剪成段。|锅中倒2大匙油，腌好的鸡肉丁放入炒至变色就盛出。|黄瓜下锅翻炒2至3分钟。加姜片、葱及干辣椒段翻炒1分钟。|加米酒、酱油、糖、水拌匀煮开。|炒至半熟的鸡肉丁下锅，翻炒1分钟至鸡肉熟。", "", "Carol 自在生活", "香辣", 0, ["鸡胸肉2片", "黄瓜1条", "干辣椒10克", "姜2-3片", "葱1/2支", "【调味料】", "酱油1大匙", "米酒1大匙", "淀粉1/2大匙", "蛋白1大匙", "糖1/2大匙", "水2大匙"], "炒"],
+["椰奶紫米红豆粥", null, "", "", "红豆 糯米", "", "红豆与紫糯米冲洗净，分别加入500毫升水泡一夜。|红豆捞出放入焖烧锅内锅中，加1500毫升水。|瓦斯炉中火加热至沸腾，转小火焖煮15分钟。|焖烧锅内锅移至焖烧锅中，焖1.5小时。|加泡好沥干的紫糯米，瓦斯炉中火加热至沸腾。|内锅移至焖烧锅中，焖1.5小时至软烂。加糖拌匀，加椰浆同食。", "", "Carol 自在生活", "清甜", 3, ["红豆100克", "紫糯米120克", "水1500毫升", "糖100克", "椰浆"], ""],
+["虾米炒大头菜", null, "", "炒", "大头菜 虾米", "", "大头菜去皮，表面硬纤维仔细去除，切丝。葱切葱花，蒜切片，虾米冲洗净。|锅中倒2至3大匙油，蒜及虾米下锅，中小火翻炒爆香。|加大头菜，中火翻炒1至2分钟。|加水及调料炒匀，盖锅盖焖煮几分钟至大头菜软。|出锅前撒上葱花再翻炒10几秒。", "", "Carol 自在生活", "咸鲜", 0, ["大头菜400克", "虾米1大匙", "葱1支", "蒜5-6瓣", "水150-200克", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙", "酱油1/2茶匙", "糖1/8茶匙"], "炒"],
+["鱼香鸡蛋", null, "", "", "鸡蛋 木耳 萝卜", "", "黑木耳切丝，胡萝卜切丝。蒜剁碎，葱切葱花。|调料材料放入碗中搅匀。鸡蛋打散。锅中倒3至4大匙油，油热下鸡蛋液。|中火煎至定型就翻面，煎熟就将鸡蛋切小块。|黑木耳及胡萝卜下锅，中小火翻炒4至5分钟至胡萝卜软。|加蒜末翻炒1至2分钟。加鸡蛋炒匀。|加调料汁，中火翻炒2分钟。出锅前撒上葱花，大火炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["黑木耳80克", "胡萝卜80克", "鸡蛋2个", "蒜3-4瓣", "葱1支", "【调味料】", "酱油2大匙", "乌醋1大匙", "糖1大匙", "淀粉1茶匙", "水2大匙"], ""],
+["大蒜黄鱼", null, "", "", "大蒜 鱼 香菇 豆腐", "", "豆腐切块，干香菇泡软切片。黄鱼两面划刀，抹盐腌15分钟，擦干水分。|蒜瓣炸黄捞起，再把鱼煎至两面金黄，先盛出。|留底油炒香香菇、葱姜，加酱油、绍兴酒、糖、陈醋和水煮开。|鱼、豆腐和蒜瓣入锅，盖好小火煨15至20分钟，至鱼熟、汤汁浓稠。", "", "Carol 自在生活", "咸鲜", 0, ["黄鱼", "干香菇", "老豆腐", "蒜", "葱", "姜", "酱油", "绍兴酒", "糖", "陈醋", "盐", "油"], ""],
+["韭菜煎饼", null, "", "煎", "韭菜 面粉 玉米 鸡蛋", "", "韭菜洗净切约3至4厘米段状。材料放入盆中。|加水用打蛋器拌匀成无粉粒的面糊。韭菜段加入拌匀。|锅中倒入2至3大匙油，油热下面糊的一半。|中小火将两面煎至金黄。可以沾蒜酱油同食。", "", "Carol 自在生活", "咸鲜", 3, ["韭菜120克", "低筋面粉100克", "玉米粉50克", "鸡蛋1颗", "帕梅善芝士粉1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "液体植物油1大匙", "水150毫升"], "煎"],
+["糯米椒炒肉片", null, "", "炒", "糯米 肉片 猪肉", "", "猪肉片加上酱油、米酒、淀粉拌匀腌20分钟。糯米椒蒂头切除。蒜切片。|锅中倒约1大匙油，油热下猪肉片翻炒3至4分钟至熟先盛出。|下蒜片炒香。加糯米椒炒匀，稍后煎3至4分钟。|加酱油、糖拌匀。加肉片大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉片150克", "糯米椒100克", "蒜3-4瓣", "【调味料】", "酱油2茶匙", "米酒1大匙", "淀粉1茶匙", "酱油1大匙", "糖1/2大匙"], "炒"],
+["韭菜炒豆腐", null, "", "炒", "韭菜 豆腐", "", "韭菜洗净切段。红辣椒切片。板豆腐切约1厘米厚片状。|锅中倒约3大匙油，油热下豆腐片。中火煎至两面金黄。|加红辣椒、水及调料炒匀，加盖焖2至3分钟至汤汁收干至剩下约1/4。|加韭菜翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["韭菜50克", "红辣椒1支", "板豆腐1块", "水3大匙", "【调味料】", "酱油2茶匙", "盐1/4茶匙", "糖1/2茶匙"], "炒"],
+["猪肉松蒸豆腐", null, "", "蒸", "猪肉 豆腐", "", "豆腐略冲水，用厨房纸吸干水分。|预先在锅中烧大沸水，放豆腐入锅中，大火蒸3分钟。|关火，待2分钟。从锅中拿出豆腐，隔去碟中水分。|小心铺猪肉松在豆腐上面。加甜酱油拌食。", "", "简易食谱", "咸鲜", 0, ["软豆腐1块300克", "猪肉松", "甜酱油3汤匙"], "蒸"],
+["西葫芦鸡蛋煎饼", null, "", "煎", "鸡蛋 西葫芦 萝卜 虾皮 面粉", "", "西葫芦洗净去蒂头刨粗丝、胡萝卜刨细丝、葱切葱花。|葱及蔬菜丝放入盆中。加虾皮、鸡蛋、中筋面粉及调料拌匀。|平底锅倒2大匙油，油热。用手抓取蔬菜面糊放入平底锅。蔬菜糊略压扁摊开。|中小火煎至底部凝固再翻面。两面都煎至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["西葫芦2条", "胡萝卜50克", "葱1支", "虾皮10克", "鸡蛋2个", "中筋面粉50克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["培根炒南瓜", null, "", "炒", "南瓜 培根 洋葱", "", "南瓜连皮洗刷干净，切约2厘米的块状。|南瓜放入蒸锅中大火蒸12至15分钟至熟软。|培根切0.5厘米宽，蒜切末，洋葱切丝。锅中倒1大匙橄榄油，下培根片炒香。|蒜末及洋葱丝加入炒3至4分钟至洋葱软。蒸熟的南瓜及调料下锅炒2分钟均匀。", "", "Carol 自在生活", "咸鲜", 0, ["南瓜300克", "培根3片", "洋葱1/4个", "蒜2瓣", "【调味料】", "干燥欧芹1/2茶匙", "盐1/4茶匙", "黑胡椒1/4茶匙"], "炒"],
+["香菇烧笋", null, "", "烧", "香菇 竹笋", "", "干香菇泡足量的冷水30至40分钟完全膨胀变软。切块。竹笋切块。|锅中倒1大匙油，油热下香菇翻炒1至2分钟。|加熟竹笋炒匀。加调料及水煮开。加盖小火焖15至20分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["干香菇80克", "熟竹笋600克", "水200毫升", "【调味料】", "酱油1.5大匙", "糖1.5大匙"], "烧"],
+["清蒸三文鱼豆腐", null, "", "清蒸", "三文鱼 豆腐", "", "三文鱼洗净，用厨房纸吸干水分。可以切开两片，配合豆腐的大小为准。|豆腐用厨房纸吸干水分，切开4片，平铺在一大碟上面。|三文鱼放在切开铺平的豆腐上面，撒少许白胡椒粉，并放些姜丝在三文鱼上面。|下锅，大火蒸12至14分钟。蒸的时间视乎三文鱼的厚度，见鱼肉转为浅红色。|用一小锅倒入2汤匙油，中大火烧热。用筷子放入油中见少许泡沫。|在蒸好的三文鱼和豆腐上面，撒下葱花，快手淋上热油。淋上酱油。", "", "简易食谱", "清淡", 0, ["三文鱼230克", "软豆腐350克", "白胡椒粉", "姜丝", "油2汤匙", "葱花", "酱油1.5汤匙"], "清蒸"],
+["免揉蔬菜鸡蛋发面饼", null, "", "", "鸡蛋 面粉 萝卜 香菇 木耳", "", "200克面粉加2克酵母、少量糖盐和油，倒145克水搅匀，盖好发约2小时。|胡萝卜、香菇、泡好的木耳切碎炒熟，鸡蛋炒散，拌入葱、盐和胡椒调味。|面团分份，包入晾凉的馅，收口压扁，静置15分钟。|少油中小火煎3至4分钟，翻面煎到两面金黄、饼心熟透。", "", "Carol 自在生活", "咸鲜", 3, ["面粉", "酵母", "糖", "盐", "油", "鸡蛋", "胡萝卜", "香菇", "木耳", "葱", "白胡椒"], ""],
+["咸蛋蒸猪肉", null, "", "蒸", "咸蛋 肉末 鸡蛋 玉米", "", "肉末用生抽、少量糖和淀粉拌匀。咸蛋分开蛋白和蛋黄。|3个鸡蛋与咸蛋白、4汤匙水打匀，加入肉末搅散。|倒入浅盘，在中间放上咸蛋黄。|水沸后大火蒸15至20分钟，确认肉末熟透、蛋液凝固再出锅。", "", "简易食谱", "咸鲜", 0, ["猪肉末", "咸蛋", "鸡蛋", "生抽", "糖", "玉米淀粉"], "蒸"],
+["番茄炒菠菜", null, "", "炒", "番茄 菠菜", "", "番茄洗净去蒂，切块。菠菜洗净，切段。|锅中倒1大匙油，油热下番茄。中小火翻炒1至2分钟。|加盖小火焖3至4分钟至番茄软。下菠菜炒匀。加调料中大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["番茄2颗", "菠菜250克", "【调味料】", "盐1/2茶匙", "糖1茶匙"], "炒"],
+["玉米鸡翅煲", null, "", "煲", "鸡翅 玉米 土豆", "", "鸡翅剪开成二段，鸡中翅表面划二刀。加米酒、酱油、白胡椒粉、淀粉拌匀腌30分钟。|葱切段，蒜切末。甜玉米切短段，土豆去皮切块。|锅中倒3大匙油，油热将腌好的鸡翅放入。|中小火煎至表面略金黄就将姜片蒜末及葱放入翻炒1至2分钟。|加甜玉米及土豆炒匀。加水及盐、酱油、蚝油拌匀。|加盖中火焖煮15至20分钟至汤汁收至浓稠。出锅前撒上葱绿色部位炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["鸡翅350克", "甜玉米2条", "土豆1个", "葱2支", "蒜2-3瓣", "姜2-3片", "水200毫升", "【调味料】", "米酒1大匙", "酱油1大匙", "白胡椒粉1/4茶匙", "淀粉1大匙", "盐1/4茶匙", "酱油1茶匙", "蚝油1大匙"], "煲"],
+["饺子皮葱油饼", null, "", "", "饺子皮", "", "葱切末。擀开成薄片再撕开。4张饺子皮边缘重叠约1至2厘米排成一列。|在面皮上均匀撒上少许盐及白胡椒粉。用擀面杖来回滚动将细盐及白胡椒粉压紧。|倒香油，香油涂抹均匀。撒上葱花。面皮仔细往前慢慢卷起成柱状。|卷成长条的面团卷成车轮状，罩上一层布再醒置10至15分钟。|面团压扁，擀成圆片。下锅用油煎至两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["饺子皮24片", "葱2-3支", "【调味料】", "盐", "白胡椒粉", "香油"], ""],
+["家常牛肉豆干丝", null, "", "", "牛肉 豆干 肉丝", "", "牛肉丝加入腌肉调料搅匀腌30分钟入味。|豆干片成3片切丝，葱切段，红辣椒去仔切丝，蒜切薄片。|起油锅，腌好的牛肉丝用2至3大匙温油炒至半熟盛出。|红辣椒丝，蒜片用余油爆香。|豆干丝放入略略炒，加2大匙清水及些许盐调味后再炒至收干水分。|炒至半熟的牛肉丝下锅，大火快速的翻炒至肉丝全熟。出锅前将葱段下锅炒一会。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉丝200克", "豆干5-6片", "葱2-3支", "红辣椒1支", "蒜2瓣", "【腌肉调味料】", "酱油1.5大匙", "白胡椒粉", "米酒1大匙", "淀粉1茶匙", "香油1.5大匙", "【调味料】", "盐", "清水"], ""],
+["韭菜炒蛋豆腐", null, "", "炒", "韭菜 豆腐 鸡蛋", "", "豆腐切小方块。韭菜洗净切段。辣椒及蒜切碎。|鸡蛋加入盐搅匀，加豆腐块中轻轻拌匀。|锅中倒3至4大匙油，油热将豆腐鸡蛋液倒入炒匀。|中小火翻炒3至4分钟至豆腐煎至上色。|加辣椒及蒜末翻炒1至2分钟。加盐、酱油、糖、白胡椒粉拌匀。|加韭菜，中大火快炒20至30秒。", "", "Carol 自在生活", "咸鲜", 1, ["豆腐300克", "韭菜50克", "鸡蛋1个", "辣椒1支", "蒜5-6瓣", "【调味料】", "盐1/8茶匙", "盐1/3茶匙", "酱油1茶匙", "糖1/2茶匙", "白胡椒粉"], "炒"],
+["火鸭丝生菜包", null, "", "", "鸭 生菜 木耳 香菇 青椒 玉米", "", "把烧鸭肉割切出来，切粗丝。木耳放入沸水中煮8分钟，捞出沥干。|切丝。香菇切丝。热锅。下香菇爆香。略炒片刻。|爆香蒜蓉和甜面酱。下青椒，玉米粒，木耳炒匀。加调料和马蹄。拌入火鸭丝。", "", "简易食谱", "咸鲜", 0, ["烧鸭1/2只", "木耳20克", "香菇3只", "蒜蓉1/2茶匙", "甜面酱1茶匙", "青椒1/4个", "玉米粒20克", "马蹄8粒", "西生菜6至8块", "【调味料】", "清水2汤匙", "生抽1茶匙", "海鲜酱1茶匙", "玉米淀粉1/2茶匙", "半只烧鸭"], ""],
+["紫菜炒饭", null, "", "炒", "紫菜 虾米 香菇 萝卜 芹菜 洋葱 鸡蛋", "", "虾米、干贝和干香菇泡软切碎，蔬菜切细，紫菜撕碎。|鸡蛋打散下热油锅，炒熟划碎盛出。|炒香洋葱和胡萝卜，加入虾米、干贝和香菇炒1分钟。|倒入米饭炒散，加盐、酱油和白胡椒。最后加蛋碎、芹菜、葱和紫菜，大火炒匀热透。", "", "Carol 自在生活", "咸鲜", 3, ["米饭", "虾米", "小干贝", "干香菇", "胡萝卜", "芹菜", "洋葱", "葱", "鸡蛋", "紫菜", "盐", "酱油", "白胡椒", "油"], "炒"],
+["鱼肉腊肠炒芥兰", null, "", "炒", "鱼 腊肠 香菇 玉米", "", "芥兰洗净，沥干。切段。茎和叶分开放。腊肠用沸水拖水，去油脂。半条切粒，另半条切片。|用食物搞拌器把鱼肉搞烂，加一大碗中，加香菇，腊肠粒，葱花和腌料。|用筷子顺一个方向，搞拌直至起胶，有弹力，约10至15分钟。|热锅，放下鱼肉，稍稍压平，用中小火把两面煎至金黄。|盛出，晾凉一点后，切粗块。加少许油，加姜片爆香。下芥兰的茎部，大火炒至微变软，加叶部炒匀。|洒下绍兴酒，加鸡汤，加少许盐，糖调味。鱼饼和腊肠片回锅。", "", "简易食谱", "咸鲜", 0, ["芥兰200克", "鲛鱼肉200克", "香菇4至5只", "腊肠1条", "葱花", "姜3至4片", "绍兴酒2茶匙", "盐", "糖", "鸡汤4汤匙", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "胡椒粉", "勾芡", "玉米淀粉2茶匙", "水2汤匙"], "炒"],
+["糯米椒炒豆腐干", null, "", "炒", "豆腐干 糯米", "", "糯米椒洗净去蒂头，切斜段，蒜切片。|豆腐干切片。锅中倒3大匙油，油热下蒜片爆香。|加豆腐干，煎3至4分钟。加水及调料炒匀，水分收干至一半。|加糯米椒炒匀，收干汤汁。", "", "Carol 自在生活", "咸鲜", 1, ["糯米椒200克", "豆腐干400克", "蒜3-4瓣", "水2大匙", "【调味料】", "盐1/3茶匙", "酱油1大匙", "糖1/2大匙"], "炒"],
+["香草蘑菇焖鸡扒", null, "", "焖", "鸡扒 蘑菇 鸡腿 洋葱 面粉 番茄", "", "用腌料，盐和黑胡椒粉把鸡扒拌匀。用中至大火，烧热平底锅，加橄榄油。放下鸡扒在平底锅上面，鸡皮先向下。|鸡扒的两面煎至金黄，每面约煎3至4分钟。鸡扒转至碟上，盖好。加黄油及蘑菇在锅中，时不时炒匀。|煮至微黄，及蘑菇干身许多，约4至5分钟。|加洋葱和蒜蓉到锅中，炒香。洒下面粉并炒匀。煮至颜色深褐及浓稠，约4至5分钟。|加茄酱，鸡汤和迷迭香，煮开后，转小火续煮。鸡扒倒回锅中，鸡皮向下，煮约25至30分钟。|翻转鸡扒的另一面，续煮至鸡扒变软，约30分钟。白饭佐食。", "", "简易食谱", "咸鲜", 0, ["橄榄油1汤匙", "鸡腿6只", "盐1/2茶匙", "黑胡椒粉1/2茶匙", "黄油2汤匙", "蘑菇100克", "洋葱1个", "蒜蓉1汤匙", "面粉2汤匙", "番茄酱2汤匙", "鸡汤1又1/2杯", "干迷迭香2茶匙", "白饭3碗", "【腌料】", "辣椒粉2又1/2茶匙", "盐2茶匙", "蒜粉2茶匙", "黑椒粉1茶匙", "洋葱粉1茶匙", "红椒粉1茶匙", "干奥勒冈1茶匙", "干百里1茶匙"], "焖"],
+["冬瓜粒泡饭", null, "", "", "冬瓜 猪肉 香菇 玉米", "", "瑶柱用水泡软后，用手撕开。|香菇用水泡软后，去蒂，切丁，或切半。猪肉用腌料拌匀。|鸡汤，分别浸香菇和瑶柱的水一起放入一深锅中，煮开后，加猪肉，冬瓜，香菇和瑶柱，续煮5分钟。|白饭先预热，分别盛入碗中。煮好的冬瓜汤连料淋在白饭上面。", "", "简易食谱", "咸鲜", 3, ["冬瓜240克", "猪肉150克", "香菇4只", "瑶柱2至3粒", "水1/2杯", "鸡汤2杯", "白饭250克", "【腌料】", "生抽1/2茶匙", "糖1/4茶匙", "玉米淀粉1/2茶匙", "菜油"], ""],
+["凤梨苦瓜鸡", null, "", "", "苦瓜 鸡 黄豆", "", "山苦瓜洗净去仔切块。烧开水，加2至3片姜片煮开。|切块的鸡肉放入焯水至变色就可以捞出。起一锅水煮开。|水开就将事先焯水好的鸡肉块及余下姜片放入。凤梨酱及米酒加入拌匀。|盖锅小火炖15分钟。切好的苦瓜下锅。|盖锅小火炖12至15分钟。", "", "Carol 自在生活", "咸鲜", 0, ["仿土鸡半只", "山苦瓜1条", "姜片7-8片", "黄豆凤梨酱300克", "【调味料】", "米酒2大匙", "盐"], ""],
+["苦瓜炒咸蛋", null, "", "炒", "咸蛋 苦瓜", "", "苦瓜洗净，切半去仔再切条状。蒜及红辣椒切末，葱切段，咸蛋去壳切末。|烧开水，水开后放入苦瓜焯水2至3分钟捞出。|锅中放2大匙油，油热下蒜末及红辣椒末小火爆香。|咸蛋末倒入小火炒1至2分钟。苦瓜加入炒匀。调料及葱段下锅炒1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["苦瓜400克", "咸蛋1颗", "蒜3-4瓣", "葱1支", "红辣椒1/2支", "【调味料】", "盐1/4茶匙", "米酒1/2茶匙", "糖1茶匙"], "炒"],
+["萝卜海带炖肉", null, "", "炖", "萝卜 海带", "", "猪梅花肉切约3厘米块状。白萝卜去皮切块、葱切大段。|干海带清水冲一下，剪刀剪成小块。白萝卜铺放在电锅内锅中最底层。|依次将猪肉块、海带及葱，姜片下锅。|调料及水下锅。用筷子略搅拌一下让调料平均。|放入电锅中，外锅1.5杯水蒸煮至跳起来。焖30分钟至肉软烂。", "", "Carol 自在生活", "咸鲜", 0, ["猪梅花肉块500克", "白萝卜1/2条", "干燥海带1片", "葱2支", "姜2-3片", "水600毫升", "【调味料】", "味醂2大匙", "酱油60毫升", "糖2大匙", "盐1/8茶匙"], "炖"],
+["韭黄牛肉水饺", null, "", "", "牛肉 绞肉 鸡蛋", "", "牛肉末再略剁一下，韭黄及葱切细段，嫩姜片切末。|牛肉末+韭黄+葱花+嫩姜末+鸡蛋放入盆中搅匀。调料加入搅匀。分数次将高汤加入打水。|材料放入盆中，冷水慢慢加，搅匀成无粉粒状态的面团。面团揉约5至6分钟至光滑。桌上洒一些中筋面粉，松弛好的面团移至桌上。|面团切长条，搓成直径约2.5厘米长条。长条平均切50个小面团，撒上些中粉避免沾粘。|用手掌根部将小面团压扁，用擀面杖慢慢将面团擀成薄片。面皮边缘处再杆薄一些。在面皮中间装上适当馅料，两边的面皮捏紧。|大锅煮水，水开后放入饺子，煮开再加1杯水煮开即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["牛肉末400克", "韭黄150克", "葱1把", "嫩姜片3片", "鸡蛋1颗", "【调味料】", "酱油2大匙", "香油2大匙", "米酒1大匙", "盐1/2茶匙", "白胡椒粉", "淀粉1大匙", "高汤50毫升", "中筋面粉300克", "冷水150-160克", "盐1/4茶匙"], ""],
+["酸萝卜炒肉末", null, "", "炒", "萝卜 肉末 泡菜", "", "从泡菜坛中取出腌好的白萝卜及辣椒。|白萝卜切1厘米丁状。泡辣椒切段，蒜切片。|锅中倒1大匙油，油热下猪肉末炒至变色。|加泡辣椒及蒜翻炒1至2分钟。加调料拌匀。|加盖中小火焖2至3分钟至汤汤收干。加酸萝卜。大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["四川泡菜250克", "猪肉末100克", "蒜2-3瓣", "【调味料】", "酱油2茶匙", "米酒2茶匙", "糖1大匙", "白胡椒1/8茶匙"], "炒"],
+["韭菜鸡蛋炒粉条", null, "", "炒", "鸡蛋 韭菜 红薯", "", "红薯粉条泡水10分钟变软。入沸水焯1至2分钟捞出。韭菜洗净切段。|鸡蛋加入米酒、盐，搅匀。锅中倒3大匙油，中火加热。|油热下蛋液，略凝固将蛋炒散。加红薯粉条炒匀。加调料炒匀。|加韭菜段，大火快炒15至20秒。", "", "Carol 自在生活", "咸鲜", 1, ["红薯粉条100克", "韭菜100克", "鸡蛋2个", "【调味料】", "米酒1茶匙", "盐1/8茶匙", "酱油1大匙", "糖1/2茶匙", "白胡椒粉"], "炒"],
+["小鱼豆豉炒苦瓜", null, "", "炒", "鱼 苦瓜", "", "苦瓜洗净去籽，切片。|苦瓜入沸水焯3至5分钟捞出。蒜切片，辣椒切段。|锅中倒1大匙油，油热下蒜及辣椒炒香。豆豉与小鱼干下锅炒1分钟。|苦瓜下锅炒1至2分钟。调料及冷水加入拌匀。|加盖小火焖约8至10分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["苦瓜350克", "小鱼干1小把", "豆豉1大匙", "蒜3-4瓣", "红辣椒1支", "冷水60克", "【调味料】", "酱油1/2大匙", "米酒1/2大匙", "盐1/4茶匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["红枣馒头", null, "", "", "红枣 面粉 牛奶", "", "300克面粉和1小匙干酵母加180克水揉匀，盖好发至两倍大。|加入150克面粉、50克牛奶、糖、油和盐，揉至光滑，再发到两倍大。|按压排气，分5份揉圆，表面划小口嵌入去核红枣。|垫纸放进蒸笼醒30至40分钟，上汽蒸15分钟，关火焖3至4分钟再揭盖。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "干酵母", "牛奶", "细砂糖", "橄榄油", "盐", "红枣"], ""],
+["节瓜香菇焖排骨", null, "", "焖", "排骨 香菇 玉米", "", "刮去节瓜外皮。切粗块。香菇泡水泡软后，用少许玉米淀粉擦涂，用水冲洗，榨干水分。|如大只，可切半。排骨用腌料腌约20分钟。|多用煲的内锅中，下油。打开“高温炒”功能。加姜和香菇爆香。|加排骨，炒至两面转色，约2分钟。洒下绍兴酒。浸香菇的水再加水至1.5杯，加煲内，加盖。|用“高压”功能煮20分钟。小心放气。打开盖，拌入节瓜。加盖用“焖”功能煮15分钟。打开盖。|转用“高温炒”功能，水收汁约三分之一，倒入汁料，煮至浓稠，拌入葱段。", "", "简易食谱", "咸鲜", 0, ["节瓜600克", "姜5至6片", "香菇4大只", "排骨375克", "绍兴酒1茶匙", "水1.5杯", "葱段", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "老抽1茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "【汁料】", "生抽1茶匙", "蚝油2茶匙", "玉米淀粉1茶匙", "水1汤匙", "香油1茶匙"], "焖"],
+["糯米椒炒豆干丁", null, "", "炒", "糯米 豆干 豆腐", "", "糯米椒去蒂，切约1厘米段状。豆腐干切约1厘米丁状。蒜切片。|锅中倒2大匙油，下蒜片炒香。|糯米椒及米酒加入炒匀。豆腐干丁下锅炒1至2分钟。|其他调料下锅，炒至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["糯米椒150克", "豆腐干300克", "蒜2瓣", "【调味料】", "米酒1茶匙", "酱油2茶匙", "盐1/2茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["皮蛋怪味鸡", null, "", "", "皮蛋 鸡胸 芝麻", "", "鸡胸肉切块。皮蛋剥壳切块，香菜切段。|葱切末，姜切末，蒜切末，红辣椒切末。|红辣椒及调料拌匀。鸡胸肉+皮蛋放入碗中。|加香菜，熟白芝麻及混合好的辛香调料拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["白切鸡鸡胸肉150克", "皮蛋1个", "香菜2-3颗", "葱1支", "姜2-3片", "蒜3-4瓣", "红辣椒1支", "熟白芝麻1大匙", "调味酱料", "芝麻酱1大匙", "酱油膏2大匙", "白醋1茶匙", "花椒粉1/4茶匙", "辣油1/2大匙", "香油1/2大匙", "糖1茶匙"], ""],
+["包菜鲜肉水饺", null, "", "", "鲜肉 包菜 绞肉 虾米", "", "500克面粉加少许盐和280毫升水揉匀，盖好醒面。|包菜切碎，虾米泡软剁碎。猪肉末拌入葱姜和调料，分次搅入高汤，再拌包菜和虾米。|面团搓条切小剂，擀成圆皮，包馅后捏牢。|水开下饺子，轻推防粘，煮沸后点凉水，继续煮到饺子鼓起、肉馅熟透。", "", "Carol 自在生活", "咸鲜", 3, ["面粉", "猪肉末", "包菜", "葱", "姜", "虾米", "酱油", "香油", "米酒", "盐", "白胡椒", "高汤"], ""],
+["茭白炒香肠", null, "", "炒", "茭白 笋", "", "香肠淋上1大匙米酒，放入蒸锅中蒸熟，晾凉切片状。|茭白去壳切滚刀块，蒜切片，辣椒切段。|锅中倒1大匙油，中火加热，油热下蒜片及辣椒炒香。|茭白下锅，加调料及1/2大匙水炒匀。|加盖焖个2至3分钟让茭白熟。加入香肠片，大火快炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["茭白300克", "香肠2条", "蒜2瓣", "辣椒1支", "【调味料】", "米酒1/2茶匙", "盐1/3茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["冻豆腐香菇煮", null, "", "煮", "香菇 豆腐", "", "完成的冻豆腐解冻退冰，多余水分挤出去除。|干香菇泡足量的冷水20至30分钟变软，去蒂切两半。|依次将水200毫升及调料下锅。|香菇加入煮开。冻豆腐下锅，加盖小火焖15至20分钟。", "", "Carol 自在生活", "咸鲜", 1, ["冻豆腐300克", "干香菇7-8朵", "水200毫升", "【调味料】", "酱油1大匙", "味霖1大匙", "盐1/3茶匙", "糖2茶匙", "柴鱼粉1/4茶匙"], "煮"],
+["三文鱼烧豆腐", null, "", "烧", "三文鱼 豆腐", "", "豆腐切块。葱切段，蒜切碎。|三文鱼去中间大骨切块，加盐、白胡椒粉拌匀腌20分钟。|锅中倒2大匙油，油热放入三文鱼煎至表面微上色盛出。|倒1大匙油，油热放入豆腐煎至表面微上色盛出。|加葱段及蒜碎中小火炒香。煎好的三文鱼及豆腐放入。|加米酒、酱油、蚝油、糖及水煮开。加盖，小火焖烧至汤汁收干剩下1/3分量。", "", "Carol 自在生活", "咸鲜", 0, ["三文鱼2片", "板豆腐200克", "葱1支", "蒜3-4瓣", "水100克", "【调味料】", "盐1/4茶匙", "白胡椒粉1/4茶匙", "米酒1大匙", "酱油1茶匙", "蚝油1茶匙", "糖1/2茶匙"], "烧"],
+["酸辣牛肉米线", null, "", "", "牛肉 肉片 米粉 萝卜 花生", "", "胡桃放入烤箱中用150℃的烤温烘烤8至10分钟，晾凉切碎。|蒜及姜切碎末，红辣椒1支切片，香菜取叶的部位。|牛肉片加上一半蒜末、姜末、辣椒酱、酱油、香油腌30分钟入味。|煮一锅开水，水开后将米线放入约煮7分钟后捞出泡冷水，等完全凉了之后捞出沥干。|沥干的米线加入胡萝卜丝、鱼露、香油、糖、金桔汁、柠檬汁及另一半蒜末，香菜末，胡桃碎拌匀。|锅中倒少许油，腌好的牛肉片及腌料汁一起快炒至熟。炒好的牛肉片及汤汁铺上拌好的米线。", "", "Carol 自在生活", "香辣", 3, ["牛肉片一盒", "泰式树薯米粉1包", "香菜1把", "蒜5-6颗", "红辣椒1支", "胡萝卜一小块刨丝", "胡桃", "泰式树薯米线拌料", "金桔2-3颗", "柠檬1颗", "辣椒酱1大匙", "鱼露1大匙", "香油1茶匙", "糖1大匙", "蒜3-4瓣", "牛肉片腌料", "蒜2瓣", "姜2片", "酱油1大匙"], ""],
+["鲜虾豆腐蒸蛋", null, "", "蒸", "鲜虾 豆腐 鸡蛋", "", "嫩豆腐切丁。虾仁加1/4茶匙盐拌匀。酱油及盐加入鸡蛋中拌匀。|加水拌匀。豆腐放入大碗中。蛋液用滤网过筛到大碗中。|表面包覆耐热保鲜模，加煮开的蒸锅中。|大火先蒸3分钟，转中小火蒸20至25分钟至蛋凝固。|虾米铺放在蒸蛋表面。放入蒸锅中大火蒸3至5分钟至虾米熟取出。|出锅前表面淋上调味酱汁，撒上葱花。", "", "Carol 自在生活", "清淡", 0, ["嫩豆腐150克", "虾仁10-12只", "鸡蛋3个", "水450毫升", "酱油1茶匙", "盐1/2茶匙", "酱油1/2大匙", "冷开水1/2大匙", "香油1/2大匙", "葱花"], "蒸"],
+["咸蛋烧豆腐", null, "", "烧", "咸蛋 豆腐", "", "咸蛋跺碎，板豆腐切约1厘米丁状。蒜切末，葱切碎。|锅中倒1大匙油，中火加热，油热下咸蛋及蒜末炒香。|加米酒再炒匀。板豆腐放入拌匀，翻炒1至2分钟。|水及调料加入拌匀。加盖小火焖4至5分钟入味。|加葱碎拌匀，烹煮1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["咸蛋1颗", "板豆腐300克", "蒜2瓣", "葱1支", "冷水50毫升", "【调味料】", "米酒1大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "糖1/4茶匙"], "烧"],
+["盐柠檬蒸鲈鱼", null, "", "蒸", "鲈鱼", "", "姜切丝，葱切丝，盐柠檬切碎。|鲈鱼身上划出2至3道斜线。米酒及咸柠檬碎抹匀在鱼身内外。|腌20分钟入味。烧开一锅水。在鱼身上放置姜丝及2/3分量的葱丝。|放入蒸锅中，大火蒸10分钟。余下葱丝放上，入锅再蒸30秒~1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鲈鱼一条", "姜2-3片", "葱1支", "【调味料】", "盐渍柠檬2-3片", "米酒1大匙"], "蒸"],
+["什锦鸡肉炒面", null, "", "炒", "鸡肉 鸡腿 萝卜 洋葱 木耳 韭菜 面条", "", "生面条放入沸水中煮熟捞出。马上用冷水冲凉。|鸡腿肉切条，加腌鸡肉调料拌匀腌15至20分钟。|胡萝卜切片，洋葱切丝，黑木耳切丝，韭菜切段。|锅中倒1大匙油，油热下鸡肉丝。翻炒至熟捞出。|胡萝卜片及洋葱丝下锅，小火翻炒3至4分钟。加黑木耳翻炒2至3分钟。加调料拌匀煮开。|鸡肉及面条加入炒匀。韭菜加入拌匀翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 3, ["韭菜3-4支", "【调味料】", "糖1茶匙水2大匙", "生面条240克"], "炒"],
+["萝卜焖鸡", null, "", "焖", "萝卜 鸡腿 香菇 玉米", "", "鸡腿洗净，沥干，切块。用腌料拌匀，腌约30分钟。|热锅或大深锅，下姜片，蒜和香菇爆香。加白萝卜和胡萝卜，炒约5分钟。|拨开萝卜，中央再加少许油，下鸡件，炒至转色，约4分钟。|加水，加盖焖至鸡件软烂，汁收干一大半。|有需要的话，加少许盐调味。洒下葱段，炒匀。", "", "简易食谱", "咸鲜", 0, ["鸡腿连骨500克", "老姜5片", "蒜3粒", "香菇4只", "白萝卜370克", "胡萝卜2条", "水3/4量杯", "葱段", "【腌料】", "生抽1汤匙", "蚝油2茶匙", "糖1茶匙", "玉米淀粉1茶匙", "盐1/4茶匙", "绍兴酒1茶匙", "胡椒粉", "香油", "勾芡", "水2汤匙"], "焖"],
+["丝瓜烧面筋", null, "", "烧", "面筋 丝瓜", "", "丝瓜去皮对切再切厚约1厘米片状。锅中倒1大匙油，油热下姜片炒香。|加丝瓜，炒匀。加调料炒匀。加水煮开。|加盖，中小火焖3分钟至丝瓜半软。油炸面筋加入拌匀。|加盖，小火焖2至3分钟至面筋软。", "", "Carol 自在生活", "咸鲜", 1, ["丝瓜一条", "油炸面筋50克", "姜2-3片", "水50克", "【调味料】", "盐1/3茶匙", "白胡椒粉"], "烧"],
+["培根炒韭菜", null, "", "炒", "韭菜 培根", "", "培根切小段，韭菜洗净切5厘米段状。|锅里放1大匙油，油热下培根小火炒2至3分钟。|下韭菜炒匀。调料加入拌匀。大火炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["培根50克", "韭菜250克", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙", "水1大匙"], "炒"],
+["香菇肉丁油饭", null, "", "", "香菇 虾 萝卜 糯米", "", "猪胛心肉加入米酒、酱油拌匀腌20分钟。干香菇泡水15分钟变软、干虾仁洗净。|变软的干香菇切条、红葱头切薄片、胡萝卜切小丁。长糯米洗净沥干。|锅中倒入4至5大匙香油，姜片及红葱头下锅，中火炒香。加猪肉丁翻炒至变色。|萝卜干、胡萝卜丁、香菇条及虾仁干放入，中火翻炒2至3分钟。加长糯米炒匀。|加酱油、米酒、盐、香菇粉、白胡椒粉、五香粉及水拌匀，中火煮开。|加盖，转小火焖煮12分钟，关火再焖20分钟。焖好开盖将糯米饭上下翻均匀，焖10分钟。", "", "Carol 自在生活", "咸鲜", 3, ["猪胛心肉300克", "干香菇5-6朵", "虾仁干40克", "胡萝卜60克", "萝卜干50克", "姜4-5片", "红葱头2-3个", "长糯米600克", "水540克", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "香菇粉1/3茶匙", "白胡椒粉1/8茶匙", "五香粉1/8茶匙"], ""],
+["焗鸡腿配白酒蘑菇汁", null, "", "焗", "鸡腿 蘑菇 土豆 青豆 培根 洋葱 面粉", "", "土豆切块，拌橄榄油和黄油，200℃烤20至25分钟。|鸡腿用盐和胡椒调味，每面煎2至3分钟。移入土豆烤盘再烤15至20分钟至鸡肉熟透。|锅里炒香培根和洋葱，加蘑菇炒软，撒面粉炒匀。|倒白葡萄酒和鸡汤煮开，加入青豆和百里香，煮到汁浓，淋在鸡腿和土豆上。", "", "简易食谱", "咸鲜", 0, ["鸡腿", "土豆", "青豆", "培根", "洋葱", "蘑菇", "面粉", "白葡萄酒", "鸡汤", "橄榄油", "黄油", "百里香", "盐", "黑胡椒"], "焗"],
+["酸豆角炒豆皮", null, "", "炒", "豆角 豆皮 豇豆", "", "酸豆角切1厘米段状。豆皮切小丁，红辣椒切段。|锅中倒约2大匙油，油热下红辣椒炒香。|加豆皮翻炒3至4分钟，加盐及白胡椒拌匀。|加酸豆角翻炒1至2分钟，加糖再炒30秒。", "", "Carol 自在生活", "咸鲜", 1, ["酸豆角300克", "豆皮2片", "红辣椒2支", "【调味料】", "盐1/2茶匙", "白胡椒1/8茶匙", "糖1/2大匙"], "炒"],
+["青椒炒鸡丁", null, "", "炒", "鸡丁 青椒 鸡腿", "", "去骨鸡腿肉切小块。加酱油、米酒、白胡椒粉、淀粉拌匀腌15至20分钟入味。|红辣椒切段，蒜切片。青椒洗净去籽，切块。|锅中倒3大匙油，油热下蒜片及红辣椒炒香。|腌好的鸡肉下锅，中大火翻炒2至3分钟至7至8分熟捞出。|加青椒快速炒匀。加调料及1大匙水，中火翻炒1至2分钟。|鸡肉下锅，大火翻炒1分钟至鸡肉全熟。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿2支", "红辣椒1-2支", "蒜3-4瓣", "青椒1个", "【调味料】", "酱油1大匙", "米酒1大匙", "白胡椒粉", "淀粉1/2茶匙", "酱油1茶匙", "盐1/4茶匙", "糖1/2茶匙"], "炒"],
+["家常萝卜焖饭", null, "", "焖", "萝卜 香菇 虾米 五花肉 肉片", "", "白米洗净，沥干水。白萝卜去皮刨粗丝。干香菇泡水变软，切小丁。|五花肉片切细条，红葱头去皮切碎。锅中倒3大匙油，油热下红葱头炒至微金黄。|加五花肉，中小火炒至出油。香菇及虾米下锅，中火翻炒1至2分钟。|加白萝卜丝，中火翻炒2至3分钟。加白米炒匀。调料及水加入拌匀，煮开关火。|材料倒入电饭锅内胆。选择标准煮饭模式。|时间到，饭上下翻搅，焖30分钟。出锅前撒上些许葱装饰。", "", "Carol 自在生活", "咸鲜", 3, ["白米2杯", "白萝卜300克", "干香菇3-4朵", "虾米15克", "五花肉片100克", "红葱头5-6个", "水340克", "【调味料】", "米酒1大匙", "酱油1大匙", "蚝油1大匙", "五香粉1/8茶匙", "盐1/2茶匙"], "焖"],
+["开心果蘑菇鸡卷", null, "", "", "蘑菇 鸡", "", "黄油炒软洋葱、西芹和蘑菇，加白葡萄酒煮1分钟，盛出放凉。|拌入开心果碎、鸡蛋和面包糠调成馅。鸡肉摊开撒盐、胡椒，铺馅卷紧，用棉线扎好。|烤盘铺土豆、洋葱和百里香，放鸡卷，200℃烤约20分钟上色。|降至180℃再烤45至60分钟，确认鸡卷中心和馅料都熟透，静置后切片。|烤盘汁加鸡汤和白葡萄酒煮至减半，用淀粉水收浓，浇在鸡卷上。", "", "简易食谱", "咸鲜", 0, ["去骨整鸡", "洋葱", "西芹", "土豆", "蘑菇", "开心果", "鸡蛋", "面包糠", "黄油", "鸡汤", "白葡萄酒", "百里香", "盐", "黑胡椒", "淀粉"], ""],
+["油焖茭白", null, "", "油焖", "茭白 笋", "", "茭白去壳洗净。切滚刀块。锅里放入1大匙油及1/2大匙香油。|下油温热就将茭白翻炒3分钟。依次将调料及高汤加入拌匀煮开。|加盖小火焖10分钟至汤汁收干到剩下1/4。用淀粉水勾薄芡。", "", "Carol 自在生活", "咸鲜", 1, ["茭白600克", "【调味料】", "香油1/2大匙", "酱油1.5大匙", "黄糖1茶匙", "高汤100毫升", "淀粉1/2茶匙", "冷开水1茶匙"], "油焖"],
+["黑胡椒西兰花炒鸡丁", null, "", "炒", "鸡丁 西兰花 鸡胸", "", "鸡胸肉切丁。加米酒、酱油、蚝油、淀粉搅匀腌15分钟。|青花菜洗净，切小朵。入沸水焯1分钟捞出。锅中倒食用油，油热下腌好的鸡肉。|中大火翻炒3至4分钟至熟。加烫过的青花菜炒匀。加酱油、盐、黑胡椒粉炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉150克", "青花菜1/2个", "米酒2茶匙", "酱油2茶匙", "蚝油1/2茶匙", "淀粉1茶匙", "酱油1茶匙", "盐1/8茶匙", "黑胡椒粉1/4茶匙"], "炒"],
+["栗子鸡煲仔饭", null, "", "煲", "木耳 香菇 鸡腿 鸡肉 玉米", "", "泡软的木耳丝放入沸水中，煮约5分钟。捞出。栗子去壳去衣。香菇用腌料拌匀。|鸡腿肉切粗条，用腌料拌匀。静置20分钟。拌入木耳丝和香菇。|白米用水洗净。加瓦煲中。加水和浸香菇的水。|加盖，大火煮开后，转中火煮约10分钟。见水开始收干。随即加鸡腿肉，木耳和香菇。|盖好，续煮20分钟。关火，不要打开盖。继续焗多10分钟。|打开盖，用筷子拌匀，洒下葱段。", "", "简易食谱", "咸鲜", 3, ["木耳丝1汤匙", "栗子12粒", "香菇4只", "鸡腿肉160克", "白米1电饭煲杯155克", "水2电饭煲杯", "葱段", "香菇腌料", "生抽1茶匙", "玉米淀粉1/4茶匙", "糖1/4茶匙", "油1/2茶匙", "【鸡肉腌料】", "生抽1茶匙", "老抽1/4茶匙", "蚝油1茶匙", "糖1/4茶匙", "绍兴酒1茶匙", "玉米淀粉1/2茶匙", "姜汁1/4茶匙", "香油1/2茶匙"], "煲"],
+["腊肠鱼肉酿节瓜环", null, "", "酿", "腊肠 鱼 香菇", "", "腊肠用热水略煮2至3分钟。捞出。待10分钟。切半。半条切粒，另半条切斜片。|香菇切小丁。置鱼肉于一深盘中。加腊肠粒，香菇，葱花和腌料。顺着一个方向拌匀。|节瓜刮去外皮，切段约3厘米/1吋厚。鱼肉填入节瓜环中。用湿匙羹稍抹平表面。热锅。|放下节瓜环，中火略煎香底部。加鸡汤，加盖煮至节瓜软烂，汤汁收干一大半。|加腊肠片在节瓜表面上。煮片刻。盛出节瓜环。加芡汁入汤汁中。|淋在节瓜环上，用香菜装饰。", "", "简易食谱", "咸鲜", 0, ["节瓜600克", "鱼肉200克", "美心特瘦鲜肉腊肠1条", "香菇2只", "葱1条", "鸡汤200毫升", "香菜", "【腌料】", "生抽1/2茶匙", "水2茶匙", "盐1/8茶匙", "胡椒粉", "芡汁", "生抽1茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "水1汤匙", "香油"], "酿"],
+["香菇酿豆腐", null, "", "酿", "香菇 豆腐 竹笋 鸡蛋 玉米 青菜", "", "板豆腐用重物压1小时出水。豆腐压出来的水分倒掉，用叉子压成泥状。|新鲜香菇洗净，蒂切掉剁成末，熟竹笋切末，姜切末。|香菇蒂末，竹笋末，姜末，鸡蛋液，玉米粉及调料加入豆腐泥中拌匀。|香菇中抹上些许玉米粉。豆腐泥填入香菇中。完成的成品，表面用枸杞装饰。盘放至大盘子中，大火蒸10分钟。|锅里放1大匙油将姜片炒香。加洗净切段的豆苗。加少许盐调味快速翻炒2至3分钟。炒好的豆苗铺放在盘子中。|蒸好的香菇豆腐盘中的汤汁下锅，香菇排放在豆苗上。锅中汤汁煮开，用淀粉水勾薄芡，淋在香菇豆腐上。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐200克", "熟竹笋100克", "鸡蛋液25克", "玉米粉3大匙", "姜1片", "枸杞1小把", "新鲜香菇20朵", "【调味料】", "酱油1/2茶匙", "盐1/3茶匙", "香油1大匙", "白胡椒粉1/8茶匙", "铺底青菜", "豆苗200克", "姜1片", "【调味料】", "盐1/8茶匙", "淀粉水1茶匙"], "酿"],
+["甜豌豆炒腊肉", null, "", "炒", "豌豆 腊肉", "", "青蒜及红辣椒切斜段。甜豌豆摘去头尾及侧边的粗丝。|入沸水焯1至2分钟捞出。马上冲冷水冷却。|锅中倒1/2大匙油，油热下红辣椒翻炒1至2分钟。|加腊肉片，中火翻炒3至4分钟。|加甜豌豆及调料中大火炒匀。加青蒜大火翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["腊肉150克", "青蒜1支", "红辣椒2根", "甜豌豆300克", "【调味料】", "米酒1大匙", "盐1/4茶匙", "糖1/4茶匙"], "炒"],
+["九层塔豆渣鸡蛋饼", null, "", "", "鸡蛋 面粉", "", "九层塔洗净摘去硬梗，切末。材料放入盆中，加调料及水。|搅匀成类似豆腐泥般的糊状。平底锅热锅后淋上约1/2大匙油。|豆渣面糊舀入压成小圆饼状。|中小火约煎2至3分钟待面饼固定再翻面。两面都煎至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["熟豆渣200克", "中筋面粉100克", "鸡蛋1颗", "水140克", "九层塔1小把", "【调味料】", "盐1/2茶匙", "白胡椒粉1/4茶匙"], ""],
+["肉末蒸滑豆腐", null, "", "蒸", "肉末 豆腐 香菇", "", "香菇泡水泡软。榨干水分，切粒。|猪肉末用腌料拌匀，腌约20分钟。豆腐切块，放在深碟中。|下锅，大火隔水蒸至热，约8分钟。与此同时，用另一只锅。中大火，热锅。爆香干葱碎。|下香菇粒，炒香。加猪肉末，煮至转色。|期间把猪肉末弄散。加玉米粒。加鸡汤。煮至猪肉末熟透。汁收干三分一。|加汁料，拌匀/煮至浓稠。加葱花。淋在蒸热的豆腐上面。", "", "简易食谱", "咸鲜", 0, ["滑豆腐1盒300克", "肉末90克", "干葱1粒", "香菇1至2只30克", "玉米粒30克", "鸡汤150毫升", "葱花", "【腌料】", "姜蓉1茶匙", "低盐生抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "油1/2茶匙", "胡椒粉", "【汁料】", "蚝油1茶匙", "低盐生抽2茶匙", "水1汤匙", "玉米淀粉1茶匙", "香油"], "蒸"],
+["芝麻黄瓜", null, "", "", "芝麻 黄瓜", "", "黄瓜洗净切条状。撒上盐拌匀。|静置30分钟自然出水，多余的水倒掉。|熟白芝麻放入磨钵中磨碎。余下调料倒入黄瓜中拌匀。|芝麻加入拌匀。冷藏腌2至3小时入味。", "", "Carol 自在生活", "咸鲜", 1, ["黄瓜2条", "熟白芝麻1大匙", "【调味料】", "盐1/4茶匙", "酱油1/2茶匙", "糖1/2茶匙", "香油1/2大匙"], ""],
+["白菜鲜菇蒸鸡", null, "", "蒸", "白菜 鸡腿 鸡肉", "", "去骨鸡腿肉切块，白菜洗净切大块，金珍菇去尾端洗净切段，葱切大段。|腌鸡肉调料，姜片及葱段加入鸡腿块中拌匀，腌30分钟入味。|依次将白菜及金珍菇铺放在电锅内锅中。|淋上调料用筷子大致拌匀。腌好的鸡腿铺放在表面。|放入电锅中，外锅一杯水蒸煮至跳起来，焖30分钟。|出锅前略将鸡肉及蔬菜拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿肉450克", "白菜350克", "金珍菇200克", "姜2-3片", "葱1支", "盐1/4茶匙", "米酒1大匙", "淀粉1茶匙", "【调味料】", "盐1/4茶匙", "米酒1/2大匙", "酱油1/2大匙", "白胡椒粉1/8茶匙", "糖1/4茶匙"], "蒸"],
+["黑胡椒包菜煎包", null, "", "煎", "包菜 面皮 面粉 绞肉", "", "300克面粉加190克水、酵母、糖、盐和油揉匀，发至两倍大。|蒜末和肉末炒散，加米酒、酱油、盐炒干放凉，包前拌入包菜碎和粗黑胡椒。|面团排气分10份，松弛15分钟，擀圆包馅，捏成椭圆形。|少油中小火加盖煎，底面变黄后翻面，最后把侧面也煎熟。", "", "Carol 自在生活", "咸鲜", 3, ["包菜", "猪肉末", "蒜", "黑胡椒", "米酒", "酱油", "面粉", "酵母", "糖", "盐", "油"], "煎"],
+["蟹肉条炒娃娃菜", null, "", "炒", "蟹肉 娃娃菜 芥菜", "", "娃娃菜洗净，切片。锅中倒1大匙油，油热下姜片中火炒香。|娃娃菜倒入中火翻炒2至3分钟。加调料拌匀。加高汤煮开。|加盖小火焖2至3分钟至娃娃菜熟。蟹肉条及米酒下锅。|大火翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["蟹肉条100克", "娃娃菜300克", "姜2-3片", "高汤120克", "【调味料】", "盐、白胡椒粉、米酒1大匙"], "炒"],
+["酸菜烧豆腐", null, "", "烧", "酸菜 豆腐", "", "酸菜泡水15至20分钟，多余盐份洗去。酸菜挤干多余水分，切碎。|蒜切碎，辣椒切小段。豆腐切约1厘米厚片。|炒锅倒3至4大匙油，油热下豆腐。中火煎至两面金黄盛出。|锅中再倒约1大匙油，油热下蒜及辣椒炒香。|加酸菜，中火翻炒1分钟。加水调味后煮开。煎好的豆腐下锅，轻轻翻动拌匀。|加盖小火焖煮8至10分钟至汤汁收干到剩下1/4。", "", "Carol 自在生活", "咸鲜", 1, ["酸菜100克", "盒装家常豆腐300克", "蒜5-6瓣", "辣椒1支", "水100克", "【调味料】", "酱油2茶匙", "蚝油1茶匙", "糖2茶匙", "白胡椒1/8茶匙"], "烧"],
+["清蒸豆腐肉末", null, "", "清蒸", "豆腐 肉末 鸡蛋 玉米", "", "豆腐用厨房纸，或用干净毛巾吸干水分。|用大匙羹压烂。加猪肉末，鸡蛋和调料拌匀。|下锅，大火隔水蒸约12至15分钟。|时间视乎所用的碟的大小而定。猪肉末转色。洒下葱花。", "", "简易食谱", "清淡", 0, ["豆腐200克", "猪肉末100克", "鸡蛋1只", "葱花", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "盐1/4茶匙", "胡椒粉"], "清蒸"],
+["豆皮鲜肉馄饨", null, "", "", "鲜肉 豆皮 肉馅 青菜 紫菜", "", "葱切丝，姜片切细丝。葱段及嫩姜放入50克水中，用手抓揉将汁液挤出做成葱姜水，葱姜水中的葱姜滤掉。|猪肉末用菜刀仔细剁成泥状，至上劲。调料，30克葱姜水加入肉泥中拌匀。|鸡蛋顶部剥开一个小孔，蛋白加入拌匀。豆皮一张平均切4等份。|每一小张腐皮中央放上鲜肉馅，豆皮对折在手中捏一下包紧煮制。|青菜洗净切段，加500克沸水中焯水1至2分钟捞出。碗中放入海苔丝、调料、沸水及烫好的青菜。|另烧开水，水开后放入豆皮馄饨，中火煮4至5分钟至馄饨熟。捞出放入汤中。", "", "Carol 自在生活", "咸鲜", 3, ["滑嫩鲜肉馅", "猪肉末300克", "葱2支", "姜2-3片", "水50克", "蛋白1个", "【调味料】", "酱油1大匙", "米酒1大匙", "盐1/4茶匙", "白胡椒粉1/4茶匙", "香油1茶匙", "淀粉1大匙", "馄饨汤配料", "青菜2-3棵", "海苔丝一小把", "酱油1茶匙", "白胡椒粉", "沸水300克"], ""],
+["菠菜鸡肉卷", null, "", "", "鸡肉 菠菜 鸡胸 培根 洋葱 鸡蛋", "", "菠菜跺碎，挤去多余水分，培根，洋葱及蒜切末。内馅材料放入盆中拌匀。|鸡胸肉撒上盐，略揉一下腌15至20分钟。|鸡胸肉横剖成薄片状。菠菜馅均匀铺放在鸡肉片上。鸡肉卷起来成柱状。用棉线将鸡肉卷扎紧。|锅中倒约1/2大匙油，油热下鸡肉卷煎至表面变色。烤盘上铺一张铝箔纸，铺上1/4颗切条洋葱。|鸡肉卷放在洋葱条上。送入预热至200℃的烤箱烤30分钟至熟。|棉线拆除，切片淋上蔓越莓酱汁。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉2块", "盐1/2茶匙", "菠菜200克", "培根100克", "洋葱1/4颗", "蒜2瓣", "鸡蛋1颗", "奶油15克", "面包粉60克", "盐1/4茶匙", "黑胡椒粉1/8茶匙", "淋酱", "蔓越莓果酱2大匙", "红酒醋1大匙"], ""],
+["小葱皮蛋拌豆腐", null, "", "拌", "皮蛋 豆腐", "", "葱切小段，蒜磨泥。豆腐用冷开水冲洗净，切丁状。|皮蛋用沾冷开水的刀切小块。蒜泥与调料拌匀。|豆腐及皮蛋铺放在盘中，撒上葱花。浇淋上蒜泥酱汁。", "", "Carol 自在生活", "咸鲜", 1, ["葱1支", "蒜3-4瓣", "豆腐400克", "皮蛋2个", "酱油1大匙", "乌醋1大匙", "香油1大匙", "糖2茶匙"], "拌"],
+["肉末粉丝茄子煲", null, "", "煲", "粉丝 肉末 茄子", "", "粉丝泡水5至10分钟变软，切段。|姜切末、蒜切末、葱切小段、红辣椒切末。茄子切约4厘米段状，切4等分呈条状。|锅中倒2大匙油，油热下猪肉末炒散至变色。|加姜末、蒜末、葱及红辣椒，中小火炒1至2分钟。|加茄子及水拌匀。加盖，中火焖3分钟。加调料炒匀。|加粉丝拌匀，小火煮2至3分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["茄子1条", "粉丝1把", "姜1片", "蒜2-3瓣", "葱2-3支", "红辣椒1支", "猪肉末80克", "水150毫升", "【调味料】", "米酒1大匙", "酱油1.5大匙", "辣豆瓣酱1大匙", "糖1茶匙"], "煲"],
+["雪菜鲜肉包", null, "", "", "鲜肉 雪菜 绞肉 鸡蛋", "", "面粉和老面加酵母、牛奶、糖及油揉成光滑面团，发到两倍大。|雪菜洗净切碎。肉末加葱姜、鸡蛋、生抽、米酒、香油、白胡椒和淀粉搅匀，再拌入雪菜。|面团排气分12份，擀成薄边厚心的皮，包馅收口，放蒸笼二次醒发。|中火蒸约12分钟至肉馅熟透，关火焖几分钟再揭盖。", "", "Carol 自在生活", "咸鲜", 3, ["雪菜", "猪肉末", "葱", "姜", "鸡蛋", "生抽", "米酒", "香油", "白胡椒", "淀粉", "面粉", "老面", "牛奶", "糖", "酵母", "油"], ""],
+["小鱼花生", null, "", "", "鱼 花生", "", "葱切葱花、辣椒切小段、蒜剁碎。小鱼干冲水冲干净，沥干。|沥干的小鱼干下锅。中小火翻炒约8至10分钟，至鱼干水分炒干。|锅中倒约200毫升的油，冷油时就将花生下锅。|开中小火，边炸边翻动。炸至上色捞出，沥干油。|多余的油倒出，锅中留约1大匙油。葱花、辣椒、蒜末下锅，中小火炒香。加调料炒匀。|小鱼干及花生下锅，中火翻炒1至2分钟至均匀。装入干净容器冰箱冷藏保存。", "", "Carol 自在生活", "咸鲜", 0, ["小鱼干100克", "花生米60克", "葱1-2支", "辣椒2支", "蒜3-4瓣", "【调味料】", "酱油1.5大匙", "糖2大匙"], ""],
+["胡萝卜炒木耳", null, "", "炒", "木耳 胡萝卜", "", "胡萝卜及黑木耳切细丝。锅中倒1.5大匙，油热下胡萝卜丝。|小火翻炒3至4分钟至胡萝卜丝软。加黑木耳丝炒匀。加调料及水。|加盖中小火焖5至6分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜300克", "黑木耳150克", "水50克", "【调味料】", "盐1/2茶匙", "酱油1/2大匙", "糖1/2茶匙", "香油1茶匙"], "炒"],
+["盐炒葱花鸡肉片", null, "", "炒", "鸡肉 肉片 鸡胸 芝麻", "", "鸡胸肉逆纹切薄片。加腌鸡肉调料拌匀腌30分钟。|葱洗净沥干，切约0.5厘米段状。|锅中放1.5大匙油，油热下腌好的鸡肉片炒熟。|葱花及调料下锅炒匀。熟白芝麻加入拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉2块", "葱3-4支", "熟白芝麻1大匙", "米酒1大匙", "盐1/4茶匙", "白胡椒粉1/4茶匙", "淀粉1茶匙", "【调味料】", "盐1/4茶匙", "味醂1/4茶匙"], "炒"],
+["水煎香葱豆腐卷", null, "", "煎", "香葱 豆腐 面皮 面粉", "", "面粉加水、糖、盐和酵母揉成团，发至两倍大。|豆腐沥干切丁，加葱花、蚝油、胡椒和少许盐拌匀。|面团排气擀成薄片，摊馅卷起切段，收口朝下略醒。|少油先煎底部，沿锅边加面粉水，盖锅小火焖8至10分钟，收干水分煎黄。", "", "Carol 自在生活", "咸鲜", 3, ["葱", "豆腐", "蚝油", "盐", "白胡椒", "面粉", "糖", "酵母", "油"], "煎"],
+["西兰花炒虾仁", null, "", "炒", "虾仁 西兰花 萝卜", "", "虾仁用少许盐拌匀放置5分钟，盐洗去，用餐巾纸将水分吸干。|虾仁加入米酒、盐、淀粉拌匀腌15至20分钟。蒜切片，葱切段。胡萝卜切片。|青花菜洗净切小块，入沸水焯40至50秒捞出。锅中放2大匙油，油热下虾仁炒熟捞出。|姜片、葱及蒜片放入1至2分钟炒香。胡萝卜片下锅，中小火炒2分钟。|加青花菜及盐、白胡椒粉、绍兴酒中的盐及白胡椒粉中大火炒匀。|虾仁及盐、白胡椒粉、绍兴酒中的绍兴酒加入大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["虾仁150克", "青花菜1颗", "胡萝卜60克", "姜2-3片", "蒜2-3瓣", "葱2支", "【调味料】", "米酒1.5茶匙", "盐1/4茶匙", "淀粉1茶匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "绍兴酒1/2大匙"], "炒"],
+["韭菜炒豆腐干", null, "", "炒", "豆腐干 韭菜", "", "韭菜切约4厘米段状，豆腐干横剖成两半切条状，红辣椒切小段，蒜切片。|锅中倒2大匙油，油热下豆腐干半煎半炸至金黄。|红辣椒及蒜下锅，翻炒2至3分钟。韭菜加入拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["韭菜100克", "豆腐干200克", "红辣椒1支", "蒜2瓣", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["豆角肉末炒蛋", null, "", "炒", "豆角 肉末 青豆 鸡蛋 玉米", "", "青豆角洗净，抹干水分。切小丁。猪肉末用腌料拌匀。|腌10分钟。打散鸡蛋，加水和盐拌匀。|中火热锅，加青豆粒，炒至转色。|加猪肉末，炒至转色并熟透。加打散拌匀的鸡蛋。|炒至刚凝固就可关火，余温会续煮的。切勿把蛋煮过头。", "", "简易食谱", "咸鲜", 0, ["青豆角90克", "猪肉末100克", "鸡蛋3只", "水2汤匙", "盐1/8茶匙", "【腌料】", "酱油1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "油1茶匙"], "炒"],
+["什锦蔬菜肉丝炒面", null, "", "炒", "肉丝 包菜 木耳 萝卜 香菇 芹菜 面条", "", "包菜切粗丝、黑木耳切丝、胡萝卜切丝、香菇切片、芹菜切段、蒜切片。|猪肉丝加入酱油、米酒、淀粉拌匀腌15分钟。干面条放入沸水中烹煮4至5分钟。|锅中倒约2大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|倒1大匙油，加蒜片炒香。黑木耳及胡萝卜丝下锅，中小火翻炒2至3分钟。|加鲜香菇及包菜，中火翻炒3至4分钟。加盐、白胡椒粉、酱油、糖及事先炒好的肉丝拌匀。|煮好的面条下锅。中大火将材料与面条炒匀。", "", "Carol 自在生活", "咸鲜", 3, ["猪肉丝100克", "包菜220克", "黑木耳2-3片", "胡萝卜1/3个", "鲜香菇2-3朵", "芹菜1颗", "蒜2-3瓣", "干燥面条180克", "【调味料】", "酱油1茶匙", "米酒1茶匙", "淀粉1茶匙", "盐3/4茶匙", "白胡椒粉1/8茶匙", "酱油1大匙", "糖1/2茶匙"], "炒"],
+["肉末蛋豆腐", null, "", "", "肉末 豆腐 鸡蛋", "", "蛋豆腐切块。葱切葱花、蒜及姜切末。锅中倒2大匙油，油热下肉末。|将肉末炒散至变色。姜末、蒜末及葱花倒入炒匀。调料及水下锅，小火煮开。|蛋豆腐倒入拌匀，加盖焖煮3至4分钟让蛋豆腐入味。|加淀粉水勾薄芡。", "", "Carol 自在生活", "咸鲜", 0, ["鸡蛋豆腐400克", "猪肉末100克", "葱1支", "蒜3-4瓣", "姜2片", "水150克", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/4茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙", "淀粉1茶匙", "水1茶匙"], ""],
+["鲜香菇炒包菜", null, "", "炒", "包菜 香菇", "", "包菜洗净，撕成小块。新鲜香菇快速冲洗，切片。|锅中倒2大匙油，油热下鲜香菇炒匀。|加盖小火焖2至3分钟让鲜香菇焖软。加包菜炒匀。|加水及调料翻炒2至3分钟让至包菜软。", "", "Carol 自在生活", "咸鲜", 1, ["包菜3-4叶", "新鲜香菇7-8朵", "【调味料】", "盐1/2茶匙", "酱油1/2茶匙", "糖1/4茶匙"], "炒"],
+["泡菜炒羊肉", null, "", "炒", "羊肉 泡菜 洋葱 肉片", "", "火锅片取出解冻，洋葱切条状。泡菜切小块。|锅中热3大匙油，下洋葱炒香约2至3分钟。|下肉片翻炒至变色。泡菜下锅炒1至2分钟。", "", "Carol 自在生活", "香辣", 0, ["冷冻羊肉火锅片一盒200克", "洋葱1/2颗", "韩国泡菜120克"], "炒"],
+["鲜虾煎饺", null, "", "煎", "鲜虾 面皮 面粉", "", "300克面粉和100克全麦粉加盐，拌入230克热水，稍凉揉光，醒1小时。|白菜切碎加盐腌15分钟，挤干。虾米泡软剁碎，和肉末、葱姜、鸡蛋及调料拌匀，分次搅入高汤，最后拌白菜。|面团分24份擀圆，每张放肉馅和一只虾仁，捏紧边缘。|锅内刷油摆入饺子，加少量水，盖锅中火煎焖5至6分钟。|确认虾肉和馅心熟透，开盖小火煎至底部金黄酥脆。", "", "Carol 自在生活", "咸鲜", 0, ["面粉", "全麦粉", "猪肉末", "大白菜", "虾仁", "葱", "姜", "虾米", "鸡蛋", "酱油", "香油", "米酒", "盐", "白胡椒", "淀粉", "高汤", "油"], "煎"],
+["香菇土豆烧鸡腿", null, "", "烧", "鸡腿 香菇", "", "鸡腿骨切两半，加酱油、米酒拌匀腌15分钟。|干香菇泡冷水10分钟变软，捞出对切。葱切段，蒜去皮。洋芋去皮，切滚刀块。|锅中倒2大匙油，油热下葱、蒜及姜片炒香。|加鸡腿，中火煎至两面金黄。香菇及洋芋下锅，中火翻炒2至3分钟。|加酱油、米酒、糖、水拌匀煮开。|加盖中喜火焖30至40分钟至汤汁收干。盛盘撒上些许葱花装饰。", "", "Carol 自在生活", "咸鲜", 0, ["鸡大腿骨2只", "干香菇6-7朵", "洋芋1个", "姜2-3片", "葱1支", "蒜7-8瓣", "【调味料】", "酱油1.5大匙", "米酒1.5大匙", "酱油3大匙", "米酒1大匙", "糖1.5大匙", "水150毫升"], "烧"],
+["油淋芦笋", null, "", "油淋", "芦笋", "", "芦笋洗净，尾部的硬皮用括刀或小刀刨下来。|煮开一锅水，水中添加1/2茶匙盐。|水开后放入芦笋焯水约40秒捞出。马上放入装了冰块的冷开水中散热。|完全冷透捞出，对切排放在盘子中。红辣椒切末、姜切末、蒜切末。|锅中倒2大匙油，油热下红辣椒末、姜末及蒜末炒香。|加酱油、糖及水拌匀煮开。淋在芦笋上方。", "", "Carol 自在生活", "咸鲜", 1, ["芦笋200克", "水800毫升", "盐1/2茶匙", "油淋酱料", "红辣椒1支", "蒜3-4瓣", "姜2-3片", "酱油1大匙", "盐1/8茶匙", "糖1/2茶匙", "水3大匙"], "油淋"],
+["菠菜炒培根蛋", null, "", "炒", "菠菜 培根 鸡蛋", "", "鸡蛋打散加入蛋液调料拌匀。菠菜洗净切段。培根切条。|锅中倒1大匙油，油热下培根片，中小火炸出油脂。|加菠菜及调料，中大火翻炒2至3分钟至菠菜半熟。|加蛋液，中火略煮2至3分钟至蛋液半熟状态。大火快炒1分钟均匀。", "", "Carol 自在生活", "咸鲜", 0, ["菠菜250克", "鸡蛋2颗", "培根2片", "盐1/4茶匙", "酱油1/2茶匙", "糖1/4茶匙", "【调味料】", "盐1/4茶匙"], "炒"],
+["云南芝麻破酥包", null, "", "", "芝麻 面粉 牛奶", "", "低筋粉加油揉成油酥，包好冷藏。黑芝麻粉和糖粉加少量油调成馅。|170克中筋粉、30克低筋粉加50克老面、110克牛奶和酵母、糖、盐、油揉光发酵。|面团排气包住油酥，擀开卷起，松弛10分钟，再擀卷一次。|分成小份，擀圆包芝麻馅，捏紧收口，醒发40分钟。|中火蒸12分钟，关火焖8至10分钟再揭盖。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "低筋面粉", "老面", "牛奶", "酵母", "黑芝麻粉", "糖粉", "盐", "油"], ""],
+["土豆粉蒸排骨", null, "", "粉蒸", "排骨 土豆", "", "猪小排加入调料拌匀腌30分钟。土豆去皮切块。|腌好的猪小排加入蒸肉粉及水拌匀。|土豆铺放在碗中，上方铺放猪小排及蒸肉粉。|大火蒸1小时至猪小排软。出锅前撒上些许葱花。", "", "Carol 自在生活", "咸鲜", 0, ["猪小排300克", "土豆1个", "蒸肉粉50克", "水3大匙", "葱1支", "【调味料】", "米酒1.5大匙", "酱油1大匙", "辣豆瓣酱1.5大匙"], "粉蒸"],
+["酸菜笋丝", null, "", "", "酸菜 笋 菜心", "", "酸笋丝洗净，泡冷水7至8小时。烧开水，下泡好的笋丝煮3至5分钟捞出。|酸菜心切小块。鸡高汤材料全部下锅，小火熬1小时。|熬好的高汤将汤汁滤出。依次将姜片，酸菜心，下笋丝及调料煮开。|加盖转成小火焖1.5小时。", "", "Carol 自在生活", "咸鲜", 1, ["酸笋丝300克", "酸菜心100克", "姜3-4片", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "鸡骨架2付", "冷水1500毫升", "姜2-3片", "葱2支"], ""],
+["香菇肉松烩日本豆腐", null, "", "烩", "香菇 豆腐 猪肉 绞肉 青椒 玉米", "", "猪肉用腌料拌匀。日本豆腐切件，两面洒点盐。|放在烧热平底易洁锅中，用少许油，煎至两面金黄。|加1汤匙油，爆香蒜蓉，下免治猪肉和香菇炒熟，加青椒粒炒一会。|加调料煮至汁收干些，勾芡，淋在豆腐上，洒下葱花和红椒粒。", "", "简易食谱", "咸鲜", 0, ["日本豆腐1条250克", "免治猪肉55克", "青椒1/4个", "香菇2只", "蒜蓉1/2茶匙", "红辣椒", "【腌料】", "生抽1/2茶匙", "糖1/4茶匙", "玉米淀粉1/4茶匙", "胡椒粉", "水", "【调味料】", "生抽1茶匙", "蚝油2茶匙", "糖1/2茶匙", "绍兴酒1/2汤匙", "水3汤匙", "香油", "勾芡", "玉米淀粉1茶匙", "水2汤匙"], "烩"],
+["金枪鱼炒饭", null, "", "炒", "金枪鱼 西葫芦 鸡蛋 米饭", "", "金枪鱼切丁粒，洒少许盐和黑胡椒粉调味。|热锅，中大火把金枪鱼烧煎至各面转色，盛出待用。|西葫芦洗净，沥干，切丁粒。在原锅，加少许油，炒至开始变软，但仍脆口。|加少许油，下蛋液。中火煮至底部开始凝结，用筷子或锅铲推匀。|下白饭炒匀至热。洒下葱花，调料。金枪鱼和西葫芦回锅，炒匀。", "", "简易食谱", "咸鲜", 3, ["西葫芦200克", "金枪鱼240克", "鸡蛋2只", "白饭2.5碗", "葱花", "【调味料】", "生抽1汤匙", "黑胡椒粉", "糖1/2茶匙", "盐"], "炒"],
+["青椒肉丝炒粉丝", null, "", "炒", "粉丝 青椒 肉丝 肉片", "", "火锅猪肉片切丝，加米酒、酱油、淀粉拌匀腌20分钟。|青椒切丝，蒜切片。干粉丝泡水7至8分钟变软，剪小段。|锅中倒约3大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|下蒜片炒香。|加青椒丝翻炒1分钟，加酱油、米酒、辣豆瓣酱、盐、糖、白胡椒粉、水炒匀。|加粉丝炒匀，中火煮至水分收干。猪肉丝下锅，中大火快炒均匀。", "", "Carol 自在生活", "咸鲜", 0, ["火锅猪肉片150克", "青椒1个", "干燥粉丝1把", "蒜2-3瓣", "【调味料】", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "辣豆瓣酱2茶匙", "盐1/4茶匙", "糖1/2茶匙", "白胡椒粉", "水3大匙"], "炒"],
+["豆腐烧木耳", null, "", "烧", "木耳 豆腐", "", "新鲜黑木耳洗净切一口大小。板豆腐切厚约1厘米片状。|锅中倒2大匙油，油热下豆腐。中小火煎至金黄盛出。|下新鲜黑木耳翻炒1至2分钟。加水及调料煮开。加煎老的豆腐拌匀。|加盖中小火焖6至8分钟收干汤汁剩下约1/3分量。加淀粉水勾芡。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐400克", "新鲜黑木耳100克", "水150克", "【调味料】", "盐1/3茶匙", "酱油1大匙", "糖1/2大匙", "淀粉水1茶匙"], "烧"],
+["苦瓜小鱼", null, "", "", "苦瓜 鱼", "", "2大匙沙拉油热，加小鱼干，红辣椒，蒜爆香。|加苦瓜进，锅翻炒数分钟，加2大匙水及调料炒至汤汁收干。|出锅前滴几滴香油增加香气。", "", "Carol 自在生活", "咸鲜", 0, ["苦瓜一条切条", "小鱼干", "红辣椒1支", "蒜2-3瓣", "【调味料】", "酱油1/2小匙", "盐1小匙", "黄糖1小匙", "米酒", "只将籽惕除"], ""],
+["南瓜咸饭", null, "", "", "南瓜 五花肉 香菇 萝卜 虾米", "", "白米洗净将水滤掉。干香菇泡水变软，挤干切丝。|五花肉切丝、胡萝卜切丁。红葱头切片、南瓜去籽切小块、姜切3至4片。|蒜切末。锅里放1大匙油，油热下五花肉炒至出油。香菇、红葱头、姜片及蒜末放入炒香。|加胡萝卜、虾干及南瓜翻炒1至2分钟。加米及调料炒匀。|炒匀的米倒入电饭锅中11.450克水煮开倒入电饭锅中。电饭锅选择标准煮饭功能。|时间到，饭上下翻搅，焖30分钟。出锅前撒上些许葱装饰。", "", "Carol 自在生活", "咸鲜", 3, ["米340克", "五花肉120克", "干香菇2-3朵", "胡萝卜80克", "贝贝宁瓜1/2个", "虾米干1小把", "红葱头2-3个", "姜1小块", "蒜3-4瓣", "水400克", "【调味料】", "鱼露1/2大匙", "盐1/2茶匙"], ""],
+["白花菜烧鸡", null, "", "烧", "花菜 鸡腿", "", "切块鸡腿加入酱油、米酒、辣椒粉拌匀腌20分钟。|红辣椒切段，姜切片，葱切段。|白花菜切小朵用流动的水冲洗净，泡盐水2至3分钟捞出沥干。|锅中倒2大匙油，油热下红辣椒，下姜片及葱炒香。下腌好的鸡腿翻炒至变色。|加水调味后煮开。加盖中小火焖25分钟。白花菜放入拌匀。|加盖，中小火焖7至8分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["切块鸡腿500克", "红辣椒1支", "姜1块", "葱2支", "白花菜350克", "【调味料】", "酱油2大匙", "米酒2大匙", "辣椒粉1茶匙", "水200毫升", "酱油1大匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "糖1大匙"], "烧"],
+["芹菜叶豆腐丸", null, "", "", "芹菜叶 豆腐 面粉", "", "芹菜叶洗净，切碎。嫩豆腐调成泥状。加低筋面粉及调料搅匀。加芹菜叶拌匀。|面团捏小块在手心中滚成球状。|油锅热至木筷子放入周围会产生小气泡的程度。豆腐丸放入炸至金黄。", "", "Carol 自在生活", "咸鲜", 1, ["芹菜叶30克", "嫩豆腐150克", "低筋面粉50克", "【调味料】", "盐1/4茶匙", "白胡椒粉1/8茶匙"], ""],
+["大蒜松子烩鸡", null, "", "烩", "大蒜 鸡腿 面粉", "", "无骨鸡腿用盐，黑胡椒先腌2小时入味。|松子用预热160℃的烤箱烘烤5分钟。|热锅，腌好的鸡腿用1大匙奶油及橄榄油煎到金黄盛出。|大蒜及松子下锅小火煎3至5分钟再鸡肉加入，白酒下锅，小火煮到白酒收干。|鸡肉及大蒜，松子捞出，锅中加入一小匙面粉炒香，加淡奶油，黑胡椒调味。|鸡肉及大蒜，松子下锅炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["无骨鸡腿3只切块", "松子4大匙", "剥皮大蒜30瓣", "白酒200毫升", "奶油1大匙", "橄榄油1大匙", "盐", "黑胡椒", "面粉一小匙", "淡奶油2小匙"], "烩"],
+["芝麻香葱烙饼", null, "", "烙", "香葱 芝麻 面粉", "", "面粉加水、酵母、糖、盐和油揉成团，盖好醒发至蓬松。|排气分份，松弛10分钟，擀开刷油，撒葱花、盐和白胡椒。|卷起盘成圆形，轻轻擀扁，表面沾水压上芝麻。|薄油热锅，小火加盖烙饼，底面金黄再翻面，烙熟另一面。", "", "Carol 自在生活", "咸鲜", 3, ["面粉", "酵母", "糖", "盐", "油", "葱", "白胡椒", "白芝麻"], "烙"],
+["上海青炒鸡丁", null, "", "炒", "鸡丁 上海青 鸡胸", "", "鸡胸肉切约2厘米丁状，加鸡胸肉腌料拌匀，腌15至20分钟。|上海青洗净沥干切段，蒜切末。锅中放1大匙油，油热下鸡肉块炒至熟盛出。|蒜末加入炒香。上海青及调料下锅炒3至4分钟至青菜熟。|鸡肉加入快速翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉2片", "上海青200克", "蒜3瓣", "鸡胸肉腌料", "绍兴酒2茶匙", "盐1/3茶匙", "淀粉1茶匙", "【调味料】", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["黄豆酱炒大芥菜", null, "", "炒", "芥菜 黄豆", "", "大芥菜菜梗洗净，切小块。蒜剁碎。锅中倒2大匙油，油热下蒜炒香。|加黄豆酱翻炒1分钟。加大芥菜菜梗，翻炒1分钟。|加水拌匀，盖锅中小火焖6至8分钟至软。用拌匀的淀粉水勾芡。", "", "Carol 自在生活", "咸鲜", 1, ["大芥菜菜梗400克", "蒜7-8瓣", "水200克", "【调味料】", "黄豆酱2大匙", "淀粉1茶匙", "水1茶匙"], "炒"],
+["柳松菇炒猪肉丝", null, "", "炒", "肉丝", "", "猪肉丝加入腌肉丝调料拌匀腌20分钟。柳松菇冲洗一下，尾端切除，用手剥散。|葱洗净切3至4厘米段状，干辣椒切段。|锅中倒1大匙油，油热下猪肉丝，中火翻炒至变色后盛出。|下蒜瓣及干辣椒炒香。加柳松菇，加盖小火焖2分钟至软。调料加入拌匀。|猪肉丝下锅，大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["柳松菇150克", "猪肉丝150克", "葱1支", "蒜瓣7-8粒", "干辣椒3-4支", "米酒1茶匙", "酱油1茶匙", "淀粉1/3茶匙", "【调味料】", "盐1/8茶匙", "酱油1茶匙", "糖1/2茶匙", "白胡椒粉"], "炒"],
+["肉丝炒面", null, "", "炒", "肉丝 香菇 韭菜 萝卜 面条", "", "香菇冲水泡软，切片，用腌香菇料拌匀，大火隔水蒸20分钟。|银芽洗净，沥干。韭菜洗净，切段。猪肉切丝，用腌料腌约20分钟。|炒面放入沸水中约3至5分钟，拖变软后，放在冷水冲洗至爽身，沥干，洒点盐和生抽拌匀。|热锅，放姜丝爆香。可以取走姜丝，或留下也可。大火把面的两面煎至金黄。就用多点油，大火煎脆。|热锅，中火炒熟瘦肉丝，下香菇，胡萝卜丝翻炒一会。|下银芽炒片刻，至银芽开始变软熟，下韭菜，加鸡汤，煮开后，加芡汁勾芡。淋在煎炒好的面上。", "", "简易食谱", "咸鲜", 3, ["炒面200克", "香菇4-5只", "瘦猪肉100克", "银芽85克", "韭菜45克", "胡萝卜丝", "姜2汤匙", "鸡汤1/2杯", "腌香菇料", "生抽1茶匙", "糖1/4茶匙", "油1/4茶匙", "玉米淀粉1/4茶匙", "绍兴酒1/4茶匙", "腌猪肉料", "糖1/2茶匙", "玉米淀粉1/2茶匙", "香油1/2茶匙", "芡汁", "生抽1/2汤匙", "蚝油1汤匙", "水2汤匙", "玉米淀粉1茶匙", "香油", "胡椒粉"], "炒"],
+["甜面酱大葱炒肉丝", null, "", "炒", "大葱 肉丝", "", "猪肉丝加入酱油、米酒、淀粉拌匀腌15至20分钟。大葱洗净，切斜段。|锅中倒约2大匙油，油热下猪肉丝，中火翻炒2至3分钟至半熟。|加大葱，中大火翻炒1至2分钟至肉丝熟。加甜面酱，快速炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝200克", "大葱1/2支", "【调味料】", "酱油2茶匙", "米酒2茶匙", "淀粉1茶匙", "甜面酱1.5大匙"], "炒"],
+["蒜香海带豆芽", null, "", "", "海带 豆芽 芝麻", "", "干海带芽泡足量冷开水5至6分钟变软发胀捞出，多余水分沥干。|蒜切末，红辣椒切段。|绿豆芽用沸水焯水1分钟捞出，多余水分沥干晾凉。|海带芽及绿豆芽放入碗中，加蒜末及红辣椒。|依次加入调料拌匀。加熟白芝麻拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["干燥海带芽5克", "绿豆芽300克", "蒜3-4瓣", "红辣椒1支", "熟白芝麻1大匙", "【调味料】", "盐1/3茶匙", "酱油1茶匙", "糖1/2茶匙", "白醋1/2茶匙", "香油1大匙"], ""],
+["柱侯萝卜焖牛腩", null, "", "焖", "牛腩 萝卜 生菜", "", "牛腩拖水洗净，去血水，切件。萝卜去皮，用滚刀法切件。|起油锅，下姜片及柱侯酱炒香。下牛腩炒匀。|加水盖过牛腩大火煮开后，加八角及冰糖，转小火焖半小时。|关火等侯15分钟。开火重复煮开后转小火焖半小时，又再等候15分钟。|开火煮开，加白萝卜焖约半小时，关火等15分钟，开火，加调料勾芡。|用水白灼生菜放在碟上，煮好的牛腩放在灼熟的生菜上面。撒上葱段装饰。", "", "简易食谱", "咸鲜", 0, ["白萝卜1条", "老姜3片", "八角3粒", "生菜", "李锦记柱侯酱2汤匙", "冰糖1小粒", "水", "【调味汁】", "生抽2茶匙", "蚝油2茶匙", "玉米淀粉1汤匙", "水2汤匙"], "焖"],
+["黄瓜凉粉", null, "", "", "黄瓜", "", "红辣椒切片，蒜切末。调料部分及切好的辣椒，蒜混合成酱汁。|黄瓜洗净，用菜刀拍裂。拍裂的黄瓜切段。|切好的凉粉及黄瓜放入碗中。淋上调好的酱汁拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["绿豆凉粉1片", "黄瓜1-2支", "红辣椒1支", "蒜3瓣", "【调味料】", "酱油1大匙", "乌醋1大匙", "香油1大匙", "糖2茶匙"], ""],
+["砂锅鱼头豆腐煲", null, "", "煲", "鱼 豆腐 香菇 竹笋", "", "鲢鱼头去鳃洗净，鱼身淋上一茶匙绍兴酒抹均匀。干香菇泡冷水变软切片，熟竹笋切片，红辣椒切段，青蒜切段。|豆腐切大块，加清水中煮5至6分钟去除豆味捞出。|砂锅中放入鸡骨高汤，煮过的豆腐下锅，小火熬煮。锅中倒约2大匙油，下红辣椒及姜片炒香。|鱼头下锅，中小火煎至两面金黄。香菇，下笋片翻炒。调料倒入拌匀。|一半的青蒜下锅炒2至3分钟。炒好的鱼头及其他材料放入砂锅中。|盖锅小火炖20至25分钟。加泡软的宽粉丝煮至软。下出锅前将余下青蒜段煮1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鲢鱼头1个", "板豆腐400克", "干香菇7-8朵", "熟竹笋150克", "红辣椒1支", "青蒜2支", "姜3-4片", "鸡骨高汤2000毫升", "宽粉丝1把", "【调味料】", "绍兴酒2大匙", "酱油2大匙", "辣豆瓣酱2大匙", "糖1.5茶匙", "盐1/4茶匙"], "煲"],
+["咸蛋炒丝瓜", null, "", "炒", "咸蛋 丝瓜", "", "咸蛋去壳切碎、蒜切末、红辣椒切段。|丝瓜去皮剖半，切厚约1厘米片状。|锅中倒约1大匙油，油热下咸蛋、蒜及红辣椒炒香。|加丝瓜炒匀。加调料及水炒匀。加盖中小火焖约3至4分钟至丝瓜软。", "", "Carol 自在生活", "咸鲜", 1, ["咸蛋1个", "蒜4-5瓣", "红辣椒1支", "丝瓜1条", "水50毫升", "【调味料】", "米酒1/2大匙", "盐1/4茶匙", "糖1/4茶匙"], "炒"],
+["辣炒竹笋鸡丝", null, "", "炒", "竹笋 鸡丝 鸡胸", "", "红辣椒切小段。鸡胸肉切细丝，竹笋切细丝。|鸡胸肉加入腌鸡胸肉调料拌匀腌20分钟。|锅中倒1大匙油，油热下鸡胸肉丝，中火翻炒至变色先盛出。|红辣椒及姜片下锅，中火炒香。下熟竹笋丝炒匀。|调料及水下锅，中大火翻炒3至4分钟至汤汁收干。|炒好的鸡胸肉丝下锅。大火快炒1分钟。", "", "Carol 自在生活", "香辣", 0, ["鸡胸肉150克", "熟竹笋250克", "红辣椒1支", "姜1片", "水1大匙", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "【调味料】", "辣椒酱2茶匙", "酱油1/2茶匙", "盐1/4茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["麻酱鸡丝荞麦凉面", null, "", "", "鸡丝 鸡胸 萝卜 西葫芦 鸡肉 芝麻 面条", "", "胡萝卜及西葫芦切丝。鸡胸肉撕成条。|红辣椒切碎、蒜切末、葱切葱花。芝麻酱+热水拌匀。|加酱油、糖、白醋拌匀。红辣椒、蒜末、葱加入拌匀完成芝麻酱。|干荞麦面放入沸水中烹煮3分钟。捞出冲冷开水冷却，沥干。|荞麦面放入盘中，淋上麻酱酱汁。", "", "Carol 自在生活", "咸鲜", 3, ["蒸鸡胸肉一块", "胡萝卜50克", "西葫芦1条", "【调味料】", "米酒1大匙", "盐1/4茶匙", "芝麻酱", "蒜5-6瓣", "辣椒1支", "葱1/2支", "芝麻酱50克", "热水50克", "酱油1大匙", "糖2茶匙", "白醋1茶匙"], ""],
+["鸡肉玉米汉堡", null, "", "", "鸡肉 玉米 鸡胸 生菜 洋葱 番茄", "", "鸡胸肉切小块，加食物料理机中搅成泥。|加盐、粗黑胡椒粉、蛋黄及淀粉搅匀。加沥干的甜玉米粒拌匀。|手上抹少许油，调好的鸡肉玉米馅平均分成4等份滚圆压扁。|锅中倒1大匙油，油热下鸡肉玉米饼。煎2至3分钟底部定型就翻面，煎2至3分钟至金黄盛出。|汉堡面包横剖成二半，分别涂抹上蛋黄酱及番茄酱。|放上生菜、芝士片及煎好的鸡肉玉米饼，铺放洋葱丝。", "", "Carol 自在生活", "咸鲜", 0, ["鸡里脊肉250克", "甜玉米粒100克", "盐1/3茶匙", "粗黑胡椒粉1/8茶匙", "蛋黄1个", "淀粉1大匙", "美生菜2-3叶", "洋葱1/4个", "奶酪片4片", "蛋黄酱及番茄酱", "波兰种汉堡面包4个"], ""],
+["咸蛋炒黄瓜", null, "", "炒", "咸蛋 黄瓜", "", "咸蛋对切取一半的蛋白及蛋黄切末。|黄瓜洗净切滚刀块，蒜切末。|锅里放2大匙油，下蒜末炒香。咸蛋末加入炒香。", "", "Carol 自在生活", "咸鲜", 1, ["咸蛋1颗", "黄瓜2条", "蒜1瓣", "米酒1大匙"], "炒"],
+["培根炒豆芽", null, "", "炒", "培根 豆芽 肉片", "", "绿豆芽洗净，水分沥干。培根肉片切约1厘米段状。蒜切片。|锅中倒1大匙油，油热下培根倒入炒1至2分钟。|蒜瓣加入再炒1分钟。加豆芽菜炒匀。加调料拌匀。|加盖焖1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["绿豆芽300克", "培根肉片30克", "蒜2-3瓣", "【调味料】", "盐1/3茶匙", "黑胡椒1/8茶匙"], "炒"],
+["丝瓜鲜肉饺", null, "", "", "鲜肉 丝瓜 肉馅 虾皮 鸡蛋 饺子皮 面粉", "", "丝瓜切碎。葱切葱花、姜切末。猪肉末加入葱、姜末、调料、虾皮及鸡蛋搅匀。|加丝瓜拌匀冷藏。内锅搅拌棒装上。依次将冷水、盐及中筋面粉倒入内锅中。|选择自订行程”揉面”功能10分钟将面团搅匀。加盖醒置30分钟。醒置时间到，手上沾些中筋面粉将面团取出。|面团揉成长条，平均切50个小面团。小面团压扁擀成薄片，面皮边缘处略杆薄一些。|面皮中间放上适当馅料。中间的面皮捏紧。两手虎口压在饺子皮边缘，往中间用力捏紧。煮开一锅水。|水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。中火煮开。水开之后加入1/2杯水再次煮开即可捞出。", "", "Carol 自在生活", "咸鲜", 3, ["丝瓜鲜肉馅", "丝瓜200克", "葱1支", "姜2-3片", "猪肉末300克", "虾皮2大匙", "鸡蛋1个", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "饺子皮", "冷水150-160克", "盐1/4茶匙", "中筋面粉300克"], ""],
+["虾仁蒸蛋", null, "", "蒸", "虾仁 鸡蛋", "", "虾仁加入米酒、盐、淀粉拌匀腌15分钟。鸡蛋加入盐用打蛋器打散拌匀。|加水拌匀，过筛。表面密封或包覆铝箔纸，加大滚的蒸锅中。|大火先蒸3分钟，转中小火蒸20至25分钟至蛋凝固。|表面铺放腌好的虾仁。放回蒸锅，大火蒸3分钟至虾仁熟。|表面均匀淋上酱油、香油，撒上葱花。", "", "Carol 自在生活", "清淡", 0, ["虾仁10-12个", "鸡蛋3个", "水400毫升", "葱", "【调味料】", "米酒1大匙", "盐1/4茶匙", "淀粉1/2茶匙", "盐1/2茶匙", "酱油1茶匙", "香油1茶匙"], "蒸"],
+["四季豆拌芝麻酱", null, "", "拌", "芝麻 四季豆", "", "四季豆洗净，切去头尾。在一深锅沸水中，放加少许盐。|滚后，下四季豆，煮片刻。随即捞出，放在凉水中泡浸一会。捞出，沥干。|热锅，不用下油，小火炒香芝麻。|盛出转到石磨中，磨烂成酱。加糖，味醂和酱油拌匀。|调制这芝麻酱。四季豆放入一碗中，淋上芝麻酱，洒些白芝麻。", "", "简易食谱", "咸鲜", 1, ["四季豆300克", "白芝麻35克", "白糖2汤匙", "日本酱油100毫升", "味醂2茶匙", "石磨"], "拌"],
+["葱爆猪肉丝", null, "", "葱爆", "肉丝", "", "猪肉丝加入腌肉丝调料拌匀腌20分钟。|葱洗净切3至4厘米段状，蒜切片，红辣椒切段。|锅中倒1大匙油，油热下蒜片及红辣椒炒香。|猪肉丝下锅，中火翻炒至变色。葱段放入拌匀。|调料下锅，中大火翻炒2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝200克", "葱5-6支", "蒜3-4瓣", "红辣椒1支", "米酒1/2大匙", "酱油1/2大匙", "淀粉1/2茶匙", "【调味料】", "酱油1/2大匙", "糖1/2茶匙"], "葱爆"],
+["鸡蛋蔬菜米煎饼", null, "", "煎", "鸡蛋 面粉", "", "冷饭、冷冻蔬菜丁、葱、鸡蛋放入工作盆中。加调料拌匀。|平底锅倒2至3大匙油，油热下混合好的蛋液倒入。|用铲子将蛋液推开摊成圆形。中小火煎至底部定型而且金黄再翻面。|边缘可以再淋少许油，继续中小火煎至两面都金黄。", "", "Carol 自在生活", "咸鲜", 3, ["剩饭150克", "冷冻蔬菜丁50克", "葱1支", "鸡蛋2个", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["鸡翅烧白菜", null, "", "烧", "鸡翅 白菜 洋葱", "", "白菜洗净切小块，洋葱切丝。锅中倒1大匙油，油热下姜片炒香。|洋葱丝倒入中小火翻炒4至5分钟至略透明状况。|下鸡翅翻炒至表面变色。依次将白菜，冷水及调料下锅。|略翻搅均匀，加盖中小火焖10分钟。|打开盖子将材料上下翻均匀再焖10分钟至白菜软烂。", "", "Carol 自在生活", "咸鲜", 0, ["鸡翅8-10支", "白菜600克", "洋葱1/2颗", "姜3-4片", "冷水250克", "【调味料】", "米酒1大匙", "盐3/4茶匙", "酱油1茶匙", "白胡椒粉1/4茶匙"], "烧"],
+["鱼香豆腐干", null, "", "", "豆腐干 绞肉", "", "白豆腐干切小方块。葱切小段，红辣椒，蒜及姜切末。|锅中倒2大匙油，油热下猪肉末炒散至变色。下葱、蒜末、姜末及辣椒炒香。|依次将调料及水加入煮开。豆腐干下锅，大火炒匀。|加盖中大火焖煮5分钟。加淀粉水，勾薄芡。", "", "Carol 自在生活", "咸鲜", 0, ["白豆腐干200克", "猪肉末100克", "葱1支", "朝天辣椒2支", "蒜2-3瓣", "姜2-3片", "水150克", "【调味料】", "辣豆瓣酱1大匙", "酱油1大匙", "米酒1大匙", "乌醋1大匙", "糖1/2大匙", "淀粉1茶匙", "水1/2大匙"], ""],
+["豆腐蒜子焖黄花鱼", null, "", "焖", "黄花鱼 豆腐 玉米", "", "黄花鱼去鳞㓥肚，洗净抹干水分。|两面和鱼肚洒少许盐和胡椒粉。扑上薄薄玉米淀粉。|中火热锅，鱼的两面煎至微黄色，盖着保温。|原锅中，加少许油。下豆腐，煎至金黄。加蒜爆香。下磨豉酱，炒匀。|加鸡汤。鱼回锅。加汁料。用香菜装饰。", "", "简易食谱", "咸鲜", 0, ["黄花鱼1条260克", "豆腐4块200克", "蒜5至6粒", "磨豉酱1/2汤匙", "鸡汤100毫升", "香菜", "葱花", "【汁料】", "酱油2茶匙", "蚝油1茶匙", "水3汤匙", "玉米淀粉1茶匙", "糖1/2茶匙", "香油"], "焖"],
+["蜜红豆包子", null, "", "", "红豆 面粉", "", "细糖及速发干酵母加入中筋面粉中。加水。材料混合成团。移至桌面，反复揉8至10分钟成一个光滑的面团。|桌上洒些中筋面粉，面团表面撒上少许中筋面粉。面团搓成柱状，平均分切10等份。|小面团光滑面翻折出来收口捏紧，滚圆，覆盖布巾休息10分钟。|小面团压扁，擀成直径约10厘米圆形面皮。加蜜红豆内馅。边缘面皮往中间收，收口捏紧朝下成圆形。|蒸笼底部铺放防沾烤布或烤纸，包子间隔整齐放入蒸笼中。底锅中的水加温至体温37至40℃。蒸笼放上，加盖再发30至40分钟至饱满程度。|时间到直接开中大火蒸12分钟，关火静置5至6分钟再开盖。", "", "Carol 自在生活", "清甜", 3, ["中筋面粉300克", "细糖15克", "水150克", "速发干酵母2克", "奶油红豆馅350克"], ""],
+["酿豆腐泡粉丝煲", null, "", "煲", "粉丝 豆腐 白菜 虾米 雪菜 玉米", "", "虾米泡软，冲水洗净。沥干，切小丁。豆腐泡放入沸水拖水去表面的油脂。沥干，切开一半。绍菜洗净，沥干，切段。粉丝切段。|雪菜用少许盐放在水中泡一会，冲水洗净切粒。白鱼剁烂，或用电动搞拌器搞碎。|加腌料，葱花和虾米顺着一个方向搞拌，至起胶有韧力。用小刀把鱼肉酿入豆腐泡内。|烧热平底锅，加油把酿好的豆腐泡有鱼肉的一边煎至金黄，盛出。|下点油，下姜片爆香，加绍菜炒至变软后，加上汤、酌量的水和雪菜，煮开后，加盖再煮片刻。|加豆腐泡和粉丝，煮一会。有需要的话，加盐调味。", "", "简易食谱", "咸鲜", 0, ["绍菜500克", "豆腐泡12个", "粉丝1扎", "白鱼肉100克", "虾米10至15只", "葱1条", "姜5片", "雪菜", "鸡上汤1杯", "水", "盐", "【腌料】", "盐1/4茶匙", "玉米淀粉1/2茶匙", "糖1/2茶匙", "胡椒粉"], "煲"],
+["甜椒炒杏鲍菇", null, "", "炒", "甜椒 杏鲍菇", "", "红黄甜椒去仔切条再斜切菱形状。杏鲍菇切滚刀块。|锅中倒1大匙油，油热下姜片爆香。|下杏鲍菇炒匀，中火焖2至3分钟。下红黄甜椒炒匀。调料加入拌匀。|中大火炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 1, ["红黄甜椒各1/2颗", "杏鲍菇150克", "姜2-3片", "【调味料】", "盐1/3茶匙", "酱油1/2茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["黑胡椒牛肉炒豆芽", null, "", "炒", "牛肉 豆芽 五花肉 肉片", "", "红辣椒切段、蒜切片、葱切小段。牛五花肉火锅肉片切碎。|加米酒、酱油混合抹均匀腌15分钟。|锅中倒约2大匙油，油热下红辣椒及蒜片炒香。|加牛肉片中火翻炒至变色。加绿豆芽及水2大匙炒匀。|加调料，大火翻炒2分钟。出锅前加入葱，大火炒20至30秒。", "", "Carol 自在生活", "咸鲜", 0, ["红辣椒2支", "蒜4-5瓣", "葱1支", "牛五花肉火锅肉片120克", "绿豆芽200克", "水2大匙", "【调味料】", "米酒1/2大匙", "酱油1/2大匙", "盐1/4茶匙", "粗黑胡椒粉1/4茶匙"], "炒"],
+["煎鸡蛋馒头片", null, "", "煎", "鸡蛋 面粉", "", "盐及白胡椒粉加入鸡蛋中搅匀。|馒头切厚约1厘米片状。均匀沾裹一层蛋液。|锅中倒1至2大匙油，油热下馒头。中小火煎至两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["馒头2个", "鸡蛋1颗", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["山苦瓜炒肉丝", null, "", "炒", "苦瓜 肉丝", "", "梅花肉切丝，加上酱油、米酒、淀粉拌匀腌20分钟。|山苦瓜洗净，剖半挖去内瓤及籽，切片。烧半锅水，水中加1/2茶匙盐。|水开后放入山苦瓜焯水2至3分钟捞出。蒜切片，辣椒切小段。|锅中倒约2大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|加蒜片，辣椒炒香。加山苦瓜翻炒1至2分钟。|加酱油、盐、白胡椒粉炒匀。加猪肉丝，大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["梅花肉180克", "山苦瓜200克", "蒜5-6瓣", "辣椒1支", "【调味料】", "酱油1茶匙", "米酒1茶匙", "淀粉1茶匙", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["凉拌皮蛋黄瓜", null, "", "凉拌", "蛋黄 黄瓜 皮蛋", "", "皮蛋剥壳，切块。黄瓜洗净切去头尾，用擀面棍将黄瓜拍打至裂开。|切约3至4厘米长。红辣椒切段，蒜切末，葱切小段。|辛香料加入调料拌匀。调味酱料倒入皮蛋与黄瓜中拌匀。|冷藏3至4小时入味。", "", "Carol 自在生活", "清淡", 1, ["皮蛋2个", "黄瓜2条", "红辣椒1支", "蒜3-4瓣", "葱1/2支", "【调味料】", "酱油1大匙", "糖1/2大匙", "白醋1/2大匙", "香油2茶匙"], "凉拌"],
+["黄瓜炒肉片", null, "", "炒", "黄瓜 肉片 猪肉 鸡蛋", "", "肉片加生抽、米酒、淀粉和少许蛋清抓匀，冷藏腌30分钟。|黄瓜、蒜和辣椒切片，温油滑炒肉片至变色，盛出。|余油炒香蒜和辣椒，放黄瓜快炒，加生抽、盐和糖。|肉片回锅，大火炒到熟透立刻装盘。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉片", "黄瓜", "蒜", "红辣椒", "生抽", "米酒", "淀粉", "蛋清", "盐", "糖"], "炒"],
+["海南鸡饭", null, "", "", "鸡腿 米饭", "", "白米洗净，沥干。热锅，爆香蒜蓉和姜蓉，下白米炒3分钟。|加月桂叶和鸡汤。煮开后，加电饭煲中煮至饭熟。只不过是把白米先炒香，加鸡汤煮，而不是用水煮。|因此可依照平时煮饭的白米跟水的比例1:1煮。鸡腿洗净，沥干。上面铺上姜片和葱段。大火加盖隔水蒸熟，约20分钟。|用筷子插入鸡腿最厚肉的地方，如没有血水流出，只是清澈的水。|鸡腿蒸熟后，随即放入冰水中，浸约15至20分钟。辣椒酱的材料，加电动搞拌器搞匀。|自己试味，酌量加盐或糖。鸡腿切件。丢掉月桂叶，盛上香喷喷的鸡饭。蘸点特制的辣椒酱，姜葱蓉，就更美味。", "", "简易食谱", "咸鲜", 3, ["鸡腿2只", "姜4至5片", "葱1棵", "白米2杯", "蒜蓉2茶匙", "姜蓉1茶匙", "月桂叶2至3片", "盐", "史云生鸡汤2杯", "青瓜", "浸鸡冰水", "冷开水1盘", "冰20块", "红辣椒3只", "老姜5大片", "蒜6瓣", "青柠3汤匙", "鸡汤4汤匙", "糖"], ""],
+["炸豆腐肉丸", null, "", "炸", "肉丸 豆腐 绞肉 鸡蛋", "", "葱切末，姜切末。板豆腐用手捏碎成泥状。|豆腐泥、猪肉末、鸡蛋、葱末，姜末放入工作盆中。|加调料充分搅匀。用手抓取肉馅，利用虎口挤出一个球型。|用汤匙将挤出的肉丸子舀起。|放入热锅中8.150至160℃炸至金黄，捞出沥油。|成品可以直接吃或加入火锅中享用。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉末300克", "板豆腐450克", "葱1支", "姜2-3片", "鸡蛋1个", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/3茶匙", "白胡椒粉1/8茶匙", "淀粉2大匙"], "炸"],
+["香菇面筋", null, "", "", "面筋 香菇", "", "干香菇泡足够的冷水变软切条状。依次将水及调料下锅。|香菇及炸面筋放入拌匀煮开。|加盖小火约煮10至12分钟至汤汁收干到剩1/4。", "", "Carol 自在生活", "咸鲜", 1, ["炸面筋120克", "干香菇10克", "水200毫升", "【调味料】", "酱油60毫升", "味醂1大匙", "糖40克"], ""],
+["鳗鱼饭", null, "", "", "鳗鱼 米饭", "", "预热烤箱至180℃/350F。|用一小锅，中火把汁料煮至酒挥发和糖完全融化。|淀粉和水拌匀后，缓缓下锅，煮至浓稠。离火。|鳗鱼放在铺了烘培纸的焗盘上，平均淋上约2汤匙的汁料。|加已预热的烤箱中，置顶架上，焗约8至10分钟。|小心不要烤焦。直至鳗鱼热透。切件，放在煮好的白饭上面。", "", "简易食谱", "咸鲜", 3, ["鳗鱼1条", "白饭2至3碗", "【汁料】", "日本生抽2汤匙", "味醂2汤匙", "糖1茶匙", "蜂蜜2茶匙", "淀粉1茶匙", "水3茶匙", "味醂"], ""],
+["菠菜炒肉片", null, "", "炒", "菠菜 肉片 猪肉", "", "猪肉片加入腌猪肉调料拌匀腌20分钟。菠菜洗净切段，蒜切片。|锅中倒1大匙油，油热下猪肉片，中火翻炒至变色后盛出。|下蒜片炒香。加菠菜炒匀。调料加入拌匀。|猪肉片下锅，大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["菠菜200克", "猪肉片120克", "蒜1-2瓣", "米酒1/2大匙", "酱油1茶匙", "淀粉1/2茶匙", "【调味料】", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["韩国黄瓜泡菜", null, "", "", "黄瓜 泡菜 萝卜", "", "黄瓜洗净，切条状。加盐10克拌匀。|压上重物放置4至5小时脱水。压出来的水倒掉。白萝卜洗净切丝。|加盐2克拌匀，放置2至3小时脱水，产生的水倒掉。葱洗净切段。|白萝卜丝加入黄瓜中。加剩下调料拌匀。密封放置室温一天。", "", "Carol 自在生活", "香辣", 1, ["黄瓜600克", "白萝卜150克", "葱2支", "【调味料】", "盐12克", "糖1大匙", "粗辣椒粉1大匙", "市售韩国辣椒酱40克"], ""],
+["肉丝炒拉面", null, "", "炒", "肉丝 洋葱 萝卜 包菜 玉米 面条", "", "汁料材料。猪肉用腌料拌匀，腌20分钟。|放拉面入沸水中，按包装纸上的时间指示，煮至稍软，随即捞出，冲冷水，沥干。|留意，此步不宜煮太久，以免面条变得糊烂。|中大火热锅，下猪肉丝，炒至转色，直至熟透。用原锅，加少许油。|下洋葱，胡萝卜，蒜蓉，炒至洋葱开始转变软。加包菜，炒匀。加鸡汤。炒至包菜变软。转大火，加拉面。|面炒至热。加小棠菜的茎。猪肉丝倒回锅中。加小棠菜的叶。加汁料，炒匀，炒热后装盘。", "", "简易食谱", "咸鲜", 3, ["拉面500克", "猪肉140克", "蒜1粒", "洋葱1/2个", "胡萝卜1/2条", "包菜180克", "鸡汤2汤匙", "小棠菜2棵", "【腌料】", "低盐生抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "水1茶匙", "油1茶匙", "【汁料】", "水1/2杯", "低盐生抽2汤匙", "老抽2茶匙", "糖2茶匙", "黑醋1茶匙", "豆瓣酱3茶匙"], "炒"],
+["法式蘑菇焖鸡肉", null, "", "焖", "鸡肉 蘑菇 鸡腿 鸡胸 洋葱 青豆", "", "鸡肉切3厘米大小的丁块。用少许盐和黑胡椒粉调味。|用厚底深锅，烧热黄油和植物油，中大火把鸡肉分两批煎至两面转色，不用煮熟。|盛出盖着保温。在原锅，有需要的话，加少许油。中火爆香洋葱，一半的西芹。加蘑菇，炒匀。|加芥辣酱，加雪莉酒，丢进百里香，奥勒冈和洋香菜梗。转大火，煮至收干一半。丢掉百里香梗。|加鸡汤，煮开后，加青豆，余下的西芹，鸡肉回锅。汁煮至浓。下盐和胡椒粉调味。|加淡奶油，洒下切碎的洋香菜叶。可配以煮熟的土豆和番薯。", "", "简易食谱", "咸鲜", 0, ["无皮鸡腿肉350克", "黄油和植物油", "洋葱1个", "西芹3至4条", "蘑菇180克", "蒜1粒", "法式第戎芥辣酱1.5汤匙", "雪莉酒125毫升", "百里香3至4棵", "奥勒冈1棵", "洋香菜1棵", "低盐鸡汤70毫升", "冷冻青豆150克", "盐", "鲜磨黑胡椒粉", "淡奶油3汤匙"], "焖"],
+["上海酱萝卜", null, "", "", "萝卜", "", "蒜切片，红辣椒切段。|白萝卜连皮刷洗净，纵剖成4等份。切厚度约1.5厘米块状。|白萝卜加入出水腌料拌匀静置2至3小时自然出水。|产生的汤汁倒掉。红辣椒及调料加入拌匀。|密封室温静置3至4小时。装入干净玻璃瓶中冷藏5至7天至入味。", "", "Carol 自在生活", "咸鲜", 1, ["白萝卜一条", "蒜3-4瓣", "红辣椒1支", "腌渍出水", "盐5克", "细糖5克", "【调味料】", "酱油80克", "黄糖75克", "白醋50克"], ""],
+["整个番茄饭", null, "", "", "番茄 米饭", "", "米洗净，跟平时一样煮法，但只加平时的8成水量。|番茄去蒂。加电饭煲中。加玉米粒，糖和油一起煮。|煮饭的同时，培根炒香，并用厨房纸吸去油脂。|枝豆用盐水烚熟。待饭煮熟后，拌入枝豆和培根。", "", "简易食谱", "咸鲜", 3, ["番茄1个200克", "米1电饭煲杯155克", "水1.2电饭煲杯", "玉米粒40克", "油1茶匙", "盐1/2茶匙", "糖1/2茶匙", "枝豆100克", "培根粒60克", "生抽"], ""],
+["炸茄盒", null, "", "炸", "肉馅 茄子 面粉 玉米", "", "葱切细碎葱花，姜剁碎。葱末、姜末及调料加入猪肉末中搅匀。|干性材料倒入工作盆中拌匀。加水，搅匀。茄子洗净，去掉蒂头。|茄子斜刀切薄片，第一刀不切断，第二刀才切断，全部切夹心状。|肉馅填入夹心中。备好的茄子放入面糊中裹上一层面糊。|油锅中倒入油，加热至木筷放入木筷边缘会产生小气泡的程度。|茄盒下锅，中火炸至金黄捞出。油锅烧热复炸20秒捞出。放在网架上沥油。成品可以沾甜辣酱食用。", "", "Carol 自在生活", "咸鲜", 0, ["鲜肉馅", "猪肉末150克", "葱2支", "姜2片", "淀粉1大匙", "【调味料】", "米酒1/2大匙", "酱油1大匙", "蚝油1/2大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "香油1大匙", "茄子1条", "面糊", "低筋面粉65克", "玉米粉35克", "盐3克", "白胡椒粉1/4茶匙", "水100克"], "炸"],
+["麻油香笋", null, "", "", "笋", "", "熟笋切片。|锅中倒约1大匙香油，油热下笋片翻炒1至2分钟。|加调料及水拌匀煮开。加盖小火焖至汤汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["熟笋450克", "水150毫升", "【调味料】", "香油1大匙", "米酒1大匙", "酱油1大匙", "鸡粉1/2茶匙", "糖2茶匙", "盐1/4茶匙"], ""],
+["白菜鲜肉水煎包", null, "", "煎", "鲜肉 白菜 面粉 肉馅 虾米", "", "面粉加酵母、糖、盐和水揉成团，发到两倍大。|白菜剁碎用盐腌15分钟挤干，虾米泡软切碎，和肉末、葱姜、米酒、酱油、胡椒、淀粉及香油拌匀。|面团分块擀圆，包好肉馅，再醒10分钟。|锅里刷油，把包子底部煎定形，倒入1大匙面粉与200毫升水调匀的粉浆。|盖锅小火焖10至12分钟，馅熟水干后，把底部煎脆。", "", "Carol 自在生活", "咸鲜", 3, ["白菜", "猪肉末", "虾米", "葱", "姜", "米酒", "酱油", "盐", "白胡椒", "淀粉", "香油", "面粉", "酵母", "糖", "油"], "煎"],
+["香菇焖鸡翅", null, "", "焖", "鸡翅 香菇 萝卜", "", "香菇泡软，去蒂切粗丝或切半均可。胡萝卜去皮切粗块。|鸡翅切块飞水去血水，沥干，加腌料腌约25分钟。|中火在油锅中，香菇炒香，盛出。|转大火放点油在锅中，下姜片及红葱花炒香，加腌好的鸡翅炒至表面金黄。|加香菇和胡萝卜拌匀，就倒入水煮开，加锅盖焖至鸡翅熟透，不用太久，否则鸡翅会太稔烂。|勾芡装盘。", "", "简易食谱", "咸鲜", 0, ["鸡翅8只", "香菇8只", "胡萝卜1条", "姜4片", "红葱1/2小个", "水", "【腌料】", "生抽2汤匙", "老抽1汤匙", "糖1/2茶匙", "蚝油1汤匙", "绍兴酒2茶匙", "玉米淀粉1/2茶匙", "鸡粉1茶匙", "勾芡", "玉米淀粉2茶匙", "水4汤匙", "香油", "胡椒粉"], "焖"],
+["五香豌豆泥", null, "", "", "豌豆", "", "干黄豌豆洗净加入1000克水泡一夜。|泡至膨胀的豌豆捞出放入压力锅中，加水、八角、肉桂棒、月桂叶、盐及糖拌匀。|压力锅盖子锁紧，煮开后转中小火再煮20分钟至豌豆软。|待泄气后开盖，汤汁倒掉剩下约1/4分量。|改成普通盖子，中小火再煮15至20分钟至水分收干且豌豆软烂一压成泥状。", "", "Carol 自在生活", "咸鲜", 1, ["干燥黄豌豆300克", "水1200克", "八角2个", "肉桂棒1支", "月桂叶2片", "盐10克", "糖5克"], ""],
+["三文鱼拌荞麦面", null, "", "拌", "荞麦面 三文鱼", "", "三文鱼扒洗净抹干水分，拔去骨头。用酌量盐，胡椒粉调味。|热锅，下有鱼皮的一面，中大火把两面煎至金黄。|与此同时，煮开一锅水，按包装纸上的说明，荞麦面煮熟，约3至4分钟。|中途放入小棠菜煮熟。捞出冲凉水。|用一小锅，下菜油热，爆香蒜蓉和姜蓉，加余下的汁料，煮至糖融化，离火。|煎好的三文鱼扒，转到两只大碟上，分别淋上汁料。放少许裙带菜在上面。以荞麦面和小棠菜伴吃。", "", "简易食谱", "咸鲜", 3, ["三文鱼扒2件280克", "盐", "胡椒粉", "荞麦面180克", "小棠菜", "裙带菜", "【腌料】", "味醂3汤匙", "日本生抽3汤匙", "米醋1汤匙", "糖2茶匙", "蒜蓉1/2茶匙", "姜蓉1/2茶匙", "香油1茶匙", "菜油1汤匙"], "拌"],
+["番茄午仔鱼", null, "", "", "番茄 鱼", "", "午仔鱼去鳃去鳞去内脏，两面鱼身各划三刀。两面均匀抹上米酒、盐腌15分钟，用纸巾吸干表面水分。|番茄洗净去蒂，切块。青蒜洗净切段、姜切片、蒜去皮。|锅中倒3至4大匙油，油热下午仔鱼煎至两面金黄。|鱼往两边拨，青蒜、姜片及蒜下锅央翻炒1至2分钟。|番茄倒入翻炒2至3分钟，加番茄酱、醋、酱油、糖、盐、白胡椒粉及水拌匀。|盖锅中小火焖4至5分钟至番茄软。出锅前撒上少许青蒜。", "", "Carol 自在生活", "咸鲜", 0, ["午仔鱼2条", "番茄4-5颗", "姜1小块", "蒜苗1支", "蒜5-6瓣", "水100毫升", "【调味料】", "米酒1大匙", "盐1/2茶匙", "番茄酱2大匙", "醋1/2大匙", "酱油1茶匙", "糖1大匙", "盐1/4茶匙", "白胡椒粉"], ""],
+["冲绳什锦炒苦瓜", null, "", "炒", "苦瓜 豆腐 肉丝 洋葱 鸡蛋", "", "锅中倒2大匙油，油热下腌好的猪肉丝炒至变色就捞出。|下依次将豆腐煎到微上色，鸡蛋炒散捞出。|锅里再加1大匙油，油热下洋葱丝炒1分钟。|下苦瓜片炒匀，加柴鱼高汤炒2至3分钟。|事先炒至半熟的猪肉丝，下豆腐及鸡蛋翻炒2分钟。调料加入拌匀再炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["山苦瓜1/2条", "木棉豆腐200克", "猪肉丝100克", "洋葱1/4颗", "鸡蛋一颗", "柴鱼高汤2大匙", "酱油1/2茶匙", "米酒1/2茶匙", "淀粉1/2茶匙", "蛋白", "【调味料】", "酱油1大匙", "香油1/2茶匙", "糖1/4茶匙", "盐1/8茶匙"], "炒"],
+["荠菜香菇包", null, "", "", "香菇 面粉", "", "200克低筋面粉加95克水、糖和2克酵母揉匀，盖好发酵。|荠菜焯30秒，过凉挤干剁碎，香菇切丁炒香，混合后加盐、胡椒和香油。|面团排气分份，擀圆包馅，捏拢收口，醒30至40分钟。|中大火蒸12分钟，关火等5至6分钟再开盖。", "", "Carol 自在生活", "咸鲜", 3, ["荠菜", "鲜香菇", "盐", "白胡椒", "香油", "低筋面粉", "糖", "干酵母"], ""],
+["豆腐香蒜鸡丁", null, "", "", "鸡丁 豆腐 鸡胸 鸡肉", "", "板豆腐放在盘中20至30分钟滤出多余水分再切1厘米丁状。|鸡胸肉切1厘米丁状，蒜4至5瓣切末，红辣椒切片。|鸡胸肉加入腌鸡肉料拌匀腌15至20分钟入味。|起油锅，腌好的鸡胸肉用3至4大匙热油炒至半熟盛出。|豆腐丁，辣椒片加入炒至表面微黄。|加半熟的鸡胸肉翻炒至鸡肉熟透。调料加入收一下汤汁。", "", "Carol 自在生活", "咸鲜", 0, ["板豆腐1块", "鸡胸肉2片", "蒜4-5瓣", "辣椒1支", "腌鸡肉料", "酱油1/2大匙", "白胡椒粉", "蒜末", "绍兴酒1/2大匙", "淀粉1茶匙", "蛋白1/2个", "【调味料】", "酱油1.5大匙", "糖1/2大匙"], ""],
+["焗南瓜蛋饼", null, "", "焗", "南瓜 洋葱 鸡蛋 牛奶", "", "南瓜切丁，加盐、胡椒和油拌匀，180℃烤10至12分钟至微软。|用可入烤箱的平底锅炒香培根、洋葱和蒜，拌入南瓜。|鸡蛋、牛奶、淡奶油和芝士搅匀，倒入锅中，撒香草。|小火加热约8分钟让边缘定形，再送入180℃烤箱烤约12分钟，蛋心熟透后切块。", "", "简易食谱", "咸鲜", 1, ["南瓜", "培根", "洋葱", "蒜", "帕玛森芝士", "鸡蛋", "牛奶", "淡奶油", "迷迭香", "罗勒", "盐", "胡椒", "油"], "焗"],
+["南瓜海鲜粥", null, "", "", "海鲜 南瓜 鱿鱼 大米", "", "三文鱼肉切小块，鱿鱼切圈状，花枝切片，各加入米酒1茶匙拌匀。|南瓜去皮去籽切小块，葱切末。冷水1500克加入洗净的米中。|加南瓜块及调料拌匀煮开，加盖转小火再煮6分钟。关火焖20分钟至米饭软烂。|依次将姜片，海鲜及米酒下锅，中火煮开，至海鲜煮熟。|出锅前撒上葱末混合再煮30秒。", "", "Carol 自在生活", "咸鲜", 3, ["米1杯", "南瓜250克", "三文鱼100克", "鱿鱼100克", "花枝100克", "姜2-3片", "冷水1500克", "葱1支", "米酒各1茶匙", "【调味料】", "盐1茶匙", "柴鱼粉1/2茶匙", "米酒1大匙", "白胡椒粉1/4茶匙"], ""],
+["鸡蓉豆腐", null, "", "", "豆腐 鸡胸 鸡肉", "", "豆腐切小块。姜切末。葱切小段。鸡胸肉剁成泥状。加调料拌匀腌10分钟。|锅中倒1大匙油，油热下姜末爆香。鸡肉泥加入炒散至变色。|加豆腐翻炒2至3分钟。加鸡高汤及调料拌匀。|盖锅中小火焖10分钟，至汤汁收干至剩下约1/3。|加淀粉水勾芡，边加边搅匀至浓稠。加葱花，中大火快炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["豆腐200克", "姜2片", "葱2支", "鸡胸肉120克", "鸡高汤200毫升", "盐1/4茶匙", "米酒1/2大匙", "淀粉1茶匙", "【调味料】", "盐1/2茶匙", "白胡椒粉1/4茶匙", "淀粉水1大匙"], ""],
+["包菜炒蛋粉丝", null, "", "炒", "包菜 粉丝 萝卜 鸡蛋", "", "干粉丝泡水8至10分钟变软，捞出剪小段。|包菜洗净，用手剥成小块。胡萝卜切片，蒜切末，红辣椒及葱切小段。|鸡蛋加盐搅匀。锅中倒约2大匙油，油热下蛋液。|中大火将鸡蛋炒熟炒散先盛出。胡萝卜片放入炒2至3分钟。加蒜末及红辣椒炒1分钟。加包菜大火炒匀。|加水及盐、白胡椒粉翻炒2至3分钟。加泡软的粉丝丝炒匀。|加炒好的鸡蛋及蚝油翻炒1至2分钟。加葱大火快炒30秒。", "", "Carol 自在生活", "咸鲜", 1, ["干燥粉丝1球", "包菜300克", "胡萝卜1/4条", "蒜2瓣", "红辣椒1支", "葱1支", "鸡蛋2个", "水3大匙", "【调味料】", "盐1/4茶匙", "盐1/2茶匙", "白胡椒粉1/4茶匙", "蚝油1大匙"], "炒"],
+["包菜盒子", null, "", "", "包菜 面皮 面粉 鸡蛋 虾皮 香菇", "", "面粉加盐、少量糖和水揉光，密封醒40分钟。|粉丝和香菇泡软切碎，包菜切丝，鸡蛋炒散。|爆香蒜、香菇和虾皮，放包菜、粉丝和鸡蛋炒匀，以盐、香油、胡椒和葱花调味，摊凉。|面团分份擀圆，放馅折成半月形，压紧封边，小火干烙到两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["包菜", "鸡蛋", "虾皮", "粉丝", "香菇", "葱", "蒜", "面粉", "盐", "糖", "香油", "白胡椒"], ""],
+["豆腐烧鱼", null, "", "烧", "豆腐 鱼", "", "鱼身划刀，用米酒和盐腌20分钟，擦干。豆腐切块，葱姜蒜和辣椒切好。|油热下鱼，中小火煎4至5分钟再翻面，煎黄后盛出。|余油炒香葱姜蒜、辣椒和豆瓣酱，加高汤、蚝油、乌醋、酒酿和胡椒煮开。|放鱼和豆腐，小火烧到鱼肉熟透、豆腐入味。|盛出鱼，锅里淋淀粉水勾薄芡，点香油后把豆腐和汤汁浇在鱼上。", "", "Carol 自在生活", "咸鲜", 0, ["鲜鱼", "豆腐", "蒜", "姜", "辣椒", "葱", "米酒", "盐", "辣豆瓣酱", "蚝油", "乌醋", "甜酒酿", "白胡椒", "高汤", "香油", "淀粉", "油"], "烧"],
+["台式泡菜", null, "", "", "泡菜 包菜 萝卜", "", "包菜撕小块，胡萝卜去皮切片，洗净沥干。|两种菜加盐拌揉，稍腌至出水，倒掉多余水分。|加味醂、白醋、辣椒粉和黄糖，按口味调整酸甜，拌匀。|装入干净密封盒，放入冰箱冷藏腌一天入味。", "", "Carol 自在生活", "香辣", 1, ["包菜", "胡萝卜", "盐", "味醂", "黄糖", "白醋", "辣椒粉"], ""],
+["香菇菜饭", null, "", "", "香菇 上海青 米饭", "", "干香菇泡水10至15分钟变软，切小丁。上海青洗净沥干切碎。|白米洗净沥干，加500克水泡1至2小时。米连同水放入铸铁锅中。|中火煮开，加盖小火烹煮12分钟，关火焖10分钟。|锅中倒2大匙油，油热下香菇丁炒香。加上海青翻炒2至3分钟。加调料炒匀。|饭焖好，炒好的香菇青菜倒入煮好的饭中。充份拌匀。加盖焖10分钟。", "", "Carol 自在生活", "咸鲜", 3, ["白米330克", "水490克", "干香菇15克", "上海青300克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["腐竹蒸排骨", null, "", "蒸", "排骨 腐竹", "", "辣椒切段、蒜切碎、姜切丝、葱切段。|猪小排冲洗净沥干，加调料及切好的辛香料拌匀。|腌1至2小时入味。腐竹放入500克热水中泡30分钟捞出。|腐竹放入耐热碗中，腌好的猪小排及酱料汤汁均匀铺放在腐竹上方。|大火蒸1小时至排骨软。", "", "Carol 自在生活", "咸鲜", 0, ["猪小排500克", "腐竹80克", "辣椒1支", "蒜3-4瓣", "姜2-3片", "葱1支", "【调味料】", "米酒1大匙", "酱油2大匙", "蚝油1大匙", "糖1茶匙", "白胡椒粉1/8茶匙", "淀粉1大匙"], "蒸"],
+["莲藕煎饼", null, "", "煎", "莲藕", "", "莲藕去皮磨泥状。加调料拌匀。炒锅倒入1大匙油。|油烧稍热后，汤匙舀起1大匙下锅，用汤匙将莲藕泥压扁成片状。|中小火将两面煎至金黄。可以沾食酱油膏。", "", "Carol 自在生活", "咸鲜", 1, ["莲藕300克", "【调味料】", "盐1/4茶匙", "白胡椒粉"], "煎"],
+["蒸冬菜牛肉饼饭", null, "", "蒸", "牛肉 肉末 鸡蛋 玉米", "", "冬菜用稀盐水泡10分钟，冲洗净。揸干水分。牛肉加入马蹄粒，冬菜和腌料。|顺一个方向搞匀。煮好的白饭，盛入两小碟中。上面平均铺上牛肉。|置锅中隔水大火蒸约12分钟，或直至牛肉转色。|蒸牛肉饼的同时，煎2只鸡蛋。放在蒸好的牛肉饼上，淋上生抽。", "", "简易食谱", "咸鲜", 3, ["免治牛肉200克", "冬菜2茶匙", "马蹄粒4粒", "白饭2小碗", "鸡蛋2只", "生抽", "【腌料】", "生抽1茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "水60毫升", "胡椒粉", "香油"], "蒸"],
+["毛豆雪菜炒肉松", null, "", "炒", "毛豆 雪菜 猪肉 玉米", "", "毛豆放入沸水，略煮3分钟。捞出放入凉水，凉后，捞出沥干。|碎猪肉用腌料腌约15分钟。雪菜用稀盐水泡10至15分钟，冲水洗净，沥干。|热锅，中火把碎猪肉炒至熟透。猪肉拨至锅边，中间加少许油，下蒜蓉爆香。|下雪菜，炒匀。毛豆回锅，加调料，煮至汁料收干些。", "", "简易食谱", "咸鲜", 0, ["毛豆215克", "碎猪肉100克", "雪菜50克", "蒜蓉1茶匙", "【腌料】", "生抽2茶匙", "糖1茶匙", "玉米淀粉1茶匙", "香油", "【调味料】", "鸡汤2至3汤匙", "蚝油3茶匙", "糖1/4茶匙", "盐", "香油"], "炒"],
+["酥炸金针菇", null, "", "炸", "金针菇 鸡蛋 面粉 玉米", "", "白胡椒粉及盐加入鸡蛋中搅匀。加水搅匀。低筋面粉及玉米粉加入搅匀。|金珍菇冲洗净沥干，尾端有木屑部位切除。海苔片剪成条状。|海苔片前端沾少许粉浆，金珍菇包卷起来。卷好的金针菇沾裹上一层粉浆。|油锅热至木筷子放入周围会产生小气泡的程度。金针菇下锅，中火炸至金黄。", "", "Carol 自在生活", "咸鲜", 1, ["白胡椒粉1/8茶匙", "盐1/4茶匙", "鸡蛋1个", "水50克", "低筋面粉65克", "玉米粉15克", "金针菇卷", "金针菇100克", "海苔片1张"], "炸"],
+["鸡蛋葱煎饼", null, "", "煎", "鸡蛋 萝卜 牛奶 面粉", "", "葱切葱花，胡萝卜磨碎备受。鸡蛋加入盐及白胡椒粉搅匀。|加牛奶搅匀。加过筛的低筋面粉搅匀。|加胡萝卜及葱拌匀，静置30分钟。平底锅烧热，刷上一层油。|小火加热至锅热，用大汤杓舀1大杓面糊下锅，转动锅子让面糊摊平成圆形。|煎至底部熟就翻面再煎2至3分钟。", "", "Carol 自在生活", "咸鲜", 3, ["胡萝卜1小块", "葱1支", "鸡蛋2个", "盐2克", "白胡椒粉1/8茶匙", "牛奶170克", "低筋面粉100克"], "煎"],
+["酿豆腐泡焖冬瓜", null, "", "焖", "冬瓜 豆腐 虾米 香菇 玉米", "", "豆腐泡用沸水汆水，去表面油分，捞出沥干。每个切半。虾米切碎。2只香菇切碎。|中火烧热少许油，爆香虾米和香菇粒。盛出待用。|鱼肉加入腌料，虾米，香菇粒，葱花。用筷子顺一个方向拌匀。|帮助鱼肉起胶有弹性。用餐刀把鱼肉酿入切开的豆腐泡中。中火把酿了鱼肉的豆腐泡煎至表面金黄，盛出待用。|在原锅中，下少些油，爆香姜片，下香菇和冬瓜。炒匀。加鸡汤。煮至冬瓜开始转变软。|加豆腐泡，煮熟。汤收干一大半。加汁料，洒下葱段。", "", "简易食谱", "咸鲜", 0, ["冬瓜530克", "豆腐泡10个110克", "虾米25克", "香菇4至5只", "白鱼肉300克", "葱1条", "姜片4至5片", "鸡汤1又1/2杯", "葱段", "【腌料】", "生抽1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "盐1/8茶匙", "胡椒粉", "【汁料】", "生抽2茶匙", "蚝油2茶匙", "玉米淀粉1茶匙", "水2汤匙", "香油", "豆腐泡汆水"], "焖"],
+["麻油杏鲍菇", null, "", "", "杏鲍菇 芝麻", "", "杏鲍菇用水快速冲洗一下，顺着纤维用手直接撕开成细条状。|锅中倒香油，中火温热后将杏鲍菇倒入炒匀。|杏鲍菇略变软出水就将盐及味醂加入拌匀再炒1至2分钟。撒上熟白芝麻炒匀。", "", "Carol 自在生活", "咸鲜", 1, ["杏鲍菇300克", "熟白芝麻1大匙", "【调味料】", "香油1.5大匙", "盐3/4茶匙", "味醂1/2茶匙"], ""],
+["芥菜饭", null, "", "", "芥菜 肉丝 香菇 萝卜 虾米", "", "白米洗净将水滤掉。猪肉丝加上酱油、米酒拌匀腌20分钟。|干香菇泡水变软，切丝，红葱头切片。芥菜洗净切碎。|锅中倒入2至3大匙油，下红葱头炒香。|加猪肉丝中火翻炒2至3分钟。加胡萝卜丝翻炒2至3分钟。|加芥菜翻炒1至2分钟。加米炒匀。加水及米酒、酱油、盐、白胡椒粉拌匀，煮开。|加盖，中小火焖煮12至15分钟。关火焖30至40分钟。芥菜饭上下翻搅均匀。", "", "Carol 自在生活", "咸鲜", 3, ["米340克", "猪肉丝100克", "干香菇3-4朵", "胡萝卜80克", "芥菜160克", "红葱头3-4个", "虾米1小把", "水400克", "【调味料】", "酱油1/2茶匙", "米酒1/2茶匙", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["南瓜烧鸡", null, "", "烧", "南瓜 鸡腿 鸡肉", "", "鸡肉用腌鸡肉调料拌匀腌30分钟。|南瓜刷洗净去仔，连皮切块，柳松菇洗净切段。|锅中放3大匙油，油热下腌好的鸡腿块炒至变色捞出。|下原锅中将葱段及姜片炒香。南瓜块下锅炒3至4分钟。|柳松菇下锅炒1至2分钟。鸡腿块及调料放入拌匀。|煮开后转成小火，加盖焖15至20分钟至汤汁收干到剩下1/4。", "", "Carol 自在生活", "咸鲜", 0, ["南瓜350克", "鸡腿3支切块", "柳松菇1把", "葱1支", "姜2-3片", "酱油3大匙", "米酒1大匙", "【调味料】", "酱油1大匙", "高汤150毫升", "盐1/4茶匙", "糖1茶匙"], "烧"],
+["胡萝卜炒蛋", null, "", "炒", "胡萝卜 鸡蛋 牛奶", "", "胡萝卜洗净用刨丝器刨成粗丝。鸡蛋打散加入材料其他调料拌匀。|锅里热3至4大匙油，胡萝卜放入转小火慢慢炒软，加材料中的盐调味。|胡萝卜炒软后将混合好的蛋液直接倒入。|等蛋液略凝固就炒匀。装盘撒上些许干欧芹。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜1支", "盐1/4茶匙", "鸡蛋3颗", "牛奶1大匙", "酱油1茶匙", "味霖1茶匙", "糖1/2茶匙"], "炒"],
+["章鱼饭", null, "", "", "章鱼 海带 米饭", "", "章鱼洗净，内脏去除。入沸水焯至熟捞出冷却。章鱼切小块。|白米淘洗2至3次，水沥干。姜片下锅。|章鱼块，柴鱼海带高汤及调料加入。|放回电饭锅中。选择\"煮饭\"行程。煮好将饭翻松再焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["章鱼300克", "姜4-5片", "白米3杯", "水300克", "柴鱼海带高汤300克", "【调味料】", "酱油60克", "味醂60克"], ""],
+["螃蟹粉丝煲", null, "", "煲", "粉丝 蟹", "", "干粉丝泡水10分钟变软，捞出备受。|葱、蒜、姜及红辣椒切末。螃蟹洗净去鳃，切块。|锅中倒入3大匙油，下葱、蒜、姜及红辣椒末炒香。|下螃蟹翻炒至变色，就将调料及水全部下锅。|加盖，中火煮到沸腾。泡软的粉丝放入拌匀。|加盖，中火焖到汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["螃蟹3只", "干燥粉丝3把", "葱2支", "蒜7-8瓣", "姜3-4片", "红辣椒1支", "水300毫升", "【调味料】", "酱油1.5大匙", "米酒2大匙", "糖1大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙"], "煲"],
+["凉拌紫包菜", null, "", "凉拌", "包菜 萝卜 芝麻", "", "紫包菜洗净，沥干，切细丝。胡萝卜去皮，切细丝。蒜磨泥。|紫包菜及胡萝卜放入碗中，加盐拌匀放置20分钟。|加蒜泥、熟白芝麻及余下调料拌匀。冷藏1至2小时再吃会更爽口。", "", "Carol 自在生活", "清淡", 1, ["紫包菜150克", "胡萝卜50克", "蒜3-4瓣", "熟白芝麻1茶匙", "【调味料】", "盐1/3茶匙", "糖1/2茶匙", "白醋1/2茶匙", "香油2茶匙"], "凉拌"],
+["茄子煎饼", null, "", "煎", "茄子 萝卜 鸡蛋 面粉", "", "茄子洗净去蒂头，切碎。胡萝卜切细丝，葱切小段。|切好的茄子、胡萝卜及葱放入盆中。可以略加一点水调整。|手上抹一点油，抓取茄子蔬菜糊在手中捏成团。|平底锅放2大匙油，油热下蔬菜团压扁。|中小火煎3至4分钟至底部金黄再翻面。反面再煎中小火3至4分钟至金黄。", "", "Carol 自在生活", "咸鲜", 3, ["茄子1条", "胡萝卜30克", "葱1支", "鸡蛋1个", "低筋面粉60克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["芹菜炒鸡丝", null, "", "炒", "鸡丝 芹菜 鸡胸", "", "鸡胸肉切丝。加盐、米酒、淀粉拌匀腌20分钟。蒜切片，红辣椒切段。|芹菜切去根洗净，叶子摘掉，切段。|锅中倒约1大匙油，油热下鸡肉丝翻炒3至4分钟至熟先盛出。|蒜及红辣椒下锅，中小火炒香。加芹菜及水、盐、白胡椒粉大火翻炒2至3分钟。|加鸡丝中大火再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉1块", "芹菜150克", "蒜2-3瓣", "红辣椒1-2支", "【调味料】", "盐1/4茶匙", "米酒1大匙", "淀粉1茶匙", "水2大匙", "盐1/3茶匙", "白胡椒粉"], "炒"],
+["面筋烧菇", null, "", "烧", "面筋", "", "鸿喜菇切去尾部，剥散。锅中放1大匙油，油热下姜片小火爆香。|加鸿喜菇炒匀。加盖小火焖1至2分钟至鸿喜菇软。|加水调味后煮开。加面筋拌匀煮开。|加盖小火焖8至10分钟至汤汁收干。成品冷吃热吃均可。", "", "Carol 自在生活", "咸鲜", 1, ["面筋50克", "鸿喜菇100克", "姜2-3片", "水120克", "【调味料】", "酱油1大匙", "味醂1/2大匙", "糖10克"], "烧"],
+["麻油丝瓜面线", null, "", "", "面线 丝瓜", "", "烧开水，水开后放入面线，面线煮熟。|煮熟的面线捞出沥干，淋上1大匙香油拌匀。|丝瓜去皮切约1厘米厚，枸杞冲一下水。|锅中倒约1大匙香油，油热下姜片炒香。丝瓜下锅，中小火翻炒2分钟。|高汤及调料倒入煮开，加盖焖至丝瓜软。|面线及枸杞加入拌匀煮2至3分钟至沸腾。", "", "Carol 自在生活", "咸鲜", 3, ["丝瓜一条", "姜2-3片", "枸杞1小把", "面线200克", "高汤500毫升", "【调味料】", "香油1大匙", "盐1/2茶匙"], ""],
+["青椒菜脯炒鸡粒", null, "", "炒", "青椒 鸡肉 鸡胸 鸡腿 洋葱 花生 玉米", "", "青椒，菜脯和鸡肉洗净，沥干。青椒，洋葱及鸡肉切块。|鸡肉用腌料腌约20分钟。烧少许油在锅，花生炒至微黄。|盛出放在厨房纸上吸干油脂。下鸡肉炒至熟透，盛出。|下点油，洋葱炒至透明，拨至锅边。|在锅中央下蒜蓉和干葱蓉爆香后，加青椒和菜脯，青椒炒熟。|倒回鸡肉，勾芡。洒下花生。", "", "简易食谱", "咸鲜", 0, ["鸡肉220克", "青椒1/2个", "洋葱1/2个", "菜脯20克", "蒜蓉1茶匙", "干葱蓉1茶匙", "花生20粒", "【腌料】", "生抽2茶匙", "绍兴酒1/2茶匙", "玉米淀粉1茶匙", "姜汁1茶匙", "糖1茶匙", "胡椒粉", "勾芡", "水2汤匙", "糖1/2茶匙", "豆瓣酱2茶匙", "海鲜酱2茶匙"], "炒"],
+["番茄烧豆包", null, "", "烧", "番茄", "", "番茄洗净去蒂，切块。油炸豆包切块。|锅中加热2大匙的油，下番茄块翻炒1至2分钟。|加盖小火焖煮到软。加水煮开。加油炸豆包炒匀。|加调料拌匀，中火收干汤汁剩下至1/2。", "", "Carol 自在生活", "咸鲜", 1, ["番茄3个", "油炸豆包3片", "水50毫升", "【调味料】", "盐1/8茶匙", "酱油1/2茶匙", "黄糖1茶匙", "素番茄酱2大匙"], "烧"],
+["免揉平底锅芝麻葱香大饼", null, "", "", "芝麻 面粉", "", "盐、速发干酵母加入中筋面粉中拌匀。|加水充份搅匀。盖好布静置2小时至面团发至2至3倍大。葱切末。油、盐、白胡椒粉加入拌匀。|葱馅放入发酵好的面团中拌匀8.28厘米的平底锅刷上一层油脂。|面团倒入平底锅。手上沾一点油，面团抹平整。加盖室温发酵60分钟。表面涂抹一层油，均匀撒上熟白芝麻。|直接开小火加热，加盖焖煎10至12分钟至底部金黄再翻面。|顺着饼的周围淋一点油，加盖再焖煎8至10分钟至底部金黄即可出锅。", "", "Carol 自在生活", "咸鲜", 3, ["免揉发面饼", "中筋面粉300克", "盐1/2茶匙", "速发干酵母1/2茶匙", "水215克", "葱馅", "葱50克", "油15克", "白胡椒粉1/4茶匙", "熟白芝麻2茶匙"], ""],
+["板栗烧鸡", null, "", "烧", "板栗 鸡腿", "", "干栗子泡冷水泡到膨胀变软。泡软的栗子用牙签将栗子中间没有惕除干净的壳挑出来。|鸡腿肉切小块，葱切段，姜切片。|起油锅，处理好的栗子用3至4大匙热油炒香捞出。|葱及姜下锅爆香，加鸡腿肉炒香至金黄，加绍兴酒。|板栗下锅，加鸡高汤及酱油，白胡椒粉调味。|用中小火焖30至40分钟到板栗焖到软烂，出锅前加入一些葱段略炒即可起锅。", "", "Carol 自在生活", "咸鲜", 0, ["无骨鸡腿肉4只", "干栗子150克", "葱", "姜4-5片", "【调味料】", "绍兴酒1大匙", "酱油2大匙", "盐1/2茶匙", "糖1大匙", "白胡椒粉1/4茶匙", "鸡高汤300毫升"], "烧"],
+["雪菜炒蛋", null, "", "炒", "雪菜 鸡蛋", "", "雪里红冲洗掉多余的盐分，切碎。|葱切小段。鸡蛋加入米酒、盐、白胡椒粉拌匀。|加葱拌匀。锅中倒2大匙油，油热下雪里红。|加糖，中火翻炒1至2分钟。加蛋液，中火煎至底部凝固。|中大火翻炒2至3分钟至蛋熟。", "", "Carol 自在生活", "咸鲜", 1, ["雪里红100克", "葱2-3支", "鸡蛋3个", "【调味料】", "米酒1茶匙", "盐1/4茶匙", "白胡椒粉", "糖1/2茶匙"], "炒"],
+["免揉免擀韭菜粉丝馅饼", null, "", "", "粉丝 韭菜 鸡蛋 虾皮 面皮 面粉", "", "粉丝泡水10分钟变软，切0.5厘米小段。韭菜洗净，切0.5厘米小段。|鸡蛋加1/8茶匙盐打散，用3大油炒成碎蛋。材料放入盆中，加调料拌匀。|材料放入盆中，用木匙搅拌3至4分钟至均匀。表面抹一点油，密封醒置1小时。手上抹油，面团从盆中移至桌面。|面团光滑面翻折出来，平均分切8等份。每一个小面团将光滑面翻折出来滚圆，休息10分钟。|双手抹油将面团拉开，放在桌上把面皮用手摊薄。中间放上馅料，周围面皮往中间拉。收口捏紧，压扁。|平底锅倒油热，馅饼收口朝下按压下锅。中小火煎至两面金黄。", "", "Carol 自在生活", "咸鲜", 3, ["粉丝1把", "韭菜150克", "鸡蛋2颗", "虾皮3大匙", "【调味料】", "香油1大匙", "盐1/3茶匙", "酱油1茶匙", "白胡椒粉", "中筋面粉300克", "盐1克", "水190克", "鸡蛋1个"], ""],
+["椒盐鱿鱼", null, "", "", "鱿鱼 鸡蛋 红薯", "", "鱿鱼入沸水焯2分钟至半熟捞出，冷却。|姜切丝。烫好的鱿鱼加入姜丝及调料。充份拌匀腌30分钟。|腌好的鱿鱼加入鸡蛋及1大匙粗红薯粉拌匀。|每一条鱿鱼表面再沾裹一层粗红薯粉。|锅中倒入约400毫升的油，油热至木筷子放入有小气泡产生的程度就将鱿鱼。|中火炸至金黄捞出，复炸30秒。捞出放网架沥油，可以搭配椒盐同食。", "", "Carol 自在生活", "咸鲜", 0, ["鱿鱼600克", "姜3-4片", "鸡蛋1个", "粗红薯粉50克", "【调味料】", "米酒1大匙", "盐1/4茶匙", "酱油1大匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], ""],
+["凉拌麻油杏鲍菇", null, "", "凉拌", "杏鲍菇", "", "姜切丝。杏鲍菇切片。|煮开一锅水，加杏鲍菇。中大火焯水1至2分钟捞出沥干。|加姜丝及调料拌匀。冷藏2至3小时入味。", "", "Carol 自在生活", "清淡", 1, ["杏鲍菇300克", "姜3-4片", "【调味料】", "盐1/2茶匙", "糖1/4茶匙", "酱油1/2茶匙", "香油1大匙"], "凉拌"],
+["鲜鱼芋头米粉锅", null, "", "", "米粉 鱼 芋头 芥菜 菜心 虾米", "", "香菜及青蒜青洗净，切段。芋头去皮切块。|锅中倒4至5大匙油，油热下芋头块煎至金黄盛出。|干煎鱼切块，芥菜心洗净切小块。干米粉放入足量的水中泡15至20分钟变软捞出。|鸡高汤煮开，米粉下锅。芋头、芥菜下锅。|鱼块、虾米及油葱酥放入。加调料拌匀煮开。|调整至小火，加盖熬煮30至40分钟至芋头软烂。香菜及青蒜加入再煮2至3分钟。", "", "Carol 自在生活", "咸鲜", 3, ["香菜1颗", "青蒜1支", "芋头1/2个", "干煎鱼一条", "芥菜心200克", "干燥米粉200克", "鸡高汤1200毫升", "虾米1大匙", "油葱酥1大匙", "米酒2大匙", "盐1茶匙", "白胡椒粉1/2茶匙"], ""],
+["莲藕焖排骨", null, "", "焖", "排骨 莲藕 玉米", "", "排骨切约11/2至2吋大小的粗块。用腌料拌匀，腌约20分钟。|烧热少许油，爆香姜片，压烂的南乳。要快手拌匀。|下排骨，炒匀。加莲藕。加水。加盖“密封”。煮35分钟。|待活塞下降，打开盖。加芡汁。", "", "简易食谱", "咸鲜", 0, ["姜3片", "南乳1砖", "排骨270克", "莲藕200克", "水3/4杯", "【腌料】", "生抽2茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "绍兴酒1茶匙", "胡椒粉", "勾芡", "生抽1茶匙", "老抽1/2茶匙", "玉米淀粉2茶匙", "水1汤匙", "南乳"], "焖"],
+["梅子烧南瓜", null, "", "烧", "南瓜", "", "栗南瓜连皮刷洗净，取籽切块。|锅中倒1大匙油，油热下南瓜中火翻炒3至4分钟。|梅子放入拌匀。调料及水加入拌匀煮开。|加盖小火焖10至15分钟至南瓜软烂。", "", "Carol 自在生活", "咸鲜", 1, ["栗南瓜400克", "水300克", "【调味料】", "味醂1大匙", "酱油1大匙", "黄糖1/2大匙"], "烧"],
+["番茄金枪鱼冷面", null, "", "", "金枪鱼 番茄 鲔 面条", "", "番茄洗净切丁。香菜洗净切末，蒜切末。番茄丁加入蒜末、香菜及调料拌匀。|油渍金枪鱼加入拌匀，冷藏。干面条放入1000毫升煮开的水中。|约煮6至8分钟至熟捞出，马上放入冰块水中冷却捞出。|面条拌入番茄金枪鱼酱拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["番茄2个", "香菜2颗", "蒜2-3瓣", "油渍金枪鱼罐头180克", "干燥面条160克", "【调味料】", "盐1/4茶匙", "黑胡椒粒1/8茶匙", "橄榄油1大匙", "意大利综合干燥香草1/4茶匙"], ""],
+["菠菜炒牛肉", null, "", "炒", "菠菜 牛肉 肉丝", "", "牛肉丝加入米酒、酱油、淀粉拌匀腌20分钟。|菠菜洗净切去根部，切段。蒜切片，红辣椒切片。|锅中倒约2大匙油，油热下红辣椒及蒜片炒香。|加牛肉丝中大火翻炒2至3分钟至7至8分熟。|加菠菜及调料，中大火翻炒3至4分钟。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉丝250克", "菠菜250克", "蒜2-3瓣", "红辣椒1支", "【调味料】", "米酒1大匙", "酱油2茶匙", "淀粉1茶匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["豆腐野菜丸子", null, "", "", "豆腐 鸡蛋 木耳 萝卜 香菇 芝麻", "", "干香菇泡清水约10分钟变软，切末。木耳切细丝，胡萝卜刨细丝，香菜切末。|板豆腐上压重物静置20分钟，渗出来的水倒掉。|用叉子将豆腐压成泥状。依次将材料及调料加入拌匀。|双手抹上一点油，豆腐馅放在手上捏成丸型。|锅中倒油，油热就将豆腐丸子小心放入。|底部炸到金黄才翻面，以中小火将豆腐丸子两面炸至金黄。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐400克", "鸡蛋1颗", "木耳2-3片", "胡萝卜1/3条", "干香菇2朵", "香菜1小把", "白芝麻1大匙", "【调味料】", "淀粉5大匙", "味醂1大匙", "酱油2大匙", "盐1/3茶匙", "白胡椒粉"], ""],
+["番茄金枪鱼意大利面", null, "", "", "意大利面 金枪鱼 番茄 鲔 洋葱", "", "番茄洗净去蒂，在尾部划上十字痕迹。|煮一锅沸水，番茄放入焯水1至2分钟至番茄表皮翻起。|取出冲冷水，用手将番茄皮撕去。番茄切碎丁状，洋葱及蒜切末。|锅里放入橄榄油，加入洋葱末及蒜末，中小火炒4至5分钟。番茄丁，调料及水加入拌匀。|加盖小火焖7至8分钟至番茄软。水煮金枪鱼罐头加入拌匀煮2至3分钟。|加煮好的意大利面拌匀再煮1分钟。出锅前撒上干欧芹拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["番茄300克", "洋葱1/4颗", "水煮金枪鱼罐头1罐", "蒜5-6瓣", "橄榄油1大匙", "水2大匙", "【调味料】", "盐1/2茶匙", "黑胡椒粉1/4茶匙", "番茄酱3大匙", "干燥欧芹1茶匙", "意大利面220克"], ""],
+["肉末炒四季豆", null, "", "炒", "肉末 四季豆", "", "四季豆摘去头尾，撕掉两侧粗丝，切1厘米宽丁状。|蒜切末，红辣椒切小段。锅中倒1大匙油，肉末放入炒散至变色。|加入红辣椒及黑豆豉，小火翻炒2至3分钟炒香。|四季豆及1大匙水放入。调料依次加入拌匀。|小火持续翻炒3分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["四季豆250克", "猪肉末100克", "蒜2瓣", "红辣椒1支", "黑豆豉1大匙", "【调味料】", "水1大匙", "酱油1/2大匙", "米酒1/2大匙", "盐1/4茶匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["塔香茄子", null, "", "", "茄子", "", "蒜切片，红辣椒切斜段，九层塔洗净沥干。|茄子洗净去除蒂头，炒之前切约2厘米段状。|锅中倒2.5大匙油，下蒜及红辣椒翻炒2分钟炒香。|切段的茄子下锅，快速将茄子与锅中的油拌匀。|加3大匙清水拌匀。加盖以中火焖3分钟。|时间到打开锅盖，调料加入炒匀。加九层塔拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["茄子250克", "蒜2-3瓣", "红辣椒1支", "九层塔1把", "【调味料】", "酱油1.5大匙", "糖1/2大匙", "盐1/4茶匙", "清水3大匙"], ""],
+["文蛤番茄意大利面", null, "", "", "意大利面 文蛤 番茄 洋葱 大蒜", "", "锅里放入橄榄油，加入洋葱末及蒜末，中小火炒4至5分钟。|加小番茄再翻炒2至3分钟。加番茄泥，加盐及黑胡椒粉拌匀煮开。|加文蛤及白酒。加盖开大火焖3分钟至文蛤打开。|煮好的水管面下锅炒3至4分钟。出锅前将九层塔叶放入拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["洋葱1/8颗", "大蒜3-4瓣", "番茄泥300克", "小番茄15-20颗", "文蛤300克", "九层塔1小把", "【调味料】", "盐3/4茶匙", "黑胡椒粉1/8茶匙", "白葡萄酒60克", "尖管面240克"], ""],
+["肉末炒酸菜", null, "", "炒", "肉末 酸菜", "", "酸菜切碎。放入沸水中煮2至3分钟捞出去除多余咸味。|葱切小段，红辣椒切小段，蒜切片。|锅中倒1大匙油，油热下猪肉末炒散。炒至猪肉末变色将葱，红辣椒及蒜下锅。|加米酒，酱油及盐拌匀，中火煮至汤汁收干。|酸菜下锅，中火翻炒3至4分钟。加糖及白胡椒粉大火板炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["酸菜150克", "猪肉末200克", "葱1支", "红辣椒2支", "蒜3-4瓣", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/4茶匙", "糖1/2大匙", "白胡椒粉1/8茶匙"], "炒"],
+["焖香菇", null, "", "焖", "香菇 生菜 玉米", "", "香菇先冲水，用水浸约半小时，转变软就去蒂。|污物冲洗洁净。换清水，继续浸透香菇至完全变软。捞出香菇。浸香菇的水留用。|用酌量淀粉，用手搓匀香菇，待片刻后，冲水洗净。|香菇，浸香菇的水，冰糖和少许油放入深锅中，用中小火煮软，水收干至浓稠。|如中途不够水分，可再加少许沸水，继续焖煮，约20至25分钟，直至香菇入味。|加芡汁。如不够咸或甜，酌量加生抽或糖。铺在已拖水的生菜上面，淋上焖香菇的汁料。", "", "简易食谱", "咸鲜", 1, ["香菇8至10只", "冰糖1小块", "生菜", "淀粉", "菜油", "芡汁", "生抽1茶匙", "蚝油2汤匙", "玉米淀粉/淀粉2茶匙", "水2汤匙", "香油"], "焖"],
+["南瓜汁鸡肉意大利粉", null, "", "", "意大利粉 鸡肉 南瓜 洋葱 鸡胸", "", "鸡肉用腌料拌匀。中大火热锅，下黄油和橄榄油。|加洋葱炒香。拨至锅边。中央下蒜蓉爆香，炒匀。|中央再加少许油，下鸡肉。炒至转色。|加南瓜泥，炒匀。加鸡汤。煮开后，转中火煮3分钟。加椰汁。|炒鸡肉煮汁的同时，按包装纸上的指示时间，意大利粉煮少1分钟。|捞出。意大利粉倒入南瓜汁中，快手拌匀，煮1分钟。洒下洋香菜，南瓜籽。", "", "简易食谱", "咸鲜", 3, ["黄油1小丁块", "橄榄油2茶匙", "洋葱1/2个", "蒜蓉1茶匙", "鸡胸肉180克", "南瓜泥1杯", "鸡汤1杯", "椰汁3汤匙", "意大利粉200克", "洋香菜", "南瓜籽", "【腌料】", "盐1/8茶匙", "生抽1茶匙", "胡椒粉"], ""],
+["照烧豆腐鸡肉饼", null, "", "照烧", "鸡肉 豆腐", "", "鸡肉切粗块，加食物搞拌器中搞烂。加豆腐再拌匀。|如不用食物搞拌器，可把鸡肉剁烂，拌入豆腐搞烂。|鸡肉和豆腐放入一深盘中，加腌料和葱花。|腌约15分钟。汁料材料拌匀。中火热锅。|用干净的湿手，或大匙羹，或雪糕大匙，鸡肉和豆腐混合物，分成6至8个圆饼。|放入油锅中，煎至两面金黄。加汁料，加盖，煮2分钟，煮至汁收干一半。", "", "简易食谱", "咸鲜", 0, ["鸡肉200克", "硬豆腐2件150克", "葱1条", "【腌料】", "生抽1茶匙", "盐1/8茶匙", "胡椒粉", "【汁料】", "生抽1又1/2汤匙", "味醂1又1/2汤匙", "糖3茶匙"], "照烧"],
+["清炒豆芽", null, "", "清炒", "豆芽 韭菜", "", "绿豆芽冲洗净，沥干。韭菜洗净切段，蒜切片。|锅中倒2大匙油，油热下蒜片炒香。加绿豆芽，中火炒匀。|加调料及韭菜，中火炒2至3分钟。", "", "Carol 自在生活", "清淡", 1, ["绿豆芽300克", "韭菜1小把", "蒜3-4瓣", "【调味料】", "盐1/4茶匙", "鱼露1/2茶匙"], "清炒"],
+["大蒜鸡意大利面", null, "", "", "意大利面 大蒜 鸡胸 甜椒 菠菜 鸡肉", "", "鸡胸肉加盐和黑胡椒调味，煎或烤至中心熟透，切片。意面另煮熟，沥干。|橄榄油炒香蒜末，加入甜椒炒软，倒白葡萄酒煮约3分钟。|放菠菜、淡奶油和芝士粉，煮开后拌入意面。|小火煮2至3分钟让面吸汁，调味装盘，摆上鸡肉，浇余下蒜香白酱。", "", "Carol 自在生活", "咸鲜", 3, ["鸡胸肉", "意大利面", "大蒜", "甜椒", "菠菜", "淡奶油", "白葡萄酒", "芝士粉", "橄榄油", "盐", "黑胡椒"], ""],
+["木耳烧鸡", null, "", "烧", "木耳 鸡肉", "", "干木耳泡足量的水2至3小时至完全变软膨胀，捞出沥干。|红辣椒切段，葱切段。锅中倒约1大匙油，油热下鸡肉块。|中大火翻炒5至6分钟煎至表皮微金黄。下辛香材料翻炒2至3分钟。|木耳放入拌匀，中火炒2至3分钟。加入冷水及调料拌匀煮开。|盖锅小火炖25至30分钟至汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["干燥木耳30克", "鸡肉半只切块", "姜3-4片", "红辣椒1支", "葱2支", "冷水200毫升", "【调味料】", "米酒3大匙", "酱油3大匙", "盐1/2茶匙", "糖1大匙"], "烧"],
+["豆豉焖苦瓜", null, "", "焖", "苦瓜", "", "苦瓜切对半去仔切大段。锅里放4至5大匙油热。|苦瓜下锅，用中小火两面各煎3至4分钟捞出。|原锅将豆豉，下红辣椒及蒜炒香。煎好的苦瓜下锅。|依次将八角及调料下锅。煮开就转成小火，加盖。|微小火焖约20至25分钟至汤汁收干。此道料理多做可以放冰箱冷食。", "", "Carol 自在生活", "咸鲜", 1, ["白玉苦瓜2条", "豆豉1大匙", "八角2-3颗", "红辣椒1支", "蒜3-4瓣", "【调味料】", "酱油50毫升", "黄糖1.5大匙", "水200毫升"], "焖"],
+["包菜培根意大利面", null, "", "", "包菜 意大利面 培根", "", "烧开水，水中加入1/2大匙盐。水开后放入意大利面条以放射状，按包装时间煮熟就捞出沥干。|在煮好的意大利面倒入2大匙橄榄油拌匀避免黏成一团。|包菜洗净沥干水粉切粗条状。培根切宽约2厘米，鳀鱼捣碎。蒜切片，干辣椒切段。|锅中倒2大匙橄榄油。油温热就将蒜片及干辣椒段放入炒香。培根下锅，中小火翻炒2至3分钟。鳀鱼加入拌匀。|包菜及调料下锅炒2分钟。事先备好的意大利面及煮面汤放入拌匀。|略翻炒1分钟。盛盘可以撒上些许干欧芹。", "", "Carol 自在生活", "咸鲜", 3, ["意大利细面150克", "盐1/2大匙", "清水", "包菜200克", "培根120克", "油渍鳀鱼3-4尾", "蒜2-3瓣", "干辣椒2-3支", "煮面汤2大匙", "盐1/3茶匙", "黑胡椒1/4茶匙"], ""],
+["豆腐猪肉煎饼", null, "", "煎", "豆腐 肉末 鸡蛋 生菜 萝卜 玉米", "", "豆腐用厨房纸吸干多余水分。用一深盘，猪肉末，豆腐，鸡蛋和腌料拌匀。|放入冰箱中，冷藏30分钟。分成四等份。|用手搓圆，轻轻压扁成圆饼。热锅，中火把肉饼两面煎至微黄色。|加盖转小火煮约4分钟。加汁料，煮开。|煎好的豆腐猪肉饼放在上面。淋上汁料。或汁料放在旁边，蘸汁料吃。", "", "简易食谱", "咸鲜", 0, ["猪肉末150克", "板豆腐1块74克", "鸡蛋1只", "生菜丝", "胡萝卜丝", "【腌料】", "生抽1茶匙", "玉米淀粉2茶匙", "盐", "胡椒粉", "【汁料】", "水3汤匙", "生抽1茶匙", "糖2茶匙", "鱼露1茶匙"], "煎"],
+["粉蒸南瓜", null, "", "粉蒸", "南瓜", "", "南瓜洗净，去籽切块。加调料拌匀腌15分钟。|加五香蒸肉粉及水拌匀，加耐热容器中。|容器表面包覆一张铝箔纸或盖盘子，大火蒸25分钟至米粉软烂。", "", "Carol 自在生活", "咸鲜", 1, ["南瓜300克", "五香蒸肉粉50克", "水100克", "【调味料】", "液体植物油1茶匙", "酱油1/2大匙", "糖1/4茶匙", "盐1/4茶匙"], "粉蒸"],
+["墨鱼意大利面", null, "", "", "意大利面 墨鱼 番茄 洋葱", "", "烧开水，水中加入1/2大匙盐。|水开后放入意大利面条以放射状，按包装时间煮熟就捞出沥干。|锅里放入橄榄油2大匙，加入洋葱末蒜末及红辣椒，小火炒4至5分钟。|下软丝炒香。白葡萄酒，鳀鱼及番茄泥加入拌匀。|墨囊的汁液挤入，加高汤及调料煮开。|煮好的意大利面下锅，煮1至2分钟。干欧芹加入拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["软丝300克", "墨囊3个", "牛番茄1颗", "蒜3-4瓣", "洋葱1/2颗", "红辣椒1条", "鳀鱼3-4条", "白葡萄酒90毫升", "西式高汤90毫升", "干燥欧芹3茶匙", "【调味料】", "盐1茶匙", "黑胡椒1/2茶匙", "在尾部划上十字痕迹", "红辣椒切小段", "鳀鱼剁碎"], ""],
+["毛豆炒鸡丁", null, "", "炒", "鸡丁 毛豆", "", "冷冻熟毛豆放室温解冻。鸡里脊肉切约1厘米立方丁状。|加酱油、米酒、淀粉拌匀腌15至20分钟入味。辣椒切段，蒜切片。|锅中倒2大匙油，油温热，腌好的鸡里脊肉下锅。|中大火翻炒2至3分钟至7至8分熟捞出。辣椒及蒜片下锅爆香。|加毛豆及盐、酱油、糖、白胡椒粉、水翻炒2至3分钟。|加鸡丁，中大火翻炒1分钟至鸡肉全熟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡里脊肉200克", "冷冻熟毛豆150克", "辣椒1支", "蒜2-3瓣", "【调味料】", "酱油2茶匙", "米酒2茶匙", "淀粉1/2茶匙", "盐1/4茶匙", "酱油1茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙", "水1大匙"], "炒"],
+["鲜香菇烧蒲瓜", null, "", "烧", "蒲瓜 香菇", "", "新鲜香菇快速冲洗净，水分沥干，切条状。|蒲瓜去皮切约厚0.5厘米片状。锅中倒1大匙油，油热下姜片爆香。|香菇下锅，小火翻炒2至3分钟。蒲瓜及调料放入拌匀。|加盖小火焖6至8分钟至材料软。", "", "Carol 自在生活", "咸鲜", 1, ["新鲜香菇250克", "蒲瓜1/2颗", "姜2-3片", "【调味料】", "盐1/2茶匙", "酱油1/2茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "烧"],
+["山药牛奶鸡蛋烙饼", null, "", "烙", "鸡蛋 山药 牛奶 面粉", "", "山药去皮切片，蒸15至20分钟后压泥，加牛奶搅匀。|200克面粉拌入糖、盐、奶粉和3克酵母，加入鸡蛋、油和山药泥，按软硬分次添奶。|揉光后发约1小时至两倍大，排气擀开，压成小饼，再发30分钟。|平底锅小火干烙2分钟，翻面再烙1至2分钟，饼身蓬松、中心熟透即可。", "", "Carol 自在生活", "咸鲜", 3, ["山药", "牛奶", "鸡蛋", "中筋面粉", "糖", "盐", "奶粉", "油", "干酵母"], "烙"],
+["芹菜炒牛肉", null, "", "炒", "芹菜 牛肉", "", "芹菜洗净，根部切除并将叶子摘除，切段。|牛小排切条，加米酒、酱油、淀粉、油拌匀腌15至20分钟。|红辣椒切小段，青蒜切斜段。锅中放3大匙油，油热下牛肉条炒熟捞出。|红辣椒放入炒锅，中小火炒香。加芹菜炒匀。加盐、白胡椒粉大火炒匀。|加牛肉炒匀，加蚝油、糖大火炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["牛小排250克", "芹菜200克", "青蒜1支", "辣椒2支", "【调味料】", "米酒2茶匙", "酱油2茶匙", "淀粉1茶匙", "油2茶匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "蚝油1茶匙", "糖1/4茶匙"], "炒"],
+["豆豉萝卜干小炒", null, "", "炒", "萝卜 豆腐 虾皮", "", "萝卜干泡水去除多余盐份，沥干。|豆腐干切小丁。辣椒切小段，蒜切验。炒锅不放油，萝卜干下锅。|中小火翻炒3至4分钟将萝卜干多余水分炒干盛出。|锅中倒3至4大匙油，油热下辣椒及蒜片炒香。|加豆干丁，中火翻炒2至3分钟。依次加入虾皮、豆豉及调料炒匀。|加萝卜干，中大火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["萝卜干160克", "豆腐干180克", "豆豉2大匙", "虾皮10克", "辣椒2支", "蒜6-7瓣", "【调味料】", "米酒1大匙", "盐1/8茶匙", "酱油1大匙", "糖1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["排骨芋头糙米粥", null, "", "", "排骨 芋头 糙米", "", "烧开水煮开，放2至3片姜。猪小排放入焯水至变色就可以捞出。|芋头去皮切小方块，红葱头切片，余下姜片切丝。|锅中倒1大匙油，下红葱头炒香。下芋头块翻炒2至3分钟。|糙米洗净放入2000毫升的清水中。依次将焯水好的猪小排，芋头，姜丝及调料下锅。|煮开后加盖关小火熬煮15分钟。|煮好不要开盖焖40至50分钟。食用前可以洒些葱花。", "", "Carol 自在生活", "咸鲜", 3, ["猪小排600克", "芋头300克", "糙米300克", "姜6-7片", "红葱头3-4瓣", "葱1支", "清水2000毫升", "【调味料】", "米酒3大匙", "盐1茶匙", "白胡椒粉1/4茶匙"], ""],
+["彩椒鸡丝", null, "", "", "鸡丝 彩椒 鸡胸 甜椒 芦笋 芝麻", "", "鸡胸肉用少许盐及米酒，黑胡椒腌30分钟。|腌好的鸡肉放上电锅或蒸笼大火蒸10分钟至熟，拿出来晾凉用手撕成细条。|芦笋切3段用热水焯水30秒捞出，加冷开水中漂凉后捞出沥干。|红黄甜椒洗净去仔切细条。蒜及姜片切末，与调料拌匀。|淋上鸡丝及蔬菜丝上拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉2块", "红甜椒1/2个", "黄甜椒1/2个", "芦笋1/2把", "【调味料】", "蒜2-3瓣", "姜1片", "酱油2大匙", "黑醋1大匙", "蜂蜜1大匙", "香油1大匙", "芝麻酱1.5大匙", "炒熟白芝麻1大匙"], ""],
+["番茄煮蛋", null, "", "煮", "番茄 鸡蛋", "", "番茄切大块，鸡蛋加一点水打散。生抽、淀粉和水调成芡汁。|热油倒入蛋液，等底部凝固再轻推成大块，盛出。|余油爆香蒜蓉，下番茄，加盐、糖和少量水炒软。|倒入番茄酱，鸡蛋回锅炒熟，淋薄芡，撒葱段。", "", "简易食谱", "咸鲜", 1, ["番茄", "鸡蛋", "蒜", "番茄酱", "盐", "糖", "生抽", "淀粉", "葱", "油"], "煮"],
+["南瓜韭菜芝麻烤饼", null, "", "烤", "芝麻 韭菜 南瓜 面粉", "", "南瓜切块蒸软，取200克压泥，放凉后与300克面粉、糖、盐、油及酵母揉匀发酵。|韭菜切碎，拌入香油、白胡椒和盐。面团分份，松弛15分钟。|擀薄后包入韭菜馅，收口压扁，表面刷水蘸芝麻，醒发30分钟。|烤箱预热到170℃，烤约18分钟至表面金黄，取出放架上散热。", "", "Carol 自在生活", "咸鲜", 3, ["南瓜", "韭菜", "白芝麻", "面粉", "糖", "盐", "油", "干酵母", "香油", "白胡椒"], "烤"],
+["青椒炒肉丝", null, "", "炒", "青椒 肉丝", "", "猪肉丝用酱油、米酒和淀粉抓匀，腌20分钟，青椒切丝，蒜切片。|热油滑炒肉丝，变色后盛出。|余油爆香蒜片，下青椒炒1至2分钟，放酱油、盐和少许糖炒匀。|肉丝回锅，中大火再炒1至2分钟至熟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝", "青椒", "蒜", "酱油", "米酒", "淀粉", "盐", "糖", "油"], "炒"],
+["四季豆粉丝条", null, "", "", "粉丝 四季豆", "", "四季豆摘去头尾，撕掉两侧粗丝，切5厘米段状。蒜切片。|宽条粉丝泡水10分钟变软捞出切大段。|锅中倒入2大匙油，下油温热就将蒜片炒香，再四季豆放入翻炒2至3分钟。|加高汤及调料煮开。宽条粉丝放入拌匀。|加盖小火焖至汤汁收干，粉丝变软。", "", "Carol 自在生活", "咸鲜", 1, ["四季豆200克", "蒜2-3瓣", "宽条粉丝1把", "高汤150毫升", "【调味料】", "甜面酱1.5大匙", "酱油1大匙", "糖1/4茶匙", "盐1/4茶匙", "白胡椒粉"], ""],
+["樱花虾芋头香芹粥", null, "", "", "虾 芋头 香菇 芹菜 萝卜 大米", "", "干香菇泡冷水10至15分钟变软，切丝。|芋头去皮切约1厘米见方丁状，芹菜洗净摘去叶子切末，红葱头切片。|米冲洗净，沥干。锅中倒2大匙油，油热下红葱头爆香。香菇丝加入炒1至2分钟。|依次将芋头丁，樱花虾及萝卜干下锅炒3至4分钟均匀。|炖锅中放入2400毫升的水烧开，加姜片及洗净的米。炒香的馅料及调料加入拌匀。|煮开后关小火，加盖焖50分钟至软烂。吃之前将芹菜加入再煮1至2分钟。", "", "Carol 自在生活", "咸鲜", 3, ["芋头350克", "樱花虾30克", "干香菇4-5朵", "芹菜3支", "萝卜干100克", "红葱头3-4个", "姜2-3片", "米240克", "水2400毫升", "【调味料】", "盐1.5茶匙", "酱油1大匙", "米酒2大匙", "白胡椒粉1/4茶匙"], ""],
+["豆干炒肉丝", null, "", "炒", "豆干 肉丝 豆腐", "", "猪肉丝加入米酒、酱油、淀粉拌匀腌20分钟。|蒜切片，红辣椒切斜段，葱切段。豆腐干切细条。|锅中倒约3大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|蒜片，下红辣椒及葱炒香。|加豆腐干翻炒2分钟，加水及盐、酱油、糖炒匀。加猪肉丝，大火拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝150克", "豆腐干3块", "蒜3-4瓣", "红辣椒1支", "葱2支", "水2大匙", "【调味料】", "米酒1茶匙", "酱油1茶大匙", "淀粉1/2茶匙", "盐1/4茶匙", "酱油1大匙", "糖1/2大匙"], "炒"],
+["腐竹尖椒", null, "", "", "腐竹 糯米 甜椒", "", "腐竹泡热水500克1至2小时变软，捞出沥干切段。|青龙辣椒去蒂头切斜段，红甜椒去蒂头去籽切粗条。|锅中倒2大匙油，油热下腐竹翻炒1分钟。加青龙辣椒及红甜椒炒匀。|加调料及水拌匀，中小火翻炒2至3分钟。|加淀粉水，边加边搅翻炒至汤汁收浓稠。", "", "Carol 自在生活", "咸鲜", 1, ["干腐竹100克", "青龙辣椒125克", "红甜椒50克", "水50克", "【调味料】", "盐1/4茶匙", "酱油1大匙", "糖1/4茶匙", "淀粉水1大匙"], ""],
+["冲绳金枪鱼拌炒面线", null, "", "拌", "面线 金枪鱼 鲔 韭菜", "", "韭菜及葱洗净，切段。干面线放入沸水中煮30至60秒捞出。|油渍金枪鱼罐头整罐下锅，中火炒散。加韭菜及葱翻炒1分钟。|加面线及调料，中火翻炒1至2分钟至均匀。", "", "Carol 自在生活", "咸鲜", 3, ["干燥面线160克", "韭菜1把", "葱2-3支", "油渍金枪鱼罐头1罐", "【调味料】", "盐1/4-1/3茶匙", "白胡椒粉"], "拌"],
+["青椒洋葱回锅肉", null, "", "", "洋葱 青椒", "", "冷却的带皮前腿肉切薄片。|青椒去籽切菱形、洋葱切丝、辣椒切斜段。蒜切片、姜切3至4片。|锅中倒1/2大匙油，油热下肉片翻炒3至4分钟将多余的油脂炒出来，肉片边缘带点金黄焦香盛出。|加蒜片、姜片、辣椒段及洋葱丝，中火翻炒1至2分钟。|加青椒，中火翻炒1至2分钟。加调料炒匀。加肉片，中大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["带皮前腿肉一块150克", "青椒1个", "洋葱1/2个", "辣椒1个", "蒜5-6瓣", "姜1块", "【调味料】", "米酒1大匙", "酱油1/2大匙", "盐1/4茶匙", "糖1茶匙", "辣豆瓣酱1大匙"], ""],
+["素烩香菇", null, "", "烩", "香菇", "", "上海青洗净，叶子一片片剥下。干香菇用冷水泡至膨胀变软，蒂头切除。|烧开水，水中放少许盐。上海青放入焯水20秒捞出。|烫好的上海青整齐排入盘中。|锅中倒1大匙油，油热下香菇炒匀。素高汤及调料加入拌匀。|加盖小火焖2至3分钟至香菇入味。|用淀粉水勾薄芡。香菇捞出整齐排放在上海青上。汤汁淋上。", "", "Carol 自在生活", "咸鲜", 1, ["上海青200克", "干香菇8-10朵", "素高汤150毫升", "【调味料】", "盐1/2茶匙", "素油膏2茶匙", "糖1/4茶匙", "淀粉1茶匙", "水1茶匙"], "烩"],
+["牛奶玉米煎饼", null, "", "煎", "玉米 牛奶 面粉 鸡蛋", "", "低筋面粉+玉米粉拌匀用筛网过筛。|粉类，鸡蛋，橄榄油，盐放入盆中，加牛奶及玉米酱用打蛋器调成均匀无粉粒的面糊。|工作盆覆盖好保鲜膜醒置30分钟。平底锅热少许油，醒置好的面糊舀入锅中。|全程小火，一面煎熟再翻面，两面煎到金黄。依次将全部面糊煎完。", "", "Carol 自在生活", "咸鲜", 3, ["低筋面粉100克", "全麦面粉30克", "玉米粉20克", "鸡蛋1颗", "牛奶200毫升", "甜玉米酱200克", "橄榄油1大匙", "盐1/3茶匙"], "煎"],
+["焗泡菜鸡翅", null, "", "焗", "鸡翅 泡菜", "", "预热烤箱至200℃/400F。洗净鸡翅，用厨房纸抹干。|腌料材料，加电动搞拌器中打烂成糊状。|加一食物袋中，连鸡翅和泡菜一起放入袋中。|腌约30分钟。鸡翅和泡菜，连汁转置焗盘中。|加已预热的烤箱的中层铁架上，焗约20分钟，或直至熟透。|铁架转至上层，见鸡皮转金黄。", "", "简易食谱", "香辣", 0, ["鸡翅12只560克", "【腌料】", "梨子1个150克", "蒜1粒", "姜8克", "韩国辣椒酱25克1汤匙", "黄糖2茶匙", "生抽3茶匙", "水60毫升"], "焗"],
+["蒜香红薯叶", null, "", "", "红薯叶", "", "蒜切碎。红薯叶洗净，前端嫩叶及茎摘下。|较粗的叶梗表面粗纤维撕去。处理完成的叶子及茎分开。|煮开一锅水，水中添加1/2茶匙盐。红薯茎的部分先放入焯水1至2分钟捞出。|红薯叶部分放入焯水1至2分钟捞出。沥干放碗中。加蒜末及调料拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["红薯叶200克", "蒜4-5瓣", "【调味料】", "盐1/3茶匙", "酱油1茶匙", "糖1/4茶匙", "猪油或香油1大匙"], ""],
+["奶油玉米饭", null, "", "", "奶油 玉米 米饭", "", "甜玉米洗净。玉米粒切下。白米淘洗2至3次，水沥干。|玉米粒及调料加入拌匀。|加水。余下玉米茎下锅，放回电饭锅中。选择\"煮饭\"行程。|煮好后将玉米茎取出不要，加无盐奶油拌匀。焖30分钟。", "", "Carol 自在生活", "咸鲜", 3, ["甜玉米2条", "白米500克", "水740克", "无盐奶油30克", "【调味料】", "盐1/2茶匙", "黑胡椒粉1/8茶匙"], ""],
+["腌笃鲜", null, "", "腌", "火腿 五花肉 竹笋 上海青", "", "金华火腿洗净，淋上1大匙米酒大火蒸20分钟，切1厘米宽片状。|五花肉切1.5厘米宽，用沸水焯水1分钟捞出。|熟竹笋切片，百页结沸水煮10分钟捞出，葱切大段。|依次将五花肉块，火腿，笋片，百页结及葱姜放入鸡高汤中。|加调料煮开。加盖，转成小火慢炖1.5小时。|吃之前可以放入洗净的上海青煮1至2分钟。", "", "Carol 自在生活", "咸鲜", 2, ["金华火腿200克", "五花肉300克", "熟竹笋200克", "百页结250克", "鸡高汤2000毫升", "葱1支", "姜2-3片", "上海青2-3颗", "【调味料】", "米酒1大匙", "绍兴酒2大匙", "盐1/2茶匙"], "腌"],
+["空心菜梗炒豆干", null, "", "炒", "豆干 豆腐", "", "空心菜梗切下，切约4至5厘米段状。豆腐干横剖成3片，切细条，红辣椒切段。|锅中倒约1大匙油，油热下红辣椒炒香。加入豆腐干，中火翻炒1至2分钟。|加入盐及水1大匙，中火翻炒2至3分钟。|空心菜梗下锅，中大火翻炒2至3分钟。剩下调料下锅，翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["空心菜梗200克", "豆腐干250克", "红辣椒1支", "水1大匙", "【调味料】", "盐3/4茶匙", "酱油1茶匙", "糖1/2茶匙"], "炒"],
+["肉末南瓜", null, "", "", "南瓜 肉末", "", "南瓜洗刷干净去仔，连皮切块。|锅中倒1大匙油，下猪肉末翻炒至变色。下依次将姜片及调料煮开。|南瓜块下锅，盖锅小火炖约12至15分钟至南瓜软烂。用淀粉水勾芡拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["南瓜500克", "猪肉末200克", "姜2-3片", "【调味料】", "高汤300毫升", "酱油1大匙", "米酒1大匙", "糖1/4茶匙", "盐1/8茶匙", "白胡椒粉", "淀粉1茶匙", "冷开水1茶匙"], ""],
+["梅子烧苦瓜", null, "", "烧", "苦瓜", "", "苦瓜洗净去籽，切块。锅中倒2大匙油，油热下姜片炒香。|加苦瓜翻炒1至2分钟。加梅子及腌汁、水及调料煮开。|加盖，中小火焖煮12至15分钟至苦瓜软。", "", "Carol 自在生活", "咸鲜", 1, ["苦瓜1条", "梅子及腌汁100克", "姜2-3片", "水100克", "【调味料】", "盐1/4茶匙", "白胡椒粉"], "烧"],
+["香菇鸡丝烩豆包", null, "", "烩", "鸡丝 香菇 鸡胸 玉米", "", "豆包冲洗，并用厨房纸吸干水分。加烧热的油锅中，两面煎至金黄，盛出。|鸡胸肉切丝，用腌料腌约15分钟。|放入油锅中炒至熟透，颜色转白。香菇丝放入鸡汤中煮至稔。|鸡丝倒入香菇中，勾芡，汁煮至浓稠些。淋在豆包上面，洒葱丝装饰。", "", "简易食谱", "咸鲜", 0, ["豆包4个", "鸡胸肉150克", "香菇8只", "鸡汤1/3杯", "葱丝", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "姜汁1/2茶匙", "绍兴酒1/2茶匙", "胡椒粉", "勾芡", "生抽1茶匙", "蚝油2茶匙", "玉米淀粉2茶匙", "水2汤匙", "香油"], "烩"],
+["凉拌酸辣土豆", null, "", "凉拌", "土豆", "", "土豆去皮，用刨刀刨成薄片。土豆薄片入沸水焯1分钟捞出。|加冰块水中降温，捞出。红辣椒切小段，蒜切碎。加调料拌匀。|葱切小段，香菜切碎，加土豆片中。淋上辣椒蒜泥酱料拌匀。", "", "Carol 自在生活", "香辣", 1, ["土豆200克", "红辣椒1支", "蒜3-4瓣", "葱2支", "香菜2支", "【调味料】", "辣油1/2大匙", "酱油1/2大匙", "白醋1/2大匙", "糖1茶匙"], "凉拌"],
+["培根炒蒜苔", null, "", "炒", "培根 蒜苔 木耳", "", "蒜苔洗净，切约3至4厘米段状。|黑木耳切粗条，培根切1厘米宽，鸡心辣椒切段。|锅中倒1/2大匙油，油热下辣椒及培根小火炒4至5分钟至培根略焦香。|黑木耳下锅，中火翻炒1至2分钟。蒜苔倒入拌匀。|加入冷水1大匙及调料，中大火翻炒3至4分钟至水收干。", "", "Carol 自在生活", "咸鲜", 0, ["蒜苔300克", "培根100克", "黑木耳2片", "鸡心辣椒2支", "水1大匙", "【调味料】", "米酒1大匙", "盐1/4茶匙", "酱油1/2茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["醋溜白菜", null, "", "溜", "白菜", "", "红辣椒切小段、蒜切末、姜切末。|大白菜洗净沥干，叶子剥小块，茎的部位斜切片状。|调料及一半的蒜末拌匀。|锅中倒2大匙油，油热下红辣椒、姜末及剩下一半的蒜末炒香。|加大白菜，中大火翻炒4至5分钟。加事先混合好的调料，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["大白菜500克", "红辣椒1支", "蒜2-3瓣", "姜2片", "【调味料】", "酱油1大匙", "乌醋1大匙", "糖1茶匙", "盐1/4茶匙", "淀粉1茶匙"], "溜"],
+["韭菜肉末", null, "", "", "韭菜 肉末", "", "韭菜洗净切小段。蒜及红辣椒切末。锅中倒1大匙油，油热下猪肉末。|中火将肉末炒散变色。加水50克及调料拌匀。|加盖中小火喷煮8至10分钟至汤汁收干。韭菜及盐下锅。大火快炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["韭菜150克", "猪肉末100克", "蒜3-4瓣", "红辣椒1支", "水50克", "【调味料】", "酱油1大匙", "米酒1大匙", "糖1茶匙", "白胡椒1/8茶匙", "盐1/4茶匙"], ""],
+["三丝鸡蛋炒粉丝", null, "", "炒", "粉丝 鸡蛋 青椒 木耳 萝卜", "", "粉丝泡水5至10分钟变软，捞出切段。|青椒切丝、木耳切丝、胡萝卜切丝。|鸡蛋加盐打散。锅中倒2大匙油，油热下蛋液。略凝固就将蛋液搅拌开炒散。|锅里加1大匙油，油热下胡萝卜丝翻炒2至3分钟。|下木耳丝翻炒1至2分钟。加青椒丝炒匀。加酱油、盐、糖、白胡椒粉及水拌匀煮开。|加粉丝炒匀，中小火收干汤汁。事先炒好的蛋加入翻拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["粉丝2把", "青椒1/2个", "木耳60克", "胡萝卜60克", "鸡蛋2个", "水50克", "【调味料】", "盐1小撮", "酱油2大匙", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["洋葱烧豆腐肉饼", null, "", "烧", "洋葱 豆腐 绞肉 鸡蛋", "", "葱切葱花、姜片切末。洋葱切丝。板豆腐压成泥状。|姜末、葱、豆腐泥、鸡蛋及酱油、米酒、盐、白胡椒粉、香油、淀粉加入猪肉末中拌匀。|拿取适当馅料放在手中整成圆型。锅中倒约2至3大匙油，油热下豆腐肉饼。|中小火将肉饼煎至金黄再翻面。两面都煎到金黄即可先盛出。|锅中再倒约1至2大匙油，油热下洋葱丝中小火炒3至4分钟。|加水、酱油、糖、盐拌匀，加豆腐肉饼煮开。加盖，中小火焖煮8至10分钟至汤汁收至剩下1/3。", "", "Carol 自在生活", "咸鲜", 0, ["板豆腐200克", "猪肉末125克", "葱1支", "姜2片", "鸡蛋1个", "洋葱1/2个", "【调味料】", "酱油1大匙", "米酒1大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "香油1/2茶匙", "淀粉1大匙", "水200克", "糖1茶匙"], "烧"],
+["凉拌糖醋木耳", null, "", "凉拌", "木耳 芝麻", "", "干黑木耳洗净，加500毫升水泡30分钟至膨胀。|加煮开的水中烹煮10分钟捞出沥干。红辣椒切小段。|姜丝、红辣椒、熟白芝麻及调料加入黑木耳中拌匀。|放冰箱密封冷藏1至2天入味。", "", "Carol 自在生活", "酸甜", 1, ["干燥黑木耳20克", "红辣椒1支", "嫩姜4-5片", "熟白芝麻1大匙", "【调味料】", "白醋50克", "糖50克"], "凉拌"],
+["黑椒蘑菇炒牛肉", null, "", "炒", "蘑菇 牛肉 洋葱 玉米", "", "黑胡椒粒用石磨压碎成粗粒。牛肉切薄片，用腌料拌匀，腌约15分钟。|大火热锅，下牛肉，铺平，让牛肉不彼此重叠，平均接触热力。|待至牛肉底面转色，反转另一面，炒至8成熟。|在原锅加油，下蒜片，黑胡椒和洋葱炒香。|加蘑菇，炒至开始变软。加鸡汤。加盖煮至蘑菇软烂。|牛肉回锅，下汁料，加葱段拌匀。", "", "简易食谱", "咸鲜", 0, ["牛肉140克", "蒜2粒", "洋葱1/2个", "黑胡椒粒1/4茶匙", "蘑菇150克", "鸡汤2汤匙", "葱段", "【腌料】", "生抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "油1/2茶匙", "【汁料】", "生抽1茶匙", "蚝油2茶匙", "糖1/4茶匙", "玉米淀粉1茶匙", "水1汤匙", "香油"], "炒"],
+["油淋蒜香秋葵", null, "", "油淋", "秋葵", "", "黄秋葵洗净。入沸水焯10至15秒捞出。马上放入冰块水中泡降温，捞出沥干。|前方蒂头切除，排在盘子中。蒜及红辣椒切末。|锅中倒1大匙油，油热下蒜及红辣椒炒香。|加调料拌匀煮开。蒜及酱汁淋在黄秋葵上。", "", "Carol 自在生活", "咸鲜", 1, ["黄秋葵200克", "蒜2-3瓣", "红辣椒1支", "【调味料】", "盐1/8茶匙", "酱油1.5大匙", "糖1/2茶匙", "水3大匙"], "油淋"],
+["酥炸豆腐鱼", null, "", "炸", "豆腐 鱼", "", "豆腐鱼冲洗净，刀压着头部位置往前拉。身体切约3等份。葱切段，姜切丝。|豆腐鱼加入葱、姜丝及调料拌匀。腌20分钟。|腌好的鱼放入备好的酥炸面糊中裹入一层面糊。|油锅中倒入油，加热至木筷放入木筷边缘会产生小气泡的程度。|豆腐鱼下锅，中火炸至金黄捞出。放在网架上沥油。", "", "Carol 自在生活", "咸鲜", 0, ["豆腐鱼800克", "葱1支", "姜3-4片", "【调味料】", "米酒1大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "油炸物酥脆面糊"], "炸"],
+["蒜香炒蘑菇", null, "", "炒", "蘑菇", "", "蘑菇切粗片。热锅，大火先把蘑菇炒片刻，至水分稍为收干一些。|拨至锅的旁边，转中火，加黄油烧融和热后，加蒜蓉。|蒜蓉不在最初落锅，可防止烧焦。加蒜蓉和黄油一起炒，就更觉香。|爆香蒜蓉后，炒匀蘑菇，下盐和黑胡椒粉调味。煮片刻，洒点九层塔叶碎在上面。", "", "简易食谱", "咸鲜", 1, ["现磨菇100克", "蒜蓉2茶匙", "黄油10克", "菜油1汤匙", "盐", "黑胡椒粉", "干九层塔叶碎"], "炒"],
+["鱼香茄子煲", null, "", "煲", "茄子 猪肉 绞肉 玉米", "", "茄子洗净，切去蒂部，间段地去皮，切粗条，用稀盐水略浸一会，捞出。免治猪肉用腌料腌约20分钟。|烧热瓦煲，下油2汤匙，加一半分量的蒜蓉，干葱花，姜米和辣豆瓣酱爆香。|加茄子翻炒，边炒边加水，每次不要太多。逐少分几次加。|当炒茄子的同时，另起一只热锅，放下另一半的蒜蓉，干葱花，姜米和辣豆瓣酱把免治猪肉炒熟。|当茄子炒至变软和熟透，就把炒好的免治猪肉放入茄子中炒匀。|加调料，用中小火煮开后，勾芡，原煲上台。", "", "简易食谱", "咸鲜", 0, ["茄子450克", "免治猪肉170克", "姜米1/2汤匙", "干葱花1汤匙", "蒜蓉1汤匙", "辣豆瓣酱1汤匙", "水", "【腌料】", "生抽1又1/2茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "菜油1/2茶匙", "水2茶匙", "胡椒粉", "【调味料】", "生抽1茶匙", "老抽1茶匙", "盐1/2茶匙", "糖1/2茶匙", "蚝油2茶匙", "水2茶匙", "香油", "胡椒粉", "勾芡", "玉米淀粉1汤匙", "水2汤匙"], "煲"],
+["茄子生姜烧", null, "", "烧", "茄子", "", "茄子洗净去蒂，斜切约1厘米厚片状。姜切末。锅中倒入3大匙液体植物油。|中小火将油烧至温热，茄子倒入翻炒3至4分钟至茄子变软。|依次将调料下锅。姜末放入拌匀，中火煮开。|转小火焖到汤汁收干。此菜吃冷吃热皆宜。", "", "Carol 自在生活", "咸鲜", 1, ["茄子3条", "姜3-4片", "【调味料】", "酱油3大匙", "味霖2大匙", "米酒1大匙", "糖1大匙"], "烧"],
+["泡菜炒鸡块", null, "", "炒", "鸡块 泡菜 鸡胸 鸡蛋", "", "鸡肉切2.5厘米大小的粗块。用盐和胡椒粉拌匀。|鸡肉黏上蛋液，扑上薄薄的中筋粉。|中大火热锅，用半煎炸的方式，鸡块煎至各面金黄，及熟透。|盛在厨房纸上吸去多余的油分。倒去锅中多余的油，剩约1汤匙。|中火炒香姜丝和蒜蓉。鸡块回锅。加泡菜，和葱段炒匀。|加生抽，味醂调味。下少许香油增香。", "", "简易食谱", "香辣", 0, ["鸡胸肉230克", "盐1/8茶匙", "胡椒粉", "鸡蛋1/2只", "中筋粉2又1/2汤匙", "姜丝1汤匙", "蒜蓉1茶匙", "生抽1.5茶匙", "味醂2茶匙", "香油", "葱1条"], "炒"],
+["辣椒爆炒萝卜干", null, "", "爆炒", "萝卜", "", "萝卜干洗净，切小块。辣椒切斜段、蒜切片。|锅中倒3至4大匙油，油热下蒜爆香。加萝卜干翻炒1至2分钟。|加豆豉炒匀，加调料炒均匀。加辣椒翻炒1至2分钟。", "", "Carol 自在生活", "香辣", 1, ["萝卜干150克", "蒜8-10瓣", "辣椒50克", "豆豉15克", "【调味料】", "酱油2茶匙", "盐1/8茶匙", "白胡椒粉1/8茶匙", "糖1茶匙"], "爆炒"],
+["黄瓜炒肉丝", null, "", "炒", "黄瓜 肉丝 鸡蛋", "", "猪肉丝加入腌肉调料搅匀腌30分钟入味。|黄瓜切片再切丝，蒜切薄片，红辣椒切片。|锅中放1.5大匙油，油热下腌好的猪肉丝炒至半熟变色后盛出。|红辣椒片及蒜片用余油爆香。下黄瓜丝略炒，加盐炒匀。|炒至半熟的猪肉丝，酱油及糖下锅，大火快速的翻炒至肉丝全熟。", "", "Carol 自在生活", "咸鲜", 0, ["黄瓜250克", "猪肉丝150克", "蒜2-3瓣", "红辣椒1支", "【腌肉调味料】", "酱油1/2大匙", "米酒1/2大匙", "淀粉1茶匙", "鸡蛋白1/2大匙", "【调味料】", "盐1/4茶匙", "酱油1/2茶匙", "糖1/4茶匙"], "炒"],
+["皮蛋拌剥皮辣椒", null, "", "拌", "皮蛋", "", "剥皮辣椒切段，葱切小段。皮蛋切小块。|皮蛋及剥皮辣椒放入碗中。|加调料及葱末拌匀。", "", "Carol 自在生活", "香辣", 1, ["剥皮辣椒4-5条", "葱1支", "皮蛋2颗", "【调味料】", "剥皮辣椒汤汁1大匙", "香油1/2大匙"], "拌"],
+["甜醋茄子炒鸡肉", null, "", "炒", "鸡肉 茄子 鸡腿", "", "去骨鸡腿肉切小块。加腌鸡肉调料拌匀腌15至20分钟入味。|茄子斜滚刀块，红辣椒切段，蒜切片。|锅中倒1大匙油，油温热腌好的鸡肉下锅。|中大火翻炒2至3分钟至7至8分熟捞出。|下红辣椒及-蒜片爆香。加茄子快速炒匀。加3大匙水拌匀煮开。|加盖中大火焖5分钟。鸡肉及调料下锅。大火翻炒1至2分钟至鸡肉全熟。", "", "Carol 自在生活", "咸鲜", 0, ["无骨鸡腿肉一片", "茄子一条", "蒜2-3瓣", "红辣椒1支", "水3大匙", "酱油1/2大匙", "米酒1/2大匙", "淀粉1/2茶匙", "【调味料】", "酱油1大匙", "白醋1大匙", "米酒1/2大匙", "糖1/2大匙"], "炒"],
+["芥末凉笋", null, "", "", "竹笋", "", "冷藏过的熟竹笋周围及底部较硬的皮及纤维切除。|切一口大小块状，冷藏。蛋黄酱+绿芥末酱拌匀。|装入小袋子中，前端剪一小孔。吃之前将切块的笋子放在盘中，挤上芥末蛋黄酱。", "", "Carol 自在生活", "咸鲜", 1, ["熟竹笋300克", "蛋黄酱2大匙", "绿芥末酱1大匙", "竹笋处理"], ""],
+["萝卜烧鸡翅", null, "", "烧", "鸡翅 萝卜", "", "鸡翅洗净沥干。白萝卜去皮切约1.5厘米宽轮状或块状，葱切段。|锅中倒入1大匙油，油热下姜片及葱段炒香。鸡翅下锅，中小火煎至表面变色。|下白萝卜翻炒2至3分钟。依次将调料加入煮开。|放入电锅内锅中，外锅1杯水蒸煮30分钟至鸡翅萝卜软烂。", "", "Carol 自在生活", "咸鲜", 0, ["鸡翅12支", "白萝卜1/2条", "姜3-4片", "葱2-3支", "【调味料】", "酱油50毫升", "绍兴酒2大匙", "乌醋1大匙", "冰糖10克", "盐1/2茶匙", "水500毫升"], "烧"],
+["蒜拌黄瓜", null, "", "拌", "黄瓜", "", "黄瓜洗净，头尾切去。用擀面棍将黄瓜整条敲裂。|切约3至4厘米段状。蒜切末。调料及蒜末下锅。|密封冷藏1天以上入味。", "", "Carol 自在生活", "咸鲜", 1, ["黄瓜500克", "蒜4-5瓣", "【调味料】", "盐3/4茶匙", "白胡椒粉1/4茶匙", "糖1/2茶匙", "香油1.5大匙"], "拌"],
+["青椒炒客家咸猪肉", null, "", "炒", "猪肉 青椒 木耳", "", "客家咸猪肉切片，青椒去籽切块，黑木耳切块。蒜切片，辣椒切段。|锅中倒1大匙油，油热下客家咸猪肉片炒熟先盛出。|加蒜及辣椒炒香。加黑木耳翻炒1分钟，加水小火焖煮至水收干。|加青椒中火翻炒2至3分钟。加调料拌匀。|加炒好的客家咸猪肉片，大火翻炒30秒。", "", "Carol 自在生活", "咸鲜", 0, ["客家咸猪肉150克", "青椒1个", "新鲜黑木耳50克", "辣椒1支", "蒜4-5瓣", "水30克", "【调味料】", "米酒1/2大匙", "盐1/4茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["清炒胡萝卜", null, "", "清炒", "胡萝卜", "", "胡萝卜去皮，切细丝。锅中倒3大匙油，油热下八角。|加胡萝卜丝，中火翻炒3至4分钟。|加调料拌匀，加盖小火焖煮5至8分钟至胡萝卜软。", "", "Carol 自在生活", "清淡", 1, ["胡萝卜300克", "八角1个", "【调味料】", "盐1/3茶匙", "糖1/4茶匙", "酱油1/2茶匙", "白胡椒1/8茶匙"], "清炒"],
+["西兰花炒鱼柳", null, "", "炒", "西兰花 鱼 萝卜 玉米", "", "西兰花冲水洗净，切块。削去茎部表面的硬皮，切片。|加1/2茶匙盐在沸水中，下西兰花拖水3分钟，捞出。用冷水略冲。沥干。胡萝卜切片。鱼柳切粗块，用腌料拌匀。|热锅，鱼柳铺在锅中，中火把两面煎至转白色。大概每面2分钟。切勿煎至太熟，影响质感。|下油在锅中，爆香蒜蓉。下西兰花和胡萝卜。转大火，快手炒匀。|加绍兴酒，洒下酌量的盐调味，炒匀。加鸡汤，煮至汁收干一大半。|倒鱼柳回锅中，轻手炒匀，以免鱼柳烂开。汁煮至浓稠。", "", "简易食谱", "咸鲜", 0, ["西兰花1个250克", "胡萝卜1/2条", "白鱼柳220克", "蒜蓉1茶匙", "绍兴酒1茶匙", "鸡汤3汤匙", "盐", "【腌料】", "姜汁1/2茶匙", "绍兴酒1茶匙", "盐", "胡椒粉", "玉米淀粉1茶匙", "勾芡", "生抽1/2茶匙", "蚝油1茶匙", "糖1/2茶匙", "水2汤匙", "香油"], "炒"],
+["凉拌毛豆荚", null, "", "凉拌", "毛豆", "", "新鲜毛豆荚洗净，蒜及红辣椒切末。|烧开水，水中加入1大匙盐及八角，毛豆荚放入沸水中煮10分钟。|时间到将毛豆荚捞出迅速放入冷水中漂凉，避免热气一直持续上升让毛豆荚变色。|毛豆荚前端尖角处剪掉。调料及调料全部加入拌匀。|封上保鲜膜冷藏腌一天入味。", "", "Carol 自在生活", "清淡", 1, ["新鲜毛豆荚1200克", "蒜3-4瓣", "红辣椒1支", "八角3-4个", "【调味料】", "盐1茶匙", "黑胡椒1/4茶匙", "香油2大匙"], "凉拌"],
+["绿竹笋烧鸡", null, "", "烧", "竹笋 鸡腿", "", "熟绿竹笋切块。辣椒切段、蒜切片。去骨鸡腿肉切块。|锅中倒约2大匙油，油热下辣椒、蒜、姜片、葱翻炒1至2分钟。|加去骨鸡腿肉翻炒至变色。加水调味后煮开。|加竹笋块炒匀，加盖小火焖煮15至20分钟收干汤汁。", "", "Carol 自在生活", "咸鲜", 0, ["熟绿竹笋350克", "去骨鸡腿肉400克", "辣椒1-2支", "蒜3-4瓣", "姜4-5片", "葱1支", "水200毫升", "【调味料】", "米酒2大匙", "酱油2大匙", "糖1大匙", "盐1/4茶匙"], "烧"],
+["素豆角卷", null, "", "", "豆角 四季豆", "", "长豆洗净，切长段。烧开水，水中洒1/4茶匙盐煮开。|豆角下锅，煮4至5分钟捞出。马上放入冰块水中降温冷却。|完全冷却捞出沥干，表面刷上液体植物油。|春卷皮摊开，铺放上6至7条长豆。铺上豆枣，撒上素香松。|春卷皮下方的部分先折上来包住馅料。|左右两边折进来，紧密卷起。用保鲜膜紧紧卷起固定。切段排盘，食用前将保鲜膜撕开。", "", "Carol 自在生活", "咸鲜", 1, ["长豆或四季豆300克", "素香松80克", "豆枣100克", "液体植物油", "润饼皮4张"], ""],
+["白萝卜炒肉片", null, "", "炒", "白萝卜 肉片 猪肉", "", "白萝卜切4等份，切薄片，葱切段。|猪肉片加入腌肉片调料拌匀腌20分钟。|锅中倒1大匙油，油热下猪肉片，中火炒至变色后捞出。|下姜片爆香。下白萝卜片翻炒2至3分钟。依次将冷水及调料放入拌匀煮开。|加盖小火焖8至10分钟至萝卜软。葱段及肉片下锅，大火翻炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["白萝卜400克", "猪肉片200克", "姜1-2片", "葱1支", "水2大匙", "米酒1/2大匙", "酱油1/2大匙", "淀粉1/2茶匙", "【调味料】", "盐1/3茶匙", "酱油1茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["麻辣黄瓜洋菜条", null, "", "", "黄瓜", "", "干洋菜条泡入水中1小时变软。|泡软的洋菜条放入沸水中快速焯水10至15秒，捞出沥干。|切段。黄瓜洗净，切丝，香菜洗净切碎。|黄瓜丝铺放在盘中，放上洋菜条。吃之前淋上万用凉拌酱，撒上香菜碎再拌匀。", "", "Carol 自在生活", "香辣", 1, ["干燥洋菜条10克", "黄瓜2条", "香菜", "麻辣酱料", "液体植物油25克", "花椒粒1/2茶匙", "葱1/2支", "辣椒1/2根", "蒜3-4瓣", "辣椒粉1/2茶匙", "【调味料】", "酱油1/2大匙", "蚝油1/2大匙", "糖1/4大匙"], ""],
+["蒸小米鸡肉丸子", null, "", "蒸", "肉丸 鸡肉 小米 绞肉", "", "小米冲洗净，加200克水泡2小时。葱及姜切碎。|鸡肉末剁4至5分钟至有黏性产生。鸡肉末加入米酒、盐、白胡椒粉、葱及姜末搅匀。|加蛋白及淀粉搅拌2至3分钟至均匀。冷藏1小时。泡好的小米沥干。|用手抓取肉馅，利用虎口挤出一个球型。|用汤匙将挤出的鸡肉丸子舀起，均匀沾裹一层小米。|完成的小米鸡肉丸间隔整齐放在蒸笼中。大火蒸20分钟至熟。", "", "Carol 自在生活", "咸鲜", 0, ["小米70克", "鸡肉末300克", "葱1/2支", "姜2片", "【调味料】", "米酒1大匙", "盐1/3茶匙", "白胡椒粉1/8茶匙", "蛋白20克", "淀粉1茶匙"], "蒸"],
+["香醋炒甜椒", null, "", "炒", "甜椒", "", "红黄甜椒洗净去蒂去籽，切条状。蒜切片。|锅中倒1大匙橄榄油，油热下蒜爆香。|加甜椒及干欧芹炒匀。加盐，糖及黑胡椒炒匀。|加盖小火焖8至10分钟至甜椒软。出锅前加入意大利香醋，快速翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 1, ["红黄甜椒各1个", "蒜2-3瓣", "干燥欧芹1茶匙", "橄榄油1/2大匙", "【调味料】", "盐1/4茶匙", "糖1茶匙", "黑胡椒", "巴沙米克醋1大匙"], "炒"],
+["白菜粉丝煮肉丸", null, "", "煮", "粉丝 肉丸 小白菜 肉末 虾 香菇 玉米", "", "虾干和香菇洗净，泡软，沥干。切小丁。浸虾干和香菇的水留用。粉丝用水泡软。|猪肉末加腌料，虾干粒和香菇粒拌匀，腌约20分钟。|用一小锅，煮开鸡汤和浸虾干和香菇的水。|猪肉末用大匙羹辅助，用手捏挤成小一个个小肉丸，放入汤中煮熟。捞出。小白菜洗净，切段。|热锅，大火爆香姜片，加蒜蓉，快手下小白菜的茎段，炒片刻，至微软，加菜叶，继续炒。|加先前用来煮猪肉丸的汤，煮白菜至变软。加粉丝煮至软熟。勾芡，汁煮至浓稠点。", "", "简易食谱", "咸鲜", 0, ["小白菜400克", "猪肉末150克", "粉丝1扎35克", "虾干5大只", "香菇2只", "蒜蓉1茶匙", "姜3至4片", "鸡汤1/4杯", "【腌料】", "生抽2茶匙", "糖1/2茶匙", "玉米淀粉1茶匙", "盐", "胡椒粉", "芡汁", "蚝油1茶匙", "香油", "水2汤匙"], "煮"],
+["素酸辣汤", null, "", "", "木耳 香菇 豆腐 鸡蛋", "", "木耳，香菇，五香豆腐，豆腐，和马蹄切粗丝。|预备一深锅，加少许油，中火爆香蒜蓉。否则汤有苦味。加木耳，香菇爆香。|加蔬菜汤底。转大火煮开。加五香豆腐，豆腐，和马蹄。|滚后，煮片刻。拌入汁料。勾芡，汤变稠些。|关火，加蛋液，用筷子搞拌成蛋花。洒下葱花和胡椒粉。加少些香菜装饰。", "", "简易食谱", "香辣", 1, ["蒜2粒", "木耳8克", "香菇2至3只25克", "蔬菜汤1公升", "五香豆腐2块77克", "硬豆腐1块93克", "马蹄6粒", "白胡椒粉", "鸡蛋1只", "葱花", "香菜", "【汁料】", "生抽1汤匙", "辣椒油1汤匙", "黑醋1.5汤匙", "勾芡", "淀粉1.5汤匙", "水2汤匙"], ""],
+["黄豆酱蒸鸡", null, "", "蒸", "黄豆 鸡腿", "", "姜片切丝。调料及一半姜丝加入切块的鸡腿中拌匀。|腌30分钟。腌好的鸡肉均匀铺放在耐热深盘中，撒上余下姜丝。|水烧开将鸡肉下锅，大火蒸18至20分钟至鸡肉熟透。上桌撒上葱花。", "", "Carol 自在生活", "咸鲜", 0, ["鸡腿块800克", "姜4-5片", "葱", "【调味料】", "黄豆酱3大匙", "米酒1大匙", "酱油1茶匙", "白胡椒粉"], "蒸"],
+["四季豆炒面肠", null, "", "炒", "四季豆", "", "四季豆摘去头尾，撕掉两侧粗丝，斜切条状。|面肠先切约0.5厘米片状，切条状。姜切细丝，红辣椒切段。|锅中倒入2大匙油，油温热就将姜丝及红辣椒放入炒香。|下面肠翻炒2至3分钟。四季豆加入拌匀。|调料及冷水加入炒匀。小火焖将汤汁收干。出锅前淋上香油拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["四季豆200克", "面肠150克", "嫩姜2片", "红辣椒1支", "冷水3大匙", "【调味料】", "盐1/2茶匙", "酱油1茶匙", "香油1茶匙"], "炒"],
+["白萝卜炒肉丝", null, "", "炒", "白萝卜 肉丝", "", "猪肉丝加入腌肉调料拌匀腌20至30分钟。|白萝卜切条。红辣椒切片，新鲜萝卜茎切小段。|锅中倒1大匙油，中火加热，油热下猪肉丝炒至变色先盛出。|下姜片及红辣椒爆香。|加白萝卜及调料炒匀，加盖中火焖3至4分钟至白萝卜变软。|加入猪肉丝及新鲜萝卜茎，大火翻炒1至2分钟即可萝卜茎做雪里红。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝200克", "白萝卜300克", "姜2-3片", "红辣椒1支", "新鲜萝卜茎7-8根", "酱油1/2大匙", "米酒1大匙", "淀粉1茶匙", "【调味料】", "酱油1/2大匙", "盐1/4茶匙", "白胡椒粉1/4茶匙", "水2大匙", "糖1/2茶匙"], "炒"],
+["黑胡椒炒茭白鸿喜菇", null, "", "炒", "茭白 笋", "", "蒜切片。茭白切滚刀块。鸿喜菇切去尾部带木屑部位，剥散。|锅中倒约1大匙油，油热下蒜片炒香。|加鸿喜菇炒匀。加盖小火焖1至2分钟至鸿喜菇软。|加茭白翻炒1分钟。加调料及水拌匀。|加盖中小火焖约2分钟至皎白笋熟。", "", "Carol 自在生活", "咸鲜", 1, ["茭白3条", "鸿喜菇1包", "蒜3-4瓣", "水2大匙", "【调味料】", "盐1/2茶匙", "黑胡椒1/4茶匙"], "炒"],
+["豉油鸡腿", null, "", "", "鸡腿", "", "鸡腿骨加入米酒、酱油抹均匀。密封冷藏腌一夜。隔天冰箱取出回复室温。|锅中倒1大匙油，油热下葱、姜片、蒜及八角炒香。|加水、桂皮、月桂叶及米酒、酱油、冰糖煮开。|加盖，中火煮5分钟。鸡腿下锅，加盖煮开。|沸腾后转中小火炖20分钟至鸡腿熟。|关火后将鸡皮朝下，盖盖子焖15分钟捞出。完全放凉后切块。", "", "Carol 自在生活", "咸鲜", 0, ["鸡腿骨4只", "葱2支", "姜3-4片", "蒜3-4瓣", "八角2个", "桂皮1支", "月桂叶2片", "水300毫升", "【调味料】", "米酒1大匙", "酱油2大匙", "米酒2大匙", "酱油90毫升", "冰糖1大匙"], ""],
+["白芦笋佐蜂蜜芥末青葱酱", null, "", "", "芦笋", "", "白芦笋洗净，刨去尾部较粗的表皮。水中加入盐煮开。加白芦笋煮开。|加盖中小火煮15分钟至白芦笋软，捞出。|葱切末。调味酱料拌匀至乳化。加葱拌匀。淋在白芦笋上食用。", "", "Carol 自在生活", "咸鲜", 1, ["白芦笋450克", "水1000毫升", "盐1/2茶匙", "蜂蜜芥末葱酱", "葱2-3支", "橄榄油2大匙", "颗粒芥末酱1大匙", "蜂蜜1茶匙", "柠檬汁1茶匙", "盐1/8茶匙", "粗黑胡椒1/8茶匙"], ""],
+["青辣椒炒鸡丁", null, "", "炒", "鸡丁 鸡胸 鸡肉", "", "鸡胸肉切1厘米丁状，蒜切片，青辣椒切段去仔。|鸡丁加入腌鸡肉料拌匀腌15至20分钟入味。|起油锅，腌好的鸡胸肉用3至4大匙热油炒至半熟盛出。|原锅中不加油，下蒜片炒香。加青辣椒翻炒1至2分钟。|半熟的鸡胸肉下锅炒至鸡肉熟透。调料加入收一下汤汁。", "", "Carol 自在生活", "香辣", 0, ["鸡胸肉2块", "青辣椒6-7支", "蒜3-4瓣", "腌鸡肉料", "酱油1大匙", "米酒1大匙", "白胡椒粉", "淀粉1茶匙", "蛋白1/2个", "【调味料】", "酱油1大匙", "米酒1大匙", "糖1/2大匙"], "炒"],
+["鱼香桂竹笋", null, "", "", "竹笋", "", "桂竹笋切段。辣椒切段，蒜切末，姜切末，葱切小段。|锅中放1大匙油，油热下辣椒，蒜末，下姜末及葱炒香。|加桂竹笋炒匀。加调料及水拌匀煮开。|加盖小火焖10至15分钟至酱汁收干。", "", "Carol 自在生活", "咸鲜", 1, ["熟桂竹笋600克", "辣椒1支", "蒜3-4瓣", "姜2-3片", "葱1支", "水50克", "【调味料】", "辣豆瓣酱1.5大匙", "酱油1大匙", "盐1/4茶匙", "糖1茶匙", "乌醋1/2大匙", "米酒1大匙"], ""],
+["麻辣口水鸡", null, "", "", "鸡腿 黄瓜 花生", "", "去骨鸡腿肉加入盐及米酒揉均匀，腌30分钟。葱切段，姜切片。|锅中放约600毫升的水，加花椒粒、葱及姜片煮开。|加去骨鸡腿，中火煮15分钟，关火焖10分钟。捞出马上泡在冰块水中至冷却。|葱切葱花、辣椒切小段、蒜剁碎、香菜切碎、姜剁碎。液体植物油倒入锅中加热，加花椒粒爆香。倒入碗中，花椒粒滤出。|加酱油、蚝油、糖、乌醋、米酒及辣椒油搅匀。葱、辣椒、蒜、香菜及姜加入拌匀。|黄瓜洗净切丝，铺放在盘底。鸡腿肉切块，铺放在黄瓜丝上方。吃之前将酱料淋上，撒上花生碎。", "", "Carol 自在生活", "香辣", 0, ["白切鸡腿", "去骨鸡腿肉2片", "盐1/2茶匙", "米酒2大匙", "葱2支", "姜1小块", "花椒粒1/2茶匙", "黄瓜1-2条", "麻辣酱料", "液体植物油2大匙", "葱1支", "朝天椒2根", "蒜5-6瓣", "香菜2棵", "酱油1大匙", "蚝油1大匙", "糖1茶匙", "乌醋1大匙", "米酒1大匙", "辣椒油1大匙", "熟花生碎2大匙", "煮白切鸡腿"], ""],
+["韩式泡菜拌萝卜", null, "", "拌", "泡菜 萝卜 芝麻", "", "白萝卜切粗丝，拌上盐1/4茶匙拌匀静置30分钟。|白萝卜腌出来多余的水分倒掉。韩式泡菜切丝，葱切末。|依次将韩式泡菜，熟白芝麻及调料加入拌匀。冰箱冷藏30分钟。", "", "Carol 自在生活", "香辣", 1, ["韩式泡菜250克", "白萝卜500克", "熟白芝麻1茶匙", "葱1支", "盐1/4茶匙", "【调味料】", "蜂蜜1茶匙", "糖1茶匙", "香油1茶匙"], "拌"],
+["红烧羊肉", null, "", "红烧", "羊肉", "", "葱切段、姜切片、蒜去皮切片、辣椒切段。|带皮羊肉块入沸水焯4至5分钟，捞出冲洗净。|锅中倒2大匙油，油热下葱段、姜片、蒜片及辣椒炒香。|加羊肉块，中火翻炒2至3分钟。加花椒、月桂叶、肉桂棒及八角翻炒1至2分钟。|加辣豆瓣酱，中小火炒匀。加水及余下调料拌匀煮开。|加盖，小火焖煮50至60分钟至羊肉软。上桌可以洒些葱花及辣椒段。", "", "Carol 自在生活", "咸鲜", 0, ["带皮羊肉块650克", "葱2支", "姜1块", "蒜5-6瓣", "辣椒2支", "花椒1茶匙", "月桂叶2片", "肉桂棒1支", "八角2个", "水500克", "【调味料】", "辣豆瓣酱2大匙", "米酒2大匙", "酱油50克", "糖1茶匙"], "红烧"],
+["奶油香菇炒青椒", null, "", "炒", "奶油 香菇 青椒", "", "新鲜香菇用水快速冲洗净，切片。|青椒洗净去蒂去籽，切条状再切菱形。|锅里放入奶油，奶油融化后将香菇加入炒匀。|淋上1大匙水，加盖小火焖2至3分钟至香菇软。|青椒下锅，大火拌匀。调料下锅炒2分钟均匀。", "", "Carol 自在生活", "咸鲜", 1, ["新鲜香菇150克", "青椒150克", "水1大匙", "【调味料】", "无盐奶油15克", "盐1/2茶匙", "黑胡椒1/4茶匙"], "炒"],
+["蟹管肉炒蛋", null, "", "炒", "蟹 鸡蛋", "", "蟹管肉解冻退冰冲洗净沥干，加米酒、盐拌匀，腌10分钟。|葱切葱花。鸡蛋加入葱花及盐、白胡椒粉拌匀。|锅中倒3大匙油，油热下姜片炒香。|放加入蟹管肉，中大火翻炒2分钟至熟。加蛋液，大火快炒1分钟至蛋熟。", "", "Carol 自在生活", "咸鲜", 0, ["冷冻蟹管肉150克", "鸡蛋2个", "葱1支", "姜2-3片", "【调味料】", "米酒1茶匙", "盐1/8茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["海带芽炒包菜", null, "", "炒", "包菜 海带", "", "包菜洗净用手撕成小块，蒜瓣切片。|干海带芽泡加入足量的冷开水5至6分钟膨胀变软捞出沥干。|锅里放入2大匙油，蒜片炒香。包菜及调料下锅炒3至4分钟至软。|海带芽加入拌匀。炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["包菜200克", "干燥海带芽10克", "蒜3-4瓣", "【调味料】", "盐1/3茶匙", "糖1/8茶匙"], "炒"],
+["文蛤煎蛋", null, "", "煎", "文蛤 鸡蛋", "", "葱洗净切小段，熟文蛤肉冲洗净沥干。|鸡蛋加入葱及调料搅匀。锅中倒2至3大匙油，油热下蛋液倒入摊平。|熟文蛤肉均匀铺在蛋液上。加盖，中火煎1至2分钟至底部凝固。|翻面再煎2至3分钟至金黄。", "", "Carol 自在生活", "咸鲜", 0, ["鸡蛋2个", "葱2支", "熟文蛤肉150克", "【调味料】", "米酒1/2大匙", "盐1/8茶匙", "白胡椒粉1/8茶匙"], "煎"],
+["腐竹炒青花笋", null, "", "炒", "腐竹 笋 萝卜", "", "青花笋洗净，用小刀去除茎部粗纤维，切约4至5厘米大段。|烧开水，水烧开将青花笋放入焯水15秒捞出冲冷水。|腐竹泡热水500克1至2小时变软，捞出。胡萝卜切片，放入沸水中煮5至6分钟捞出。|锅中倒2大匙油，油热下胡萝卜片翻炒1至2分钟。|加腐竹及水，中小火烹煮3至4分钟至水收干。|加青花笋及调料拌匀，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["青花笋380克", "胡萝卜30克", "干燥腐竹70克", "水50克", "【调味料】", "盐1/3茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["鲜山药炒牛肉", null, "", "炒", "牛肉 玉米", "", "鲜淮山去皮切厚片。因淮山切后，会流出黏液，以免刺激皮肤。|牛肉切片，用腌料拌匀，腌约15分钟。|中大火热锅，下牛肉铺平锅中，彼此不重叠。|煎炒两面转色，至8成熟。用原锅爆香姜片和干葱蓉。|加淮山炒匀。加鸡汤，加红辣椒。加盖煮至淮山熟透及开始变软。|牛肉回锅，加芡汁，转大火，煮开后，洒少许盐调味。加葱段。", "", "简易食谱", "咸鲜", 0, ["鲜淮山150克", "牛肉100克", "姜片2至3片", "干葱蓉1茶匙", "鸡汤5汤匙", "红辣椒1/2只", "葱段", "盐", "【腌料】", "生抽1茶匙", "玉米淀粉1/2茶匙", "糖1/2茶匙", "香油1/2茶匙", "芡汁", "水1汤匙", "蚝油1/2茶匙"], "炒"],
+["南瓜鸡蛋沙拉", null, "", "", "鸡蛋 南瓜 黄瓜", "", "南瓜去皮去仔蒸熟，鸡蛋煮熟晾凉。|黄瓜切丁，加上1/8茶匙盐拌匀，放置10分钟，腌出来的水倒掉。|蒸好的南瓜用叉子压成泥状，鸡蛋去壳切丁状。|晾凉的南瓜泥及鸡蛋放入盆中。依次加入调料，黄芥末酱及蛋黄酱拌匀。|黄瓜丁加入拌匀。冷藏1至2小时风味更好。", "", "Carol 自在生活", "咸鲜", 1, ["南瓜200克", "鸡蛋1颗", "黄瓜1/2条", "黄芥末酱1茶匙", "蛋黄酱2-3大匙", "【调味料】", "盐1/8茶匙", "黑胡椒1/8茶匙"], ""],
+["酱烧鲜鱼", null, "", "酱烧", "鱼", "", "鱼身两面各切三刀，葱切段。|锅中到1大匙油，油热下姜片及葱炒1至2分钟。鱼放入，加水及调料拌匀。|中火煮开，盖锅中小火焖20至25分钟至汤汁收干剩下1/3分量。", "", "Carol 自在生活", "咸鲜", 0, ["尼罗河红鱼一条", "姜3-4片", "葱1支", "【调味料】", "米酒50克", "水50克", "酱油60克", "糖35克"], "酱烧"],
+["凉拌豆芽海带芽", null, "", "凉拌", "豆芽 海带 芝麻", "", "干海带芽倒入300毫升的冷开水泡5至6分中至完全膨胀后捞出。|煮开一锅水，水开后放入海带芽及洗净的绿豆芽菜焯水30秒-1分钟捞出。|调料加入拌匀晾凉。冷藏1至2小时入味。|出锅前撒上熟白芝麻拌匀。", "", "Carol 自在生活", "清淡", 1, ["绿豆芽菜300克", "干燥海带芽10克", "熟白芝麻1大匙", "【调味料】", "香油1大匙", "糖1/2茶匙", "酱油1茶匙", "盐1/2茶匙", "白醋1茶匙"], "凉拌"],
+["炒螃蟹", null, "", "炒", "蟹 洋葱 鸡蛋 面粉", "", "洋葱切丝。葱切段，加鸡蛋中，加1/4茶匙盐拌匀。|螃蟹洗净去鳃，切块。加1大匙面粉拌匀。|炸油热，螃蟹下锅，中火炸至金黄捞出。|锅中保留1大匙炸油，加姜片爆香，加洋葱丝翻炒1至2分钟。加盐拌匀。|加炸好的螃蟹翻炒1至2分钟。加余下调料拌匀。|蛋液下锅，大火快炒1至2分钟至蛋熟。", "", "Carol 自在生活", "咸鲜", 0, ["洋葱1/2颗", "葱2-3支", "鸡蛋3个", "三点蟹400克", "面粉1大匙", "姜2-3片", "炸油200-300克", "【调味料】", "盐1/4茶匙", "米酒2大匙", "蚝油1大匙", "白胡椒粉1/8茶匙"], "炒"],
+["醋拌洋葱海带芽", null, "", "拌", "洋葱 海带", "", "洋葱去皮对切再切薄丝。加泡洋葱冷开水中，加盐拌匀放置30分钟。|干海带芽泡足量冷开水5分钟。洋葱及海带芽捞出，多余水分沥干。|放入盆中，加调料拌匀。密封冷藏一夜入味。", "", "Carol 自在生活", "咸鲜", 1, ["洋葱1颗", "干燥海带芽5克", "冷开水300克", "盐1/4茶匙", "【调味料】", "白醋3大匙", "味醂1大匙", "糖1.5大匙", "酱油1/2茶匙", "香油1茶匙"], "拌"],
+["焗香草脆皮三文鱼", null, "", "焗", "三文鱼 洋葱 番茄", "", "预热烤箱至220℃/430F。三文鱼两面洒少许海盐和黑胡椒粉调味。|面包糠，柠檬皮蓉和1/3切碎的洋香菜拌匀。|平均铺压在三文鱼上面。表面喷少许油。加已预热的烤箱中，焗约15分钟。|与此同时，预备汁料:中大火烧热平底锅，加培根炒3分钟，至逼出油脂，下洋葱，煮软。|锅中央爆香蒜片。加白酒，煮1分钟。加番茄粒，煮至微滚。加腌花蕾，番茄汁和余下的洋香菜，炒匀。|加盐和胡椒粉调味。放上焗好的三文鱼。加奶酪装饰，沙拉菜伴吃。吃时，可榨些柠檬汁，更添清新的感觉。", "", "简易食谱", "咸鲜", 0, ["三文鱼肉2件", "海盐", "鲜磨黑胡椒粉", "面包糠1/2量杯", "柠檬皮蓉1个", "洋香菜3棵", "培根1至2条", "洋葱1个", "蒜1粒", "白酒70毫升", "意大利番茄粒1罐400克", "腌渍花蕾2茶匙", "番茄汁1汤匙", "奶酪"], "焗"],
+["韩式凉拌洋葱黄瓜", null, "", "凉拌", "黄瓜 洋葱 玉米", "", "黄瓜洗净，切片。|洋葱切丝，葱切葱花3.1/2茶匙盐加入黄瓜中拌匀。|放置30分钟，腌出的水倒掉。黄瓜用清水冲洗掉多余盐分，沥干。|辣椒粉及调料加入黄瓜及洋葱中拌匀。|加保鲜盒中密封，放冰箱腌3至4小时即可食用。", "", "Carol 自在生活", "清淡", 1, ["黄瓜5条", "洋葱1/2个", "葱1支", "韩国辣椒粉2大匙", "【调味料】", "米醋2大匙", "细糖2大匙", "糖稀1大匙", "酱油1茶匙", "鱼露1/2大匙"], "凉拌"],
+["避风塘炒虾", null, "", "炒", "虾", "", "白虾剪掉须，挑出沙线。加米酒、盐。|拌匀腌15至20分钟。用纸巾将虾子表面多余的水分吸干。|蒜及姜切末，葱及红辣椒切小段。|锅中倒约100克的油，油热下白虾，中火煎至酥脆先盛出。|锅中保留约3大匙油，多余的油倒出。蒜、姜末、葱及红辣椒放入，中小火炒香。|加面包粉，中火炒匀。加盐、糖、白胡椒粉拌匀。煎好的白虾下锅，中火炒匀。", "", "Carol 自在生活", "咸鲜", 0, ["白虾10只", "葱1支", "姜2-3片", "蒜7-8瓣", "辣椒1支", "面包粉20克", "【调味料】", "米酒1大匙", "盐1/4茶匙", "盐1/3茶匙", "糖1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["玉米鸡蛋沙拉", null, "", "", "鸡蛋 玉米", "", "鸡蛋煮熟，捞出冲水冷却。剥壳切碎。|鸡蛋及玉米粒加入盐及黑胡椒粉拌匀。|加沙拉酱拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["鸡蛋2个", "甜玉米粒60克", "盐1/8茶匙", "黑胡椒粉", "沙拉酱25克"], ""],
+["龙须菜炒鸡丝", null, "", "炒", "鸡丝 鸡胸", "", "鸡胸肉切细丝。加盐、米酒、淀粉拌匀腌15至20分钟。蒜切片。|龙须菜洗净，摘去尾端较老的茎，切段。|锅中倒约1大匙油，油热下鸡肉丝翻炒3至4分钟至熟先盛出。|蒜下锅，中小火炒香。加龙须菜，水及盐、白胡椒粉大火翻炒2至3分钟。|加盖焖2至3分钟至水收干。加鸡丝中大火再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鸡胸肉一块", "蒜2-3瓣", "龙须菜300克", "水50毫升", "【调味料】", "盐1/4茶匙", "米酒1大匙", "淀粉1茶匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["韩式凉拌黄豆芽", null, "", "凉拌", "黄豆 豆芽", "", "黄豆芽洗净。蒜切末。放入沸水中煮10至12分钟捞出。|蒜末及调料加入拌匀。|完全冷却密封冷藏3至4小时入味。", "", "Carol 自在生活", "清淡", 1, ["黄豆芽300克", "蒜4-5瓣", "【调味料】", "盐1/2茶匙", "香油1.5大匙"], "凉拌"],
+["菠萝子姜虾仁", null, "", "", "虾仁", "", "菠萝去皮去芯切块。用稀盐水泡浸15分钟，沥干。|虾仁用2茶匙玉米淀粉拌匀，静置10分钟，用水冲洗净后，用厨房纸吸干水分。|洒少许盐和胡椒粉调味。中火热锅，下虾仁，两面煎至转色。|原锅中加少许油，爆香老姜片和白葱段。|下菠萝。倒下汁料。加子姜，红辣椒。虾仁回锅。洒下绿色葱段。", "", "简易食谱", "咸鲜", 0, ["菠萝1个375克", "虾仁10只140克", "盐", "胡椒粉", "老姜片3片", "葱段", "子姜45克", "红辣椒1只", "【汁料】", "盐1/8茶匙", "番茄汁1.5汤匙", "黄糖1.5茶匙", "生抽1/2茶匙", "玉米淀粉1茶匙", "水1汤匙"], ""],
+["味噌豆腐四季豆", null, "", "", "豆腐 四季豆", "", "四季豆去头尾。放入沸水中煮2分钟。随即捞出冲凉水，沥干，切约3厘米长条。|豆腐切3厘米大小的丁块。热锅，豆腐煎至两面金黄。拨至锅边。|中央加少许油，爆香蒜蓉和姜蓉。下四季豆，炒匀。|加汁料，煮至四季豆熟，仍保持些微脆口。", "", "简易食谱", "咸鲜", 1, ["豆腐180克", "四季豆110克", "蒜蓉1/2茶匙", "姜蓉1/2茶匙", "【汁料】", "白味噌1.5汤匙", "水4汤匙", "糖2茶匙", "味醂2茶匙", "生抽1茶匙"], ""],
+["焗盐香鸡", null, "", "焗", "鸡", "", "鸡洗净，抹干水分。鸡背向上，用剪刀剪出鸡背骨。|在胸骨顶浅切一刀。用手压平，打开整鸡成蝴蝶形状。盐和八角压碎，平均涂在鸡的两面。|腌约30分钟。预热烤箱至170℃/320F。预备一焗盘，放上西芹，姜片。|整鸡两面平均涂上沙姜粉。转置焗盘放在西芹上面。1/2量杯水倒入焗盘中。|放入烤箱焗约60分钟，用针插入鸡腿最厚肉地方，只见清澈的水流出。|鸡转放一碟上，静置10分钟。焗盘中的是鸡汁，切勿倒丢，很呢。焗盘放在炉火上，煮至收干1/3。隔渣并掏走表面的油。", "", "简易食谱", "咸鲜", 0, ["鸡1.5公斤", "海盐1又3/4茶匙", "八角3粒", "沙姜粉1茶匙", "西芹5条", "姜片8片"], "焗"],
+["奶油香蒜玉米笋", null, "", "", "奶油 玉米 笋", "", "蒜去皮剁碎。准备一张铝箔纸，洗净的玉米笋排列上。|上方依次撒上蒜末、切小块的无盐奶油、盐及粗黑胡椒粉。|玉米笋用铝箔纸仔细包起来，折紧。加气炸锅内锅中6.200℃烘烤15分钟。", "", "Carol 自在生活", "咸鲜", 1, ["无盐奶油15克", "蒜4-5瓣", "玉米笋200克", "【调味料】", "盐1/8茶匙", "粗黑胡椒粉"], ""],
+["红曲酱烧排骨", null, "", "酱烧", "排骨", "", "葱切段，蒜切片。|排骨加入腌肉调料拌匀腌1小时，锅中倒入约200毫升的炸油，油热下腌好的排骨炸至金黄捞出。|原锅中剩下约1大匙的油，其余炸油倒出。|葱段，下蒜片及姜片炒香。加炸好的排骨。|加红曲酱，高汤，盐及糖煮开。加盖小火煮至汤汁收干变浓稠状态。", "", "Carol 自在生活", "咸鲜", 0, ["猪小排600克", "红曲酱80克", "葱2支", "蒜2瓣", "姜2-3片", "高汤200毫升", "【腌肉调味料】", "酱油1.5大匙", "【调味料】", "糖1大匙", "盐"], "酱烧"],
+["青菜芋头糊", null, "", "", "青菜 芋头 上海青", "", "芋头去皮切块，大火蒸15分钟至筷子能插透。|蒸熟的芋头2/3分量趁热压成泥，剩下切丁。上海青洗净，切碎。|锅中倒3大匙油，油热下上海青翻炒1至2分钟至菜软。|加水拌匀煮开。加芋头泥及芋头丁炒匀。|加调料拌匀，中火继续翻炒。煮至水分收干变浓稠程度。", "", "Carol 自在生活", "咸鲜", 1, ["芋头300克", "上海青280克", "水500毫升", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙"], ""],
+["土豆炒肉丝", null, "", "炒", "肉丝", "", "猪肉丝加入米酒、酱油、淀粉拌匀腌20分钟。洋芋去皮切丝。蒜切片，葱切段。|锅中倒约3大匙油，油热下猪肉丝翻炒3至4分钟至熟先盛出。|蒜片，下红辣椒及葱炒香。|加洋芋翻炒2分钟，加水1大匙及盐、酱油、糖、白胡椒粉炒匀。|加猪肉丝，大火翻炒1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪肉丝150克", "洋芋1个", "蒜3-4瓣", "葱1支", "水1大匙", "【调味料】", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "盐1/4茶匙", "糖1/4茶匙", "白胡椒粉"], "炒"],
+["奶油芦笋炒蛋", null, "", "炒", "奶油 芦笋 鸡蛋 牛奶", "", "芦笋洗净，尾部约1/4部分的硬皮用括刀或小刀刨下来。|切斜段。煮开一锅水，水中添加1/2茶匙盐。|水开后放入芦笋焯水约40秒捞出。马上冲冷水散热。|鸡蛋2个加入牛奶、奶油、干欧芹、盐、黑胡椒拌匀。|橄榄油及奶油放入平底锅，小火加热至融化。|鸡蛋液下锅，中火加热，快速搅拌至熟。加芦笋及盐，中火翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 1, ["芦笋200克", "鸡蛋2个", "橄榄油15克", "奶油10克", "【调味料】", "牛奶20克", "奶油10克", "干燥欧芹1/2茶匙", "盐1/4茶匙", "黑胡椒1/8茶匙"], "炒"],
+["南瓜猪扒", null, "", "", "南瓜", "", "猪扒背剁松。两面撒上盐和胡椒粉。|用腌料拌匀，腌约20分钟。用少许油和盐拌匀南瓜块。|盖好，放入微波炉，用高中火煮约6至8分钟，直至南瓜可用尖刀轻易插入。|切勿煮得太稔。预备一平底易洁锅，中大火烧热少许油。|放下猪扒煎至两面微黄。猪扒拨至锅边。加少许油，爆香姜粉，蒜蓉和蒜蓉豆豉酱。|下南瓜，加鸡汤煮片刻，直至猪扒熟透。加调料，快手炒匀。可配白饭或沙拉。", "", "简易食谱", "咸鲜", 0, ["猪扒1至2块180克", "南瓜460克", "蒜蓉2茶匙", "姜粉1/2茶匙", "鸡汤3汤匙", "蒜蓉豆豉酱1茶匙", "【腌料】", "生抽3茶匙", "姜汁2茶匙", "绍兴酒2茶匙", "盐", "胡椒粉", "【汁料】", "生抽1茶匙", "黄糖1茶匙", "水1汤匙"], ""],
+["牛奶南瓜煮", null, "", "煮", "南瓜 牛奶", "", "南瓜连皮刷洗净，去籽。切块。|鸿喜菇切去尾端，剥散。锅里放1大匙油，南瓜放入炒2至3分钟。|下鸿喜菇炒匀。加盖小火焖2至3分钟至鸿喜菇软。加牛奶及调料拌匀。|加盖小火焖15至20分钟至南瓜软。起锅后可以撒上少许干欧芹。", "", "Carol 自在生活", "咸鲜", 1, ["南瓜350克", "鸿喜菇100克", "牛奶150克", "【调味料】", "盐1/2茶匙", "黑胡椒1/8茶匙", "干燥欧芹"], "煮"],
+["香草咸猪肉", null, "", "", "猪肉", "", "带皮前腿猪肉一整块，厚度约2厘米。|综合干香草、盐及米酒依次加入带皮前腿猪肉中。|用手将调料揉涂抹均匀。放置密封容器中，冷藏4至5天充份入味。|腌完成从冰箱取出确实回复室温。|送入预热至180℃的烤箱烤18至20分钟。切薄片食用。", "", "Carol 自在生活", "咸鲜", 0, ["带皮前腿猪肉300克", "意大利综合干燥香草1大匙", "盐1大匙", "米酒1大匙"], ""],
+["芦笋沙拉", null, "", "", "芦笋", "", "新鲜芦笋洗净。芦笋尾部约1/4部分的硬皮用括刀或小刀刨下来。|对切二半。煮开一锅水，水中添加1/2茶匙盐。|水开后放入芦笋焯水约40秒捞出。马上放入装了冰块的冷开水中散热。|完全冷透捞出冷藏。吃之前从冰箱取出。", "", "Carol 自在生活", "咸鲜", 1, ["芦笋200克", "沙拉酱"], ""],
+["盐葱牛肉", null, "", "", "牛肉 肉片", "", "牛嫩肩里脊烤肉片切一口大小。加白胡椒粉、盐、淀粉拌匀腌15分钟。|葱洗净沥干切碎，蒜剁碎。加盐、白胡椒粉、香油拌匀。|锅中倒2至3大匙的食用油，油热下腌好的牛肉翻炒2至3分钟至表面变色。|加事先调好的盐葱酱，中大火翻炒2至3分钟至牛肉熟。", "", "Carol 自在生活", "咸鲜", 0, ["牛嫩肩里脊烤肉片320克", "葱4-5支", "蒜6-7瓣", "【调味料】", "白胡椒粉1/8茶匙", "盐1/8茶匙", "淀粉1茶匙", "盐1/3茶匙", "香油1大匙"], ""],
+["油醋胡萝卜洋葱沙拉", null, "", "", "胡萝卜 洋葱 糯米", "", "柠檬挤出汁。洋葱切细丝。胡萝卜丝及洋葱丝放入盆中。|依次将调料，柠檬汁及橄榄油下锅。充份拌匀。|密封放置冰箱冷藏5至6小时入味。", "", "Carol 自在生活", "咸鲜", 1, ["胡萝卜2条300克", "洋葱1/4颗60克", "柠檬汁1/2颗25克", "【调味料】", "糯米醋1.5大匙", "糖1大匙", "盐1/4茶匙", "黑胡椒粉1/8茶匙", "干燥欧芹1/4茶匙", "橄榄油1.5大匙"], ""],
+["咸水鸭", null, "", "", "鸭", "", "姜切片。八角、花椒、丁香、肉桂棒及月桂叶下锅。|加盐，小火不停翻炒5至6分钟至盐微上色盛出，冷却。炒好的腌料倒在光鸭表面及腹腔中，用手仔细按摩揉。|辛香料及一半姜片放入鸭子腹腔中。包起来密封，冷藏48小时腌入味。|煮之前将腌好的鸭回温。鸭子放入冷水中，加米酒、葱2支及余下姜片。|加盖中火煮开，转小火煮50分钟。关火焖30分钟。捞出马上吹电风扇直到完全冷却。切块食用。|煮好的面条放入鸭汤中。加焯水30秒的韭菜及切好的鸭肉即成鸭肉面。", "", "Carol 自在生活", "咸鲜", 0, ["鸭1只", "姜1块", "葱2支", "米酒50克", "水4000克", "【腌料】", "盐80克", "八角2-3个", "花椒1茶匙", "丁香7-8个", "肉桂棒1支", "月桂叶2-3片"], ""],
+["红烧豆腐", null, "", "红烧", "豆腐 香菇 萝卜 上海青 玉米", "", "炸豆腐切粗块。放入沸水中煮1至2分钟，去油分。捞出沥干。|中大火热锅。爆香蒜片。|加香菇，胡萝卜，炒至热和闻到香味。加炸豆腐。加汁料。|煮至豆腐热透，胡萝卜和香菇转变软。|可于此时加。加茎，后加叶。洒下葱段装饰。", "", "简易食谱", "咸鲜", 1, ["炸豆腐4块", "蒜2粒", "香菇2至3只", "胡萝卜1/2条", "小棠菜2棵", "葱1至2条", "【汁料】", "水1/2杯", "低盐生抽1汤匙", "蚝油2茶匙", "糖1/2茶匙", "胡椒粉", "香油", "勾芡", "玉米淀粉1茶匙", "水1汤匙"], "红烧"],
+["西芹炒鱼柳", null, "", "炒", "鱼 洋葱 萝卜 玉米", "", "西芹洗净，抹干水分，撕去粗筋，斜切厚片。|鱼柳切粗块。用盐，胡椒粉调味，加姜丝拌匀。|中大火热锅，鱼块煎至表面转色。不用煮熟，因稍后回锅再煮的。加绍兴酒，快手炒匀。|同一只锅中，加少许油。加蒜蓉，洋葱爆香。|加西芹，胡萝卜，炒匀。加鸡汤，煮至西芹和胡萝卜变软。|鱼块回锅，炒匀，直至鱼块熟透。加汁料。洒下葱段。", "", "简易食谱", "咸鲜", 0, ["西芹2至3条200克", "白鱼柳180克", "绍兴酒2茶匙", "蒜1粒", "洋葱1/2个", "胡萝卜1/2个", "鸡汤50毫升", "葱1条", "【腌料】", "盐1/4茶匙", "白胡椒粉1/8茶匙", "姜2片", "油1茶匙", "【汁料】", "低盐生抽2茶匙", "蚝油1茶匙", "水3汤匙", "糖1/2茶匙", "玉米淀粉1茶匙"], "炒"],
+["沙拉凉笋", null, "", "", "竹笋 糙米", "", "米糠装入茶叶袋包好。竹笋洗净，下锅，加足量的水。盐放入，加盖。|直接冷水煮开后关小火再煮50分钟。煮好后静置到完全冷却。|吃之前将笋壳剥除，笋身周围硬皮切除，切块。", "", "Carol 自在生活", "咸鲜", 1, ["绿竹笋1800克", "米糠3大匙", "盐1茶匙", "沙拉酱"], ""],
+["酱油排骨", null, "", "", "排骨 猪排", "", "葱切段、姜切片。猪排骨冲洗净，入沸水焯3至4分钟捞出。|焯水好的排骨、葱、姜片及蒜放入铸铁锅中。|加酱油及水煮开。加盖小火焖煮40分钟，关火焖30分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪排骨750克", "葱1支", "蒜5-6瓣", "姜3-4片", "【调味料】", "酱油6大匙", "米酒1大匙", "水1杯"], ""],
+["红咖喱南瓜", null, "", "", "南瓜 洋葱 四季豆", "", "中火热锅，下蒜蓉和红咖喱酱爆香。|加洋葱炒匀。加鸡汤和椰奶。煮开后，加南瓜。|滚后，转中小火，加盖煮约10分钟。|转中大火，加四季豆煮至开始变软但仍脆口。|加调料，洒加少许盐，满意。加香菜装饰。", "", "简易食谱", "咸鲜", 1, ["蒜1粒", "红咖喱酱2茶匙", "洋葱1个", "鸡汤75毫升", "椰奶300毫升", "南瓜320克", "四季豆180克", "盐", "【调味料】", "生抽1茶匙", "椰糖2茶匙", "柠檬汁2茶匙", "香菜"], ""],
+["家常红烧牛腩", null, "", "红烧", "牛腩 土豆 萝卜 番茄 洋葱 黄豆", "", "牛腩冲洗净去除血水，加压力锅中，加足量的水。|加2至3片姜及1支葱白，加盖。煮开后转小火再煮15分钟。|牛腩捞出，牛肉汤。土豆去皮切块、姜切片。胡萝卜去皮切块、牛番茄切块、洋葱去皮切块。|牛腩切小块。锅中倒4至5大匙油，下姜片及蒜炒香。加胡萝卜、牛番茄及洋葱翻炒2至3分钟。加牛腩炒匀。|加煮牛腩的牛肉高汤1000克、辛香卤包及调料拌匀煮开。|加盖，中小火焖煮20分钟。土豆放入拌匀，煮15分钟。成品做牛肉面或配饭皆宜。", "", "Carol 自在生活", "咸鲜", 0, ["牛腩1200克", "土豆350克", "姜1块", "胡萝卜300克", "牛番茄2-3颗", "洋葱1个", "蒜5-6瓣", "牛肉高汤1000克", "市售辛香卤包1个", "【调味料】", "酱油50克", "盐1/2茶匙", "糖1/2茶匙", "黄豆酱2大匙"], "红烧"],
+["盐曲烧南瓜", null, "", "烧", "南瓜", "", "南瓜刷洗净，切块。锅中倒1大匙油，油热下南瓜块。|中火翻炒3至4分钟。加水及盐曲拌匀，煮开。|加盖中小火焖8至10分钟至南瓜软。", "", "Carol 自在生活", "咸鲜", 1, ["盐曲1大匙", "南瓜400克", "水150-200克"], "烧"],
+["白菜牛肉馅饼", null, "", "", "白菜 牛肉 肉馅", "", "300克面粉先拌入100克热水，稍凉后加90克冷水及盐，揉光后醒1小时。|白菜切碎，加盐腌15分钟，挤干。牛肉末加葱姜、酱油、香油和胡椒，分次拌入高汤，再加白菜。|面团切小剂，擀成圆皮，填馅后捏紧收口，轻压成饼。|平底锅放油，中小火加盖煎，翻面煎至两面上色、牛肉馅熟透。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉末", "大白菜", "葱", "姜", "酱油", "香油", "盐", "胡椒", "高汤", "中筋面粉", "油"], ""],
+["海带芽蒸蛋", null, "", "蒸", "海带 鸡蛋", "", "干海带芽放入足量的清水中5分钟泡至膨胀。|鸡蛋放入盆中打散。依次将高汤及调料加入拌匀。|完成的蛋液用滤网过筛到一干净的大碗中。|泡软的海带芽捞出，多余水分挤干，加蛋液中。大碗表面覆盖一层耐热保鲜模或铝箔纸。|煮开一锅水，水开后放入蒸蛋，大火蒸5至6分钟，转中小火蒸7至8分钟，关火焖5分钟。|起锅可以淋上些许香油。", "", "Carol 自在生活", "清淡", 1, ["鸡蛋3颗", "干燥海带芽10克", "高汤400毫升", "【调味料】", "味霖1茶匙", "酱油1茶匙", "盐1/4茶匙"], "蒸"],
+["洋葱牛肉馅饼", null, "", "", "洋葱 牛肉 肉馅 面粉", "", "牛肉末加酱油、米酒、糖和盐搅上劲，拌入切碎的洋葱、葱和姜。|面粉加水揉成柔软面团，盖好醒40分钟，分剂揉圆再松弛15分钟。|擀成中间略厚的圆皮，填入牛肉馅，边转边捏紧，收口向下压扁。|平底锅刷油，中小火加盖煎至两面金黄、牛肉熟透。", "", "Carol 自在生活", "咸鲜", 0, ["牛肉末", "洋葱", "姜", "葱", "酱油", "米酒", "糖", "盐", "面粉", "油"], ""],
+["韩式炖土豆", null, "", "炖", "土豆 洋葱 芝麻", "", "土豆去皮切块泡冷水10分钟，水倒掉。洋葱切碎，蒜切末。|锅中倒1大匙油，油热下土豆块，中火翻炒4至5分钟。|洋葱碎及蒜末下锅炒3分钟。调料及冷水加入拌匀煮开。|盖子盖好转小火煮7至8分钟至水收干。出锅前淋上香油及撒上熟白芝麻拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["土豆2颗", "洋葱1/2颗", "蒜2瓣", "水120克", "【调味料】", "酱油1大匙", "盐1/4茶匙", "水麦芽1大匙", "糖1/2大匙", "黑胡椒1/8茶匙", "熟芝麻1/2大匙", "香油1/2茶匙"], "炖"],
+["韭菜猪肉馅饼", null, "", "", "猪肉 韭菜 肉馅 面粉 玉米", "", "猪肉末加蒜末、生抽、盐、糖和香油搅匀，冷藏30分钟，包前再拌入韭菜末。|180克面粉先加6汤匙热水搅成絮，再加3汤匙冷水揉成团，醒30分钟。|分份擀皮，包入韭菜肉馅，捏紧收口压成饼。|少油小火煎黄两面，添少量热水加盖焖至馅熟，开盖收干水分。", "", "简易食谱", "咸鲜", 0, ["中筋面粉", "韭菜", "猪肉末", "蒜", "生抽", "盐", "糖", "香油", "油"], ""],
+["韩式辣豆腐", null, "", "", "豆腐 芝麻", "", "板豆腐切厚片。葱取葱白部位切碎、蒜磨泥蒜磨泥。|葱、蒜泥及调料放入碗中搅匀。锅中倒入约2大匙油，油热下豆腐。|中火将豆腐煎至两面金黄。加预先混合好的调料翻拌匀。|加盖，中小火焖煮4至5分钟入味。|出锅前淋上香油翻拌匀即可关火。盛盘撒上熟白芝麻。", "", "Carol 自在生活", "香辣", 1, ["板豆腐1块", "葱1支", "蒜5-6瓣", "熟白芝麻1小撮", "【调味料】", "水5茶匙", "酱油2茶匙", "蚝油1茶匙", "糖1/2茶匙", "韩国粗辣椒粉1茶匙", "香油1茶匙"], ""],
+["糯米炖鸡", null, "", "炖", "糯米 鸡 莲子 红枣", "", "全鸡冲洗净，干莲子，红枣及参须冲洗净。圆糯米洗净沥干。|依次将圆糯米，水及调料放入电饭锅内胆。加全鸡。加干莲子，红枣及参须。|放回电饭锅中。选择\"炖\"2小时至材料熟软。", "", "Carol 自在生活", "咸鲜", 0, ["全鸡一只", "水2000克", "圆糯米150克", "干燥莲子60克", "红枣60克", "参须5克", "【调味料】", "盐1.5茶匙", "米酒2大匙"], "炖"],
+["沙茶烤豆腐", null, "", "烤", "豆腐 芝麻", "", "葱及香菜切碎。沙茶酱料材料放入碗中拌匀。|板豆腐切厚方块。在豆腐中间交错划几刀以利入味。|烤盘中铺一张防沾烘烤纸，在纸上均匀撒上一些辣椒粉。|豆腐整齐放在烤纸上，表面均匀铺放沙茶酱料。|撒上一些熟白芝麻。送入预热至180℃的烤箱烤15分钟。|翻面刷一层酱料再烤10分钟。出炉撒上葱及香菜碎。", "", "Carol 自在生活", "咸鲜", 1, ["板豆腐400克", "葱1支", "香菜1颗", "辣椒粉", "熟白芝麻1茶匙", "沙茶酱料", "酱油2大匙", "沙茶酱2大匙", "孜然粉1/4茶匙", "辣椒粉1/2茶匙", "糖1大匙", "醋1茶匙"], "烤"],
+["牛肉馅饼", null, "", "", "牛肉 肉馅 肉末 洋葱 玉米", "", "腌料拌入牛肉馅材料中，顺着一个方向，搞拌至松软有弹性。|放入冰箱20分钟。仿如做韭菜猪肉馅饼一般，牛肉馅料，包好，收口朝下。|用易洁平底锅烧热少许油。|包好的牛肉馅饼稍稍压扁，放在锅中，小火把两面煎至金黄。|加少许沸水，加锅盖，煮至水收干为止。煎至干身。", "", "简易食谱", "咸鲜", 3, ["中筋粉180克", "热水6汤匙", "冷水3汤匙", "牛肉末200克", "冬菜40克", "洋葱茸45克", "姜蓉1茶匙", "【腌料】", "生抽1汤匙", "玉米淀粉1茶匙", "鸡粉1/2茶匙", "糖1/2茶匙", "绍兴酒1/2茶匙", "胡椒粉", "香油"], ""],
+["南瓜番薯希腊芝士批", null, "", "", "南瓜 洋葱", "", "南瓜、红薯切块，与大蒜、橄榄油拌匀，200℃烤20至25分钟至软。|洋葱切丝炒软，加入黑醋和红糖再煮10分钟，放凉。|酥皮铺在烤盘上，铺洋葱和烤蔬菜，撒芝士、迷迭香、盐和胡椒。|边缘折起刷蛋液，烤25至30分钟至酥皮金黄，稍凉切块。", "", "简易食谱", "咸鲜", 1, ["南瓜", "红薯", "大蒜", "橄榄油", "希腊芝士", "红洋葱", "意大利黑醋", "红糖", "迷迭香", "盐", "黑胡椒", "蛋液", "酥皮"], ""],
+["香菇蒸鸡饭", null, "", "蒸", "香菇 鸡翅 鸡腿 玉米", "", "香菇泡软后，可切半。用腌料拌匀。小心，斩鸡会有骨碎的。|用锋利的刀，尽量一刀过，不翻刀斩，可减少一些碎骨出现。|用腌料腌约30分钟。白米洗净，加圆盘中，加水。|下锅，大火隔水约20分钟，直至白米吸收水分，开始干水。|加鸡件和香菇连腌料。加姜丝。继续蒸20分钟。关火，焗10分钟。洒下葱花。", "", "简易食谱", "咸鲜", 0, ["白米2杯", "鸡翅及小鸡腿500克", "香菇8只", "姜", "葱", "煮饭的水分", "【腌料】", "生抽1又1/2茶匙", "老抽1茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "绍兴酒1茶匙", "胡椒粉", "盐", "香菇腌料", "生抽1/2茶匙", "油1/2茶匙"], "蒸"],
+["韩式泡菜奶酪煎饼", null, "", "煎", "泡菜 韭菜 洋葱 鸡蛋 面粉 玉米", "", "韭菜切段、葱切葱花、洋葱切丝。韩式泡菜用剪刀剪碎。|韩式泡菜、韭菜段、葱花、洋葱丝放入盆中。加鸡蛋、中筋面粉、玉米淀粉及调料。|加水搅匀。平底锅倒3至4大匙油，中火加热。|油热后倒入面糊。用铲子将面糊摊平。中火煎3至4分钟至底部定型再翻面。|煎至两面都金黄将比萨调理专用奶酪丝洒在泡菜饼的中央。|加盖小火焖2分钟至奶酪丝融化。", "", "Carol 自在生活", "香辣", 1, ["韭菜1小把", "葱1支", "洋葱1/8个", "韩式泡菜200克", "鸡蛋1个", "中筋面粉120克", "玉米淀粉30克", "水100克", "【调味料】", "鱼露1茶匙", "糖1茶匙", "辣椒粉1茶匙", "比萨调理专用奶酪丝80克"], "煎"],
+["萝卜鲜肉馅饼", null, "", "", "鲜肉 萝卜 肉馅 面粉", "", "葱切小段，姜切末，虾米切末。肉末再略剁细至有黏性产生。|白萝卜去皮刨成细丝。肉末加入调料搅匀。加葱，姜末，虾米搅匀。加白萝卜丝搅匀。|桌上洒一些中筋面粉，醒置完成的面团搓长。平均切8等份。|用手将小面团压扁，用擀面杖慢慢将面团擀成直径约10厘米薄片。|面皮中央放上萝卜丝鲜肉馅，一边折一边转，收口捏紧。|包好的馅饼略压扁。平底锅加入油，油热后整齐放入馅饼。用中小火煎到两面呈金黄。", "", "Carol 自在生活", "咸鲜", 0, ["中筋面粉200克", "液体植物油15克", "冷水25-35克", "盐1/8茶匙", "萝卜鲜肉馅", "猪肉末200克", "白萝卜200克", "葱2-3支", "姜2片", "虾米1小把", "【调味料】", "米酒1/2大匙", "酱油1/2大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "淀粉1/2大匙", "香油1大匙"], ""],
+["韩式纯素辣白菜", null, "", "", "白菜 萝卜 苹果 糯米 米粉", "", "胡萝卜切丝。大白菜冲洗净沥干，剖成4等份。盐洒入，揉至白菜叶中。|静置4至5小时，产生的汁水倒掉，白菜挤干。糯米粉倒入水中搅匀。|中小火加热，一边加热一边搅拌，煮至浓稠状关火，静置冷却。|苹果、水梨及姜切块。加食物料理机中搅成泥状。|冷却的糯米糊中加入韩国辣椒粉、梅子果醋、糖及水果泥搅匀。酱料与大白菜及胡萝卜拌匀。|装入干净保鲜盒中，室温发酵1至2天再移入冰箱冷藏4至5天发酵熟成。", "", "Carol 自在生活", "香辣", 1, ["大白菜1颗", "胡萝卜50克", "苹果1/2个", "水梨1/2个", "姜1小块", "盐10克", "【腌料】", "糯米粉10克", "水100克", "韩国辣椒粉35克", "梅子果醋15克", "糖15克"], ""],
+["番茄肉丝烩饭", null, "", "烩", "番茄 肉丝", "", "番茄洗净去蒂，切块。葱切段，蒜切片。|猪肉丝加入腌猪肉丝调料拌匀腌15至20分钟。|锅中倒1大匙油，油热下猪肉丝。中火将猪肉丝炒至变色后盛出。|下蒜炒香。加番茄块翻炒1至2分钟。|加水，加盖中火焖3至4分钟至番茄软。加事先炒好的猪肉丝拌匀。|加调料及葱翻炒1分钟。连汤汁淋在饭上食用。", "", "Carol 自在生活", "咸鲜", 0, ["番茄2颗", "葱1支", "蒜2-3瓣", "猪肉丝150克", "水100克", "米酒1茶匙", "酱油1茶匙", "淀粉1/2茶匙", "【调味料】", "盐1/3茶匙", "糖1茶匙"], "烩"],
+["包菜沙拉", null, "", "", "包菜 萝卜 洋葱", "", "胡萝卜去皮刨成细丝。包菜洗净沥干切约0.5厘米丁状。|洋葱切末。生菜放入盆中，加调料拌匀。|密封冷藏2至3小时。", "", "Carol 自在生活", "咸鲜", 1, ["包菜250克", "胡萝卜60克", "洋葱50克", "【调味料】", "美奶滋80克", "盐1/8茶匙", "糖2茶匙", "醋2大匙", "柠檬汁1茶匙"], ""],
+["糙米炖鸡", null, "", "炖", "糙米 鸡腿 鸡肉 米饭", "", "鸡腿入沸水焯5至6分钟去除血水捞出。|糙米饭加上500毫升的水放入料理机中搅打成糙米浆。|糙米浆及余下水下锅。加老姜、鸡腿及调料。撒上枸杞煮开。|加盖小火焖30至35分钟至鸡肉软。", "", "Carol 自在生活", "咸鲜", 0, ["鸡腿800克", "糙米饭200克", "水2000毫升", "老姜3-4片", "枸杞1大匙", "【调味料】", "米酒1大匙", "盐1茶匙"], "炖"],
+["韩式煎西葫芦饼", null, "", "煎", "西葫芦 面粉 鸡蛋 芝麻", "", "葱切小段，蒜磨泥。沾酱材料放入碗中，搅匀。西葫芦洗净，切片。|加面粉拌匀，让西葫芦表面沾附一层面粉。|西葫芦片放入打散的鸡蛋液中沾裹上蛋液。|锅中倒4至5大匙油，油热下西葫芦片。|中火煎至两面金黄。食用前搭配沾酱食用。", "", "Carol 自在生活", "咸鲜", 1, ["西葫芦1条", "面粉2大匙", "鸡蛋1个", "【沾酱】", "葱1/4支", "蒜3瓣", "辣椒粉1茶匙", "酱油1茶匙", "熟白芝麻1/2茶匙"], "煎"],
+["韭菜鸡蛋饺子", null, "", "", "鸡蛋 韭菜 虾米", "", "韭菜洗净，切小段。虾米冲洗净，切碎。鸡蛋加盐拌匀。锅中倒3大匙油，油热将蛋液下锅。|略凝固搅散，中火炒至熟。将剁成碎蛋。|盐、白胡椒粉、香油中的盐及白胡椒粉加入鸡蛋、虾米及韭菜中拌匀。|加盐、白胡椒粉、香油中的香油拌匀。在面皮中间装上适当馅料，两边的面皮捏紧。|盘子上洒一些中筋面粉，包好的饺子放在撒上面粉的盘子中。|煮开一锅水。水煮开后饺子放入，锅铲略翻动一下避免沾粘一块。煮至饺子浮在水面上即可捞出。", "", "Carol 自在生活", "咸鲜", 0, ["韭菜120克", "虾米1大匙", "鸡蛋3个", "【调味料】", "盐1/8茶匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "香油1大匙"], ""],
+["芥菜烩蛋饺", null, "", "烩", "芥菜 菜心", "", "芥菜心洗净切小块。烧开水，水开后放入芥菜心焯水2至3分钟捞出。|鸡高汤倒入锅里煮开。蛋饺及调料下锅，小火煮2至3分钟。|事先烫好的芥菜心加入煮1分钟。", "", "Carol 自在生活", "咸鲜", 0, ["蛋饺12个", "芥菜心150克", "鸡高汤250毫升", "【调味料】", "米酒1/2大匙", "盐1/4茶匙", "淀粉水1茶匙"], "烩"],
+["鸡翅煎饺", null, "", "煎", "鸡翅", "", "沿鸡翅骨剪开肉，抽出骨头，尽量保留外皮。用米酒、盐和白胡椒腌15至20分钟。|包菜、葱姜切碎，猪肉末加米酒、酱油、盐和白胡椒搅匀，拌入菜末及香油。|鸡翅塞入肉馅，留一点空隙。锅里刷油，中火煎至表皮金黄。|盖锅中小火焖煎，两面各约5分钟，切开最厚一只，确认鸡肉和馅心都熟透。", "", "Carol 自在生活", "咸鲜", 3, ["鸡翅", "猪肉末", "包菜", "葱", "姜", "米酒", "盐", "白胡椒", "酱油", "香油", "油"], "煎"],
+["梅干菜鲜肉馅饼", null, "", "", "鲜肉 肉馅 面粉", "", "梅干菜提前泡软，反复洗净，挤干切碎，炒4至5分钟后放凉。|与肉末、葱花、米酒、酱油、糖、胡椒和香油拌匀，冷藏备用。|300克面粉加盐和180毫升温水，揉至光滑后密封醒40分钟。|分剂擀皮，包肉馅收口压扁，平底锅少油加盖，中小火煎到两面金黄、馅心熟透。", "", "Carol 自在生活", "咸鲜", 0, ["梅干菜", "猪肉末", "葱", "米酒", "酱油", "糖", "白胡椒", "香油", "中筋面粉", "盐", "油"], ""],
+["火腿通粉", null, "", "", "火腿 青豆 玉米", "", "跟包装纸上的说明，通心粉煮熟。用冷水冲洗。沥干。|用沸水把青豆和玉米粒浸约3分钟，去『菜青味』。捞出，沥干。|在一深锅，加鸡汤和水，中大火煮开后，加通心粉，火腿，青豆和玉米粒。|滚后，加盐，胡椒粉，和香油调味。", "", "简易食谱", "咸鲜", 0, ["通心粉250克", "鸡汤500毫升", "水500毫升", "青豆70克", "玉米粒60克", "火腿200克", "盐", "胡椒粉", "香油"], ""],
+["鲜虾馄饨", null, "", "", "鲜虾 绞肉 鸡蛋", "", "葱及姜切小块，虾仁加1茶匙米酒拌匀。猪肉末、鸡蛋、淀粉、水及调料放入食物料理机中。|搅拌1至2分中至细腻的泥状。虾仁切小块，混入肉泥中即完成内馅入调料拌匀。|馄饨皮中央放上肉馅，对折成三角型。左右面皮往下方折，收口捏紧。水煮开，馄饨下锅。|煮至馄饨浮起即是熟，捞出放入喜爱的高汤中即可100毫升水，煮至浮起。|包好的馄饨整齐排放在盘子上。整盘放入冰箱冷冻室1至2小时，冷冻至硬。|一颗一颗拿起来放入塑料袋中，密封冷冻。", "", "Carol 自在生活", "咸鲜", 0, ["馄饨皮300克", "葱1支", "姜2片", "猪肉末350克", "鸡蛋1个", "淀粉1大匙", "水1大匙", "虾仁100克", "【调味料】", "米酒1大匙", "酱油1大匙", "蚝油1大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙"], ""],
+["鲜虾葱肉煎饺", null, "", "煎", "鲜虾 绞肉 鸡蛋 饺子皮", "", "姜剁碎。葱洗净切小段。虾仁切小块，猪肉末剁细至有黏性产生。调料加入肉末中拌匀。|姜末、虾仁及鸡蛋加入搅匀。葱及香油加入拌匀，完成鲜虾葱肉馅。|面皮中间装上适当馅料，两边的面皮捏紧。|盘子上洒一些中筋面粉，包好的饺子放在撒上面粉的盘子中。|锅中加入1/2大匙油，油热后整齐放入饺子小火略煎1至2分钟。|加冷水，加盖中小火煎煮7至8分钟至水全部收干。打开锅盖，调到小火煎到底部金黄酥脆。", "", "Carol 自在生活", "咸鲜", 0, ["葱150克", "虾仁150克", "姜2-3片", "猪肉末350克", "鸡蛋1个", "【调味料】", "米酒1大匙", "酱油1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "淀粉1大匙", "香油2大匙", "饺子皮50片"], "煎"],
+["空心菜梗炒嫩滑鸡肉片", null, "", "炒", "鸡肉 肉片 鸡胸", "", "空心菜梗切约4至5厘米段状。蒜切片。|鸡胸肉逆纹切薄片。加酱油、米酒、蛋白拌匀腌15至20分钟。|锅中倒约2大匙油，油热下鸡肉片翻炒3至4分钟至熟先盛出。|蒜下锅，中小火炒香。加空心菜梗炒匀。|加水及盐、白胡椒粉大火翻炒2至3分钟。加鸡肉片，中大火再翻炒1至2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["空心菜梗200克", "鸡胸肉一块", "蒜2-3瓣", "水2大匙", "【调味料】", "酱油2茶匙", "米酒2茶匙", "蛋白2茶匙", "盐1/2茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["三文鱼青瓜卷配酱油汁", null, "", "", "三文鱼 番茄", "", "预热烤箱至180℃/356F。|用少许油和盐拌匀车厘番茄，放入烤箱焗约8至10分钟，或直至变软，拿出烤箱，晾凉。|5片三文鱼分别卷入青瓜及红椒，放在大碟中央。侧面铺上沙拉菜，和其余三文鱼片。|随意洒下车厘番茄。用保鲜膜盖好，放入冰箱中。|用一小锅，加少许油爆香蒜蓉，随即把汁料下锅，煮开片刻。|关火，加香油。晾凉。到需要沙拉的时候，从冰箱拿出三文鱼，淋上汁料。", "", "简易食谱", "咸鲜", 0, ["三文鱼250克", "青瓜5条", "红椒5条", "车厘番茄10粒", "沙拉菜", "菜油", "盐", "蒜蓉1/2茶匙", "香油1/2茶匙", "【汁料】", "李锦记老抽1茶匙", "味醂2茶匙", "糖2茶匙", "姜汁1/2茶匙", "水3汤匙"], ""],
+["土豆金枪鱼沙拉", null, "", "", "金枪鱼 土豆 鲔 萝卜 鸡蛋 黄瓜 洋葱", "", "土豆去皮切块，胡萝卜切丁。|土豆、胡萝卜与鸡蛋放入足量的沸水中煮15分钟至软。|捞出沥干，冷却。黄瓜切丁状，洋葱切末。熟鸡蛋剥壳，切块。|材料放入碗中，加油渍金枪鱼及调料。冷藏2至3小时。", "", "Carol 自在生活", "咸鲜", 0, ["土豆1个", "胡萝卜1/8个", "鸡蛋2个", "黄瓜1/2条", "洋葱1/8个", "油渍金枪鱼罐头1/2罐", "【调味料】", "盐1/4茶匙", "粗黑胡椒1/8茶匙", "蛋黄酱2大匙"], ""],
+["洋葱金枪鱼黄瓜沙拉", null, "", "", "金枪鱼 黄瓜 洋葱 鲔 芝麻", "", "洋葱去皮再对切，切薄薄的丝状。黄瓜切粗丝，蒜切末，金枪鱼罐头将汤汁沥干捣碎。|黄瓜加入1/8茶匙盐拌匀，静置30分中去除多余的水分。|洋葱丝倒入冷开水泡放入冰箱静置30至40分钟。|冷开水可以多换2次，泡时间可以延长。|完成的黄瓜及洋葱捞出沥干放入盆中。依次加入蒜末及调料拌匀。|金枪鱼及熟白芝麻加入拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["洋葱1颗", "黄瓜2条", "蒜1瓣", "金枪鱼罐头1罐", "熟白芝麻1/2大匙", "腌黄瓜的盐1/8茶匙", "【调味料】", "酱油1茶匙", "味霖1茶匙", "香油1茶匙"], ""],
+["虾米焖芋头", null, "", "焖", "虾米 芋头", "", "芋头切条。葱切葱花，蒜剁碎。锅里放入猪油，油热下蒜碎炒香。|加芋头中小火翻炒1至2分钟。加虾米及盐炒匀。加水及其他余下调料拌匀。|加盖，中小火焖煮10至15分钟至水收干。出锅前撒上葱番炒均匀。", "", "Carol 自在生活", "咸鲜", 0, ["虾米1小把", "芋头300克", "葱2枝", "蒜3-4瓣", "猪油1大匙", "水100克", "【调味料】", "盐1/2茶匙", "白胡椒粉1/8茶匙", "酱油1茶匙", "糖1/4茶匙"], "焖"],
+["金枪鱼拌苦瓜", null, "", "拌", "金枪鱼 鲔 苦瓜", "", "山苦瓜洗净去仔切约0.5厘米片状。|油渍金枪鱼罐头沥去汤汁取100克，捣散。锅中加水，水中放1茶匙盐，煮开。|水煮开后放入苦瓜片焯水2分钟捞出，加冰块水中迅速冰镇晾凉。|完全凉透的苦瓜捞出沥干。依次将调料，金枪鱼及蛋黄酱放入拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["山苦瓜1/2条", "油渍金枪鱼罐头100克", "蛋黄酱2大匙", "【调味料】", "盐1/3茶匙", "黑胡椒粉1/8茶匙"], "拌"],
+["味噌蚝菇猪肉片", null, "", "", "猪肉 肉片 洋葱 青椒", "", "猪肉片切段，用腌料拌匀。腌约15分钟。汁料材料拌匀。|中火热锅，爆香蒜蓉和洋葱。下猪肉片，平铺一层，尽量不彼此重叠。|煎至两面转色。猪肉片拨至锅边。中央再加少许油，加青椒和鲍鱼菇。|加盖煮1至2分钟。应该不会煮焦的。|但仍需要留意火路。打开盖，加汁料。煮开。", "", "简易食谱", "咸鲜", 0, ["薄猪肉片200克", "蒜蓉1茶匙", "洋葱1/2个", "青椒1/2个", "鲍鱼菇145克", "【腌料】", "生抽1.5茶匙", "姜汁1茶匙", "香油1茶匙", "【汁料】", "白味噌2汤匙", "水2.5汤匙", "味醂1汤匙", "糖1茶匙", "生抽1茶匙"], ""],
+["椰奶芋头排骨煲", null, "", "煲", "排骨 芋头", "", "排骨加入腌肉调料拌匀腌1小时。葱切段。|芋头去皮前先大火蒸6至7分钟，削皮切块。|锅中倒入约50毫升的炸油，油热下芋头块煎至金黄盛出。|原锅中剩下约2大匙的油。下葱段及姜片炒香。加腌好的排骨炒至变色。|加椰奶及调料煮开。加盖小火约炖25分钟。|芋头块放入再小火炖25分钟至芋头软烂。", "", "Carol 自在生活", "咸鲜", 0, ["猪小排600克", "芋头400克", "葱2-3支", "姜2-3片", "椰奶400毫升", "酱油1大匙", "米酒1大匙", "【调味料】", "酱油1/2大匙", "米酒1大匙", "糖1/2茶匙", "盐1/2茶匙"], "煲"],
+["八宝菠菜", null, "", "", "菠菜 玉米 芝麻 红枣", "", "杏仁、核桃、胡桃放入150℃的烤箱烤7至8分钟取出。|较大的坚果放凉后切碎，红枣去籽切片。|菠菜洗净切段，加煮开的水中焯水2至3分钟捞出。|摊开冷却，水分挤开。加调料搅匀。熟芝麻、甜玉米粒、坚果及果干放入拌匀。", "", "Carol 自在生活", "咸鲜", 1, ["菠菜500克", "甜玉米粒2大匙", "熟芝麻1茶匙", "杏仁", "核桃", "胡桃", "葡萄干", "红枣", "枸杞", "【调味料】", "盐1/4茶匙", "酱油1茶匙", "糖1/4茶匙", "白胡椒粉1/8茶匙", "香油1大匙"], ""],
+["罗马花菜炒培根", null, "", "炒", "花菜 培根", "", "培根切段，蒜切片。|罗马花菜放入加一点盐的水中泡10分钟，洗净切小朵。|入沸水焯3分钟捞出。锅中倒0.5大匙油，油热下蒜片爆香。|培根下锅，中小火炒3至4分钟。下罗马花菜炒匀。加调料再炒2分钟。", "", "Carol 自在生活", "咸鲜", 0, ["罗马花菜1/2颗", "培根60克", "蒜3-4瓣", "【调味料】", "盐1/4茶匙", "白胡椒粉"], "炒"],
+["奶油洋葱猪肉卷", null, "", "", "猪肉 奶油 洋葱", "", "里脊切薄片，轻拍松，撒盐和胡椒，洋葱切丝。|取部分洋葱丝卷入肉片，把收口朝下摆进热锅。|中火煎到定形，翻面煎熟后盛起。|余下洋葱炒软，倒入奶油洋葱浓汤，按浓度加水，煮开收浓，配肉卷吃。", "家常改编版 · 原文未附完整步骤", "简易食谱", "咸鲜", 0, ["猪里脊", "洋葱", "奶油洋葱浓汤", "盐", "黑胡椒", "油"], ""],
+["胡萝卜蟹肉棒沙拉", null, "", "", "蟹肉 胡萝卜", "", "胡萝卜去皮刨成丝。芥末沙拉酱材料放入碗中搅匀。|锅中倒2大匙橄榄油，油热下胡萝卜炒匀。|加盐拌匀，中小火继续炒7至8分钟至胡萝卜软盛出。|蟹肉棒退冰解冻，用叉子剥散成条。|蟹肉棒加入炒软的胡萝卜中，加事先调好的沙拉酱拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["胡萝卜1/2条", "蟹肉棒6个", "橄榄油2大匙", "盐1/4茶匙", "芥末沙拉酱", "橄榄油20克", "黄芥末酱15克", "蛋黄酱15克", "黑胡椒1/8茶匙"], ""],
+["韩式蛤蜊豆腐煲", null, "", "煲", "蛤蜊 豆腐 猪肉 肉片 泡菜 鸡蛋", "", "蛤蜊放入加少许盐的水中，静置1至2小时吐砂。|火锅猪肉片切小块。嫩豆腐切块。葱切段，蒜切末。|锅中倒1大匙香油，油热下蒜末及猪肉片炒至变色。|加豆腐及水。调料及韩国泡菜下锅。中大火煮开。蛤蜊及葱下锅。|大火煮至蛤蜊打开。盛入小砂锅中，鸡蛋下锅。煮开。", "", "Carol 自在生活", "咸鲜", 0, ["蛤蜊300克", "火锅猪肉片180克", "嫩豆腐300克", "葱3-4支", "蒜2-3瓣", "韩国泡菜100克", "水600毫升", "鸡蛋2个", "【调味料】", "米酒1大匙", "韩国辣椒酱1大匙", "韩国辣椒粉1大匙"], "煲"],
+["虾胶蒸酿豆腐", null, "", "蒸", "虾 豆腐 玉米", "", "鲜虾去壳去肠脏，洗净，用厨房纸抹干水分。把逐只虾仁拍扁，背剁烂。|加腌料，顺一个方向打圈搞匀，直至有弹性。|用手湿少许水分，虾肉末用力挞十来二十次。|豆腐冲水，抹干水分。上面轻轻涂点玉米淀粉。|用大汤匙弄湿后，虾胶平均放在豆腐上面。|下锅，大火蒸约6至8分钟，至虾胶熟透为止。淋上调料，洒下葱花。", "", "简易食谱", "咸鲜", 0, ["鲜虾仁200克", "豆腐3片", "葱花", "【腌料】", "盐1/8茶匙", "玉米淀粉1茶匙", "蛋白2茶匙", "胡椒粉", "【调味料】", "生抽", "熟油2汤匙"], "蒸"],
+["大蒜奶油烤三文鱼头", null, "", "烤", "奶油 三文鱼 大蒜", "", "三文鱼头去鳃切块，用米酒及盐腌1至2小时。锡箔纸上放一些均布小块的奶油。|三文鱼头铺上，蒜片与奶油交错放置在三文鱼头上，撒上黑胡椒。|锡箔纸封紧，放置到预热至250℃的烤箱中烤40分钟。|小心撕开锡箔纸，吃时可以撒上干欧芹，挤上些许柠檬汁。", "", "Carol 自在生活", "咸鲜", 0, ["三文鱼头半个", "奶油", "盐", "黑胡椒", "米酒", "干燥欧芹"], "烤"],
+["蟹味棒生菜沙拉", null, "", "", "蟹 生菜 包菜 黄瓜", "", "包菜洗净，用蔬菜脱水篮沥干再切细丝。|蟹味棒撕成条。蟹味棒加入包菜中。加黑胡椒粉、酸黄瓜碎、蛋黄酱拌匀。|完成的蟹味棒生菜沙拉铺满土司夹起就是一份清爽的三明治。", "", "Carol 自在生活", "咸鲜", 0, ["包菜150克", "蟹味棒50克", "黑胡椒粉", "酸黄瓜2大匙", "蛋黄酱3-4大匙"], ""],
+["百里香大蒜烤全鸡", null, "", "烤", "大蒜 鸡 萝卜 洋葱 甜椒", "", "全鸡洗净，完全回复室温。|大蒜去皮，其中一半的分量切末，柠檬切对半。调味腌料拌匀。|依次将柠檬，整颗大蒜及百里香放入鸡腹中。拌匀的调味腌料抹匀在全鸡表面。|完成的全鸡放在蔬菜上。奶油捏小块平均铺放在鸡肉上。|鸡翅尖部分用锡箔纸略包起避免烤焦。放入预热到200℃的烤箱烤90分钟。|中间将全鸡取出，烤盘中的油脂用汤匙淋上鸡身再继续烘烤。", "", "Carol 自在生活", "咸鲜", 0, ["洋芋", "胡萝卜", "洋葱", "甜椒", "盐及粗粒黑胡椒粉", "全鸡", "全鸡1只", "柠檬1颗", "大蒜12-15瓣", "百里香1小把", "奶油10克", "调味腌料", "橄榄油2大匙", "盐1/4茶匙", "粗粒黑胡椒粉1/4茶匙"], "烤"],
+["大头菜牛奶鸡肉煮", null, "", "煮", "大头菜 鸡肉 牛奶 鸡腿 萝卜 西兰花 面粉", "", "去骨鸡腿肉切较小块。加腌鸡肉材料拌匀腌15分钟。大头菜及胡萝卜去皮切小块，青花菜切小块。|锅中倒入1/2大匙油，油热下鸡腿肉。中小火煎4至5分钟至金黄先盛出。|大头菜及胡萝卜倒入翻炒4至5分钟。下大头菜及胡萝卜煮开的500克水中煮开。加盖小火焖15分钟至软。|开中火将原锅里余下油加温，加中筋面粉炒散。牛奶分4至5次慢慢加入，边加边调成浓郁白酱汤。|煮软的大头菜，胡萝卜，余下汤汁及调料倒入拌匀。煮开之后转成中小火再煮3至4分钟。|鸡腿肉加入加盖小火焖5至6分钟。青花菜加入煮开。搭配面包同食。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿肉2只", "大头菜300克", "胡萝卜1条", "青花菜100克", "牛奶600克", "中筋面粉2大匙", "盐1/4茶匙", "【调味料】", "盐1茶匙", "黑胡椒粉1/4茶匙"], "煮"],
+["韩式泡菜炒猪肉", null, "", "炒", "猪肉 泡菜 洋葱 韭菜 五花肉 肉片", "", "洋葱切丝，蒜切片，韭菜切段。|猪五花肉片加上腌猪五花肉片调料拌匀腌15分钟。|锅中倒1大匙油，下洋葱丝及蒜片翻炒2分钟。加猪五花肉片中火炒至熟。|加韩国泡菜大火翻炒1分钟。加韭菜段快速炒匀。", "", "Carol 自在生活", "香辣", 0, ["洋葱1/4个", "蒜2-3瓣", "韭菜1小把", "猪五花肉片200克", "韩国泡菜200克", "米酒2茶匙", "酱油2茶匙", "淀粉1茶匙"], "炒"],
+["韩式泡菜牛肉锅", null, "", "", "泡菜 牛肉 肉片 白菜 西葫芦 豆腐 金针菇", "", "葱切斜段、辣椒切斜段、西葫芦去蒂头切片。|蒜磨泥、豆腐切块、金针菇切去尾端撕开。|韩国小砂锅倒入1/2大匙油，葱段下锅，小火炒香。|加韩国泡菜炒匀。加蒜泥、水及调料拌匀煮开。|加火锅牛肉片、豆腐、西葫芦片及金针菇，煮开。出锅前再洒些葱及辣椒。", "", "Carol 自在生活", "香辣", 0, ["火锅牛肉片100克", "韩国泡菜60克", "葱1支", "辣椒1支", "西葫芦1/2条", "蒜2瓣", "豆腐150克", "金针菇20克", "水500克", "【调味料】", "盐1/4茶匙", "酱油2茶匙", "韩国辣椒酱2茶匙", "韩国辣椒粉2茶匙", "糖1/2茶匙"], ""],
+["咖喱番茄鱼", null, "", "", "番茄 鱼 洋葱 茄子", "", "鱼柳洗净，用厨房纸抹干水分。切3至4厘米粗块，用盐和胡椒粉拌匀。|热锅，下洋葱，中火爆香。洋葱拨至锅边。在锅中央再加少许油，下蒜蓉，姜蓉，黄姜粉，孜然粉。|香菜粉，红辣椒粉和印度混合香料，炒匀及爆香。|加罐头番茄连汁，和水，加盖煮至番薯开始变软。|加茄子，续煮8分钟。加鱼柳，续煮至鱼柳熟透，转白色。|加车厘番茄。洒下糖，加盐调味，用香菜装饰。", "", "简易食谱", "咸鲜", 0, ["洋葱1个", "蒜2粒", "姜蓉1茶匙", "黄姜粉1/2茶匙", "孜然粉1/2茶匙", "香菜粉1/2茶匙", "红辣椒粉1/2茶匙", "番茄1罐400克", "水200毫升", "红番薯150克", "茄子1条70克", "白鱼柳200克", "车厘番茄10粒", "糖1茶匙", "盐", "香菜"], ""],
+["串烧虾仁苹果醋汁", null, "", "烧", "虾仁 苹果", "", "虾仁去虾线擦干，加盐和胡椒冷藏腌入味，苹果切片拌少量苹果醋。|苹果醋和蜂蜜各3汤匙，加蒜蓉、少量鱼露和水，煮成微稠的汁。|虾仁串好，用平底锅煎到两面变色、中心熟透。|配苹果片装盘，在虾串上刷一层苹果醋汁。", "家常改编版 · 原文未附完整步骤", "简易食谱", "咸鲜", 0, ["虾仁", "苹果", "苹果醋", "蜂蜜", "蒜", "鱼露", "盐", "黑胡椒"], "烧"],
+["肉末烧芋头", null, "", "烧", "肉末 芋头", "", "芋头去皮切块。蒜切末，姜切末，红辣椒切段。|锅中倒1大匙油，油热下猪肉末炒熟。|蒜末，加入姜末及红辣椒，中火翻炒3至4分钟。|加芋头块翻炒3至4分钟。冷水及调料加入煮开。|加盖转小火焖15至18分钟至芋头软，汤汁收干。", "", "Carol 自在生活", "咸鲜", 0, ["芋头400克", "猪肉末100克", "蒜3-4瓣", "姜2片", "红辣椒1支", "冷水200克", "【调味料】", "米酒1大匙", "酱油1.5大匙", "白胡椒粉1/8茶匙", "糖2茶匙"], "烧"],
+["芦笋炒鲜干贝", null, "", "炒", "干贝 芦笋", "", "芦笋洗净，尾部约1/4部分的硬皮用括刀或小刀刨下来。|切斜段。煮开一锅水，水中添加1/2茶匙盐。水开后放入芦笋焯水约40秒捞出。马上冲冷水散热。|鲜干贝冲洗净沥干，加米酒、盐、黑胡椒粉拌匀腌15至20分钟。|蒜切片。锅中倒约1.5大匙油，油热下蒜片炒香。|加鲜干贝，中火翻炒1至2分钟至熟。加芦笋及盐、糖、白胡椒粉、绍兴酒、淀粉水。|中大火翻炒1分钟。加淀粉水勾薄芡。", "", "Carol 自在生活", "咸鲜", 0, ["芦笋150克", "鲜干贝200克", "蒜3-4瓣", "【调味料】", "米酒1/2大匙", "盐1/2茶匙", "黑胡椒粉1/8茶匙", "盐1/4茶匙", "糖1/8茶匙", "白胡椒粉", "绍兴酒1/2茶匙", "淀粉水"], "炒"],
+["咖喱粉丝虾碌煲", null, "", "煲", "粉丝 虾 白菜 洋葱", "", "粉丝用热水泡软切段，洗净。绍菜洗净，沥干，切段。|剪去虾的头部尖刺，尾部略为修剪，在背部挑去肠脏。用水冲洗净。用少许盐拌匀，放置片刻，用水洗净。沥干。|热锅，下姜片，蒜蓉，干葱和咖喱粉炒香，放下洋葱丝，用中小火把洋葱炒至透明。|闻到很香的咖喱味和洋葱味，就加绍菜，炒匀。|加上汤，煮开后，加粉丝，转入瓦煲中，中火续煮10至15分钟。|虾碌铺在上面，加盖煮至虾熟透，转红色为止。酌量加少许盐。自己试味，撒上葱丝和红椒丝，上桌。", "", "简易食谱", "咸鲜", 0, ["中虾5只", "绍菜450克", "洋葱1/2个", "粉丝90克", "咖喱粉2茶匙", "上汤2杯", "蒜蓉1茶匙", "干葱1粒", "姜4片", "红辣椒1只", "葱丝"], "煲"],
+["酪梨金枪鱼沙拉", null, "", "", "金枪鱼 鲔 洋葱", "", "洋葱切末。延着酪梨外圈切一圈。|手各抓着上下酪梨往不同方向旋转即可将酪梨分开。|籽及皮去除，切丁状。油渍金枪鱼罐头鱼肉捣碎。|洋葱末及调料加入酪梨中拌匀。油渍金枪鱼加入拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["酪梨1颗", "洋葱1/8颗", "油渍金枪鱼罐头1/2罐", "【调味料】", "盐1/4茶匙", "黑胡椒1/8茶匙"], ""],
+["咖喱番茄鸡", null, "", "", "番茄 洋葱 鸡腿", "", "鸡肉和腌料拌匀。腌约20分钟。热锅，中火爆香洋葱。|转中小火，续煮约10分钟，时不时炒匀，直至微黄和变软。|加肉桂，姜蓉和蒜蓉爆香炒匀，煮约1分钟。加剩余香料，炒匀并煮至闻到香气，约半分钟。|加鸡肉，转大中火，煮至两面转色。拌入番茄炒匀。|加盖，转中小火焖煮，约10分钟。见番茄煮至烂开，打开盖续煮数分钟，汁转浓稠。|拌入咖喱叶，加盖续煮3分钟。丢掉肉桂枝。加柠檬汁，盐调味。", "", "简易食谱", "咸鲜", 0, ["洋葱1个", "肉桂枝1条", "姜蓉2茶匙", "蒜蓉1茶匙", "香菜粉1茶匙", "干辣椒碎1茶匙", "孜然粉1/2茶匙", "黄姜粉1/2茶匙", "无皮鸡腿肉450克", "番茄380克", "咖喱叶40片", "柠檬汁2汤匙", "【腌料】", "生抽1汤匙", "糖2茶匙", "盐1/4茶匙", "姜汁2茶匙", "胡椒粉"], ""],
+["咖喱番茄虾", null, "", "", "番茄 虾", "", "虾挑肠留头尾，剪去头顶尖刺。洗净抹干水分。用盐和胡椒粉调味。|中大火热锅，虾煎至两面转色，中间仍未熟透。|同一只锅中，加少许油，中火爆香干葱蓉，蒜蓉，红辣椒，红咖喱酱。|下番茄，炒匀。加鸡汤和鱼露，煮至番茄开始变软。|虾回锅，煮至刚熟。拌入椰汁，洒下葱花装饰。", "", "简易食谱", "咸鲜", 0, ["中虾7只228克", "盐", "黑胡椒粉", "干葱蓉2茶匙", "蒜2粒", "长红辣椒1只", "红咖喱酱2茶匙", "番茄2个230克", "鸡汤1/2杯", "鱼露2茶匙", "椰汁2汤匙", "葱花"], ""],
+["芋头焖排骨", null, "", "焖", "排骨 芋头 玉米", "", "排骨切块。跟冷水一起下锅。开火，不用煮开。见有血水和泡沫浮起。|随即捞出排骨，冲水洗净。排骨用腌料拌匀，腌约20分钟。用一个厚底锅，以中火热油。下排骨，煎至两面微黄。|中央再加少许油，爆香蒜片和磨豉酱。加水和腌料，盖锅煮开。转小火焖至排骨变软。|中途拌匀，以免黏锅底。芋头切4厘米/1.5吋大块。用水泡10分钟，去表面淀粉质。捞出，抹干水分。|两面洒少许盐，扑上少许玉米淀粉。入油锅，中大火煎至两面金黄。|芋头加入排骨中，一起焖至芋头软烂，但不要烂开。期间时不时拌匀。加汁料。洒下葱段装饰。", "", "简易食谱", "咸鲜", 0, ["一字排骨300克", "蒜1粒", "磨豉酱1茶匙", "水1量杯", "芋头350克", "盐", "玉米淀粉", "葱段", "【腌料】", "酸梅2粒", "生抽2茶匙", "老抽1/2茶匙", "糖1/2茶匙", "玉米淀粉1/2茶匙", "绍兴酒1茶匙", "白胡椒粉", "【汁料】", "生抽1茶匙", "糖1/2茶匙", "蚝油1茶匙", "玉米淀粉1茶匙", "水2汤匙", "香油"], "焖"],
+["沙爹牛肉粉丝煲", null, "", "煲", "粉丝 牛肉 肉片 洋葱 花生 青椒 玉米", "", "牛肉用厨房纸吸干水分。可切开两段。用腌料拌匀。|中大火热锅，下牛肉，炒至7成熟。|原锅中，加少许油，爆香蒜片，姜片和白色葱段。|下洋葱炒至闻到香味。拨至锅边，中央下沙爹酱和花生酱，爆香。|炒匀。加鸡汤，煮开后，加青椒和粉丝。|下糖和盐调味。牛肉回锅。加余下的绿色葱段和红辣椒装饰。", "", "简易食谱", "咸鲜", 0, ["火锅牛肉片240克", "蒜2粒", "姜4至5片", "葱2条", "洋葱1小个", "沙爹酱2汤匙", "花生酱3茶匙", "鸡汤1又1/2杯", "青椒1/2个", "粉丝100克", "糖1茶匙", "盐1/2茶匙", "红辣椒1只", "【腌料】", "生抽1汤匙", "玉米淀粉1茶匙", "糖1茶匙", "绍兴酒1汤匙", "香油2茶匙", "胡椒粉少些"], "煲"],
+["鲜蔬烤鲈鱼", null, "", "烤", "鲈鱼 番茄 甜椒", "", "腌鱼调料均匀抹在鱼身上腌20分钟。|杏苞菇切片、小番茄对切、红甜椒切丝、蒜切片。|准备一张铝箔纸，涂抹一层薄薄的橄榄油。|依次将一半的杏苞菇、小番茄、红甜椒、蒜铺在铝箔纸上。放上腌好的鲈鱼。|一半的蔬菜铺在鱼身上，均匀撒上盐、黑胡椒粉及新鲜百里香、欧芹。|淋上橄榄油。铝箔纸紧密包覆起来。放入预热到200℃的烤箱烤40分钟。", "", "Carol 自在生活", "咸鲜", 0, ["鲈鱼排300克", "杏苞菇2朵", "小番茄5-6颗", "红甜椒各1/2颗", "蒜8-10瓣", "新鲜百里香2-3支", "欧芹", "【腌鱼调味料】", "盐1/8茶匙", "黑胡椒粉1/8茶匙", "【调味料】", "盐1/8茶匙", "黑胡椒粉1/8茶匙", "橄榄油1大匙"], "烤"],
+["咖喱萝卜鱼蛋", null, "", "", "萝卜 鱼", "", "预备一深锅，中大火爆香姜片，葱蓉和蒜蓉。|加萝卜和咖喱酱，炒至闻到咖喱香味。|加鸡汤和水。煮开后，加盖，煮约15分钟。|加蚝油，生抽，老抽，椰汁和黄糖调味。加鱼蛋，煮约10分钟。", "", "简易食谱", "咸鲜", 0, ["姜片3片", "干葱蓉2茶匙", "蒜蓉1茶匙", "白萝卜520克", "咖喱酱2汤匙", "鸡汤1.5量杯", "水1/2量杯", "蚝油2茶匙", "生抽1茶匙", "老抽1/2茶匙", "椰汁3汤匙", "黄糖1茶匙", "炸鱼蛋200克", "白鱼蛋200克"], ""],
+["椰奶芋头烧鸡", null, "", "烧", "芋头 鸡腿 鸡肉", "", "去骨鸡腿肉切小块。芋头切小块，葱切段。|鸡腿肉加入腌鸡肉调料拌匀。腌15至20分钟入味。|锅中倒1茶匙油，油热下鸡肉。|中火煎4至5分钟将鸡油炸出。加姜片及葱翻炒1至2分钟。|加芋头翻炒1至2分钟。加调料拌匀。|加椰浆煮开，加盖小火焖20分钟至芋头软烂。", "", "Carol 自在生活", "咸鲜", 0, ["去骨鸡腿肉350克", "芋头300克", "椰浆300克", "姜3-4片", "葱1支", "米酒1大匙", "盐1/4茶匙", "【调味料】", "盐1/3茶匙", "白胡椒[粉"], "烧"],
+["青花笋炒肉片", null, "", "炒", "笋 肉片", "", "猪里脊肉片用腌肉调料腌30分钟入味。葱切段，红辣椒切斜片，蒜切片。|青花笋洗净，用小刀去除茎部粗纤维，切约4至5厘米大段。|烧开水，水烧开将青花笋放入焯水15秒捞出冲冷水。|锅中倒2大匙油，腌好的猪肉片放入炒至变色就盛出。|下原锅将葱及蒜炒香。下青花笋翻炒1至2分钟。|炒至半熟的猪肉片放入拌匀。加调料再续炒2至3分钟。", "", "Carol 自在生活", "咸鲜", 0, ["猪里脊肉片150克", "青花笋250克", "蒜2瓣", "葱1支", "【腌肉调味料】", "盐1/4茶匙", "淀粉1茶匙", "蛋白1大匙", "【调味料】", "米酒1大匙", "豆瓣酱1大匙", "酱油1大匙", "糖1茶匙"], "炒"],
+["盐柠檬奶油烤鱼", null, "", "烤", "奶油 鱼 鲷 洋葱 甜椒", "", "盐柠檬剁成泥状。洋葱及红黄甜椒切细条。铝箔纸折成一个盒子状。|底部铺放洋葱及红黄甜椒条。鱼片铺放在上方。|均匀铺放盐柠檬泥，黑胡椒及无盐奶油。|袋口捏紧，送入预热至200℃的烤箱烤16分钟。撒上少许干欧芹。", "", "Carol 自在生活", "咸鲜", 0, ["鲷鱼片250克", "洋葱1/4颗", "红黄甜椒各1/4颗", "盐柠檬2-3片", "无盐奶油15克", "【调味料】", "黑胡椒1/8茶匙", "干燥欧芹"], "烤"],
+["葱油豆豉蒸金钱鱼", null, "", "蒸", "金钱鱼", "", "葱切细丝，朝天椒切段，嫩姜切丝。鱼先去鳞去鳃去内脏，鱼身上划三刀。|腌鱼调料抹在鱼身及鱼肚中腌15分钟。|腌好的鱼上方均匀铺放姜丝，辣椒及豆豉。淋上酱油及糖。|放入蒸锅中大火蒸12至15分钟至鱼熟。|锅中倒液体植物油1大匙，油热下清葱丝。|中大火快炒30秒关火。葱油淋在蒸好的鱼上。", "", "Carol 自在生活", "咸鲜", 0, ["金钱鱼1条", "葱1支", "朝天椒1支", "嫩姜4-5片", "豆豉1大匙", "【腌鱼调味料】", "盐1/2茶匙", "米酒1大匙", "【调味料】", "酱油1茶匙", "糖1/4茶匙"], "蒸"],
+["盐煎松阪猪佐芝麻酱", null, "", "煎", "芝麻 西葫芦", "", "米酒、盐、白胡椒粉加入猪颈肉中。揉均匀腌20分钟。蘑菇切小块，西葫芦切块。|平底锅倒3至4大匙油，中火加热。|油热下腌好的猪颈肉。中火煎至两面金黄盛出。|切片盛盘。蘑菇及西葫芦下锅翻炒2至3分钟。|加盐、黑胡椒粉、白芝麻酱、冷开水、盐拌匀，炒1分钟。|煎好的猪颈肉搭配芝麻酱一块享用。", "", "Carol 自在生活", "咸鲜", 0, ["猪颈肉200克", "蘑菇50克", "西葫芦50克", "【调味料】", "米酒1大匙", "盐1/2茶匙", "白胡椒粉1/8茶匙", "盐1/4茶匙", "黑胡椒粉1/8茶匙", "白芝麻酱2大匙", "冷开水1大匙", "盐1/8茶匙"], "煎"],
+["韩式萝卜焖牛肋骨", null, "", "焖", "牛肋骨 萝卜", "", "梨子去皮去芯，切块。加食物搞拌器打烂。牛肋骨两面洒少许盐和胡椒粉调味。|预备一个厚底深锅，中大火热油，牛肋骨两面煎至微黄色。|拨至锅边，中央再加少许油，爆香姜片和蒜片。|加水，梨子，加盖。大火煮开后，转中小火，焖煮牛肋骨至软烂。|用筷子可轻易插穿过牛肉。白萝卜去皮，滚刀切粗块。|加进锅中，续煮至萝卜软烂。加调料。洒下红辣椒和香菜。", "", "简易食谱", "咸鲜", 0, ["牛肋骨700克", "盐", "胡椒粉", "姜片4片", "蒜1粒", "水3.5量杯", "梨子1个", "白萝卜800克", "红辣椒1只", "香菜1棵", "【调味料】", "生抽1汤匙", "盐"], "焖"],
+["韩式辣椒鸡丁", null, "", "", "鸡丁 鸡腿 鸡胸 洋葱 黄瓜 芝麻 玉米", "", "鸡肉洗净，沥干。用腌料拌匀，腌约30分钟。|热锅，下洋葱，中大火炒至透明。洋葱拨至锅边。锅中央加油，爆香蒜蓉。|下鸡肉，炒至转色。加椰菜，炒至变软。下韩国辣椒酱，番茄汁和糖，炒匀。|加黄瓜，煮至稍软。有需要的话，加少许盐调味。洒下少许芝麻装饰。", "", "简易食谱", "香辣", 0, ["鸡腿肉135克", "洋葱1个", "蒜蓉1/2茶匙", "椰菜100克", "韩国辣椒酱1汤匙", "番茄汁1/2汤匙", "糖1/2汤匙", "黄瓜1条", "芝麻", "【腌料】", "生抽1/2茶匙", "玉米淀粉1茶匙", "糖1/2茶匙", "盐1/8茶匙", "胡椒粉"], ""],
+["土豆火腿沙拉", null, "", "", "土豆 火腿 黄瓜 萝卜 鸡蛋", "", "黄瓜洗净切薄片。加盐、糖、白醋中的盐拌匀静置30分钟，腌出的水分倒掉挤干。|加盐、糖、白醋中的糖及白醋拌匀腌2小时，沥干汤汁冷藏。|土豆及胡萝卜去皮切约1厘米小丁状。加足量的水，煮15分钟至软捞出沥干。|鸡蛋加入足量的水，煮10分钟至熟，剥壳切碎。|火腿片切1厘米小方块。备好的材料放入碗中，冷藏2至3小时。|吃之前加入黄瓜及盐、黑胡椒、蛋黄酱拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["黄瓜1根", "土豆1个", "胡萝卜1/2根", "鸡蛋2个", "火腿2片", "【调味料】", "盐1/4茶匙", "糖1茶匙", "白醋1茶匙", "黑胡椒1/8茶匙", "蛋黄酱3大匙"], ""],
+["茭白炒花枝卷", null, "", "炒", "茭白 笋", "", "茭白切滚刀块。蒜切片。花枝卷切片。|锅中倒2大匙油，油热下蒜片爆香。加茭白翻炒1分钟。加水及盐拌匀。|加盖焖2至3分钟至皎白笋熟。加花枝卷翻炒1至2分钟。洒入白胡椒粉拌匀。", "", "Carol 自在生活", "咸鲜", 0, ["茭白200克", "蒜2-3瓣", "花枝卷150克", "水2大匙", "【调味料】", "盐1/3茶匙", "白胡椒粉1/8茶匙"], "炒"],
+["鲜蚵丝瓜", null, "", "", "丝瓜", "", "鲜蚵洗净，残余的外壳挑出，沥干。|丝瓜去皮再对切，切约1厘米厚度片状。蒜切片。|锅中倒1大匙油，油热下蒜片，翻炒1至2分钟。|丝瓜片倒入快速与油炒匀。调料加入拌匀。|概上盖子小火焖约7至8分钟至丝瓜软。蚵仔加入煮开。", "", "Carol 自在生活", "咸鲜", 0, ["鲜蚵150克", "丝瓜一条600克", "蒜2瓣", "【调味料】", "米酒1大匙", "盐1/3茶匙", "白胡椒粉"], ""],
+["虾仁芋头饭", null, "", "", "虾仁 芋头 青豆", "", "芋头去皮切小丁块，约1.5厘米大小。不要太大，否则难煮软。拌少许油和盐。放入微波炉，加盖，大火煮5分钟。|虾肉挑肠洗净。用厨房纸抹干。用少许盐和胡椒粉拌匀。青豆用热水泡10分钟。沥干。|菜脯泡室温水，约10分钟。切丁。在一深锅中，加米和水。|中大火煮开，随即加入芋头。转小火，煮10分钟。与此同时，虾仁放入热锅略炒1分钟，洒下绍兴酒。|在同一只锅中，加少许油，爆香干葱蓉，加西芹，菜脯，青豆爆香。|加鸡汤，加虾仁。转入煮饭的锅中。加盖，煮多5分钟。离火，焗约5分钟。淋上汁料。", "", "简易食谱", "咸鲜", 0, ["芋头200克", "虾肉120克", "绍兴酒", "干葱蓉2茶匙", "西芹1条70克", "菜脯20克", "青豆50克", "鸡汤1汤匙", "白米1/2量杯", "清水3/4量杯", "【汁料】", "水2茶匙", "生抽2茶匙", "黄糖1茶匙", "蚝油1茶匙"], ""],
+["蕉叶糯米红豆粽", null, "", "", "红豆 糯米 米饭", "", "圆糯米洗净沥干，加水泡3小时。连水倒入电饭锅中，标准煮饭煮熟。|香蕉叶剪成约15*20厘米的大小。放入沸水中煮15至20秒捞出。|在香蕉叶上铺上糯米饭。糯米饭中间铺上奶油红豆馅。|由长向卷起将糯米饭包裹起来。头尾折成三角型用牙签固定。大火蒸30分钟。", "", "Carol 自在生活", "清甜", 3, ["糯米饭", "圆糯米200克", "水180克", "细糖30克", "液体植物油1大匙", "奶油红豆馅", "小红豆150克", "水300克", "糖100克", "无盐奶油30克"], ""],
+["竹笋豆皮炊饭", null, "", "", "竹笋 豆皮 米饭", "", "竹笋先煮熟晾凉，切薄片。|炸豆皮用热水焯水1分钟洗去表面多余油脂，沥干水切小方块。|米洗净沥干。米放入电饭锅内胆，依次加入冷水调料。|用筷子搅拌拌匀。炸豆皮及笋片加入拌匀。|加电饭锅中选择煮饭模式。蒸煮完成不要开盖继续焖30分钟。|蒸好的竹笋炊饭取出，用饭匙将底部的饭翻上来与笋片拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["熟笋300克", "炸豆皮50克", "米330克", "水415毫升", "【调味料】", "酱油1大匙", "米酒1大匙", "味霖1大匙", "盐1茶匙"], ""],
+["文蛤蒸蛋", null, "", "蒸", "文蛤 鸡蛋", "", "文蛤洗净，泡在约0.5%浓度的盐水中吐砂5至6小时。|姜片放入清水450毫升中煮开。下文蛤煮至壳打开马上捞出。汤汁倒出450毫升晾凉。|鸡蛋加入调料用打蛋器打散拌匀。晾凉的汤汁加入蛋液中拌匀。|蛋液约2/3分量用滤网过筛到大碗中。表面加盖或包覆铝箔纸，加大滚的蒸锅中。|大火先蒸3分钟，转中小火蒸15分钟至蛋凝固。剩下1/3的蛋液用滤网过筛到碗中。煮开的文蛤平均铺放在蒸蛋表面。|表面加盖或包覆铝箔纸，度放入大滚的蒸锅中。大火先蒸3分钟，转中小火蒸10分钟至蛋凝固。", "", "Carol 自在生活", "清淡", 0, ["文蛤15-20个", "鸡蛋3颗", "姜2-3片", "清水450毫升", "【调味料】", "酱油1茶匙", "盐1/3茶匙", "味霖1茶匙"], "蒸"],
+["芋头米粉", null, "", "", "米粉 芋头 肉丝", "", "芋头去皮前先大火蒸6至7分钟，削皮。芋头切条状，红葱头切片，蒜切片，葱切末。|猪肉丝加入腌猪肉调料拌匀腌20分钟。|米粉泡冷水约5至6分钟变软捞出沥干，略剪成大段。|锅中倒入2至3大匙油，下红葱头及蒜炒香。|猪肉丝放入炒熟。芋头条下锅炒3至4分钟。加高汤及调料。煮开，加盖焖15分钟。|泡软的米粉加入再焖8至10分钟。撒上葱花，淋上少许香油。", "", "Carol 自在生活", "咸鲜", 3, ["芋头500克", "米粉400克", "猪肉丝150克", "红葱头3-4颗", "蒜3-4瓣", "葱1支", "高汤1500毫升", "酱油1/2大匙", "米酒1/2大匙", "【调味料】", "盐1大匙", "酱油2大匙", "米酒1大匙", "白胡椒粉1/4茶匙", "香油1大匙"], ""],
+["鸡丝蘑菇汁意大利粉", null, "", "", "意大利粉 鸡丝 蘑菇 洋葱 鸡腿 玉米", "", "鸡腿洗净，沥干，切小块，用腌料腌约20分钟。烧一锅沸水跟包装指示，意大利粉煮熟，约10分钟。|煮意大利粉的同时，热锅，中火把洋葱炒至透明，下迷迭香。|百里香和牛至叶等香料，炒至变软和闻到香味，加蘑菇，炒至变软，盛出。|下点油，放下腌好的鸡肉，煎炒至熟及表面金黄，洋葱和蘑菇倒回锅中，炒匀，加白酒煮片刻。|加玉米奶油鸡汤煮开后，加淡奶油。有需要时，加盐调味，并洒下黑胡椒粉。捞出煮熟的意大利粉，沥干。|摆放在一碟上，淋上煮好的蘑菇汁。", "", "简易食谱", "咸鲜", 3, ["意大利粉350克", "现磨菇185克", "洋葱1个", "无骨去皮鸡腿肉250克", "迷迭香1汤匙或干制1茶匙", "百里香1/2汤匙或干制1/2茶匙", "牛至叶1/2汤匙或干制1/2茶匙", "玉米奶油鸡汤1罐410克", "白酒3汤匙", "淡奶油4汤匙", "黑胡椒粉", "盐", "橄榄油", "【腌料】", "生抽2茶匙", "糖1茶匙", "酒1茶匙", "玉米淀粉1茶匙", "胡椒粉", "盐"], ""],
+["芋头炒米粉", null, "", "炒", "米粉 芋头 肉丝 香菇 虾米", "", "米粉泡水10分钟变软，捞出沥干。猪肉丝加入米酒、酱油拌匀腌20分钟。|芋头去皮切条。新鲜香菇切片。蒜切片，红葱头切片。|锅中倒约3大匙油，油热下蒜、红葱头及虾米炒香。|下加猪肉丝翻炒3至4分钟至熟。加香菇及芋头翻炒2至3分钟。|加米酒、酱油、盐、糖、白胡椒粉拌匀。|加水拌匀，加盖中小火焖12至15分钟至芋头软烂。加米粉，中大火翻炒4至5分钟。", "", "Carol 自在生活", "咸鲜", 3, ["米粉500克", "芋头300克", "猪肉丝150克", "新鲜香菇120克", "蒜3-4瓣", "红葱头3-4瓣", "虾米10克", "水300毫升", "【调味料】", "米酒1茶匙", "酱油1茶匙", "米酒1大匙", "酱油1大匙", "盐1茶匙", "糖1/4茶匙", "白胡椒粉1/4茶匙"], "炒"],
+["南瓜虾仁意大利饭", null, "", "", "虾仁 南瓜 洋葱 韭菜 米饭", "", "用一小锅把鸡汤煮热，小火保温。虾肉用少些盐和胡椒粉调味。|中火热锅，下黄油煮融，爆香洋葱。下南瓜炒匀，煮至洋葱透明，约4分钟。|加米，加白酒。不断炒匀，煮至酒发挥去。浇下几杓鸡汤盖过米。一边煮一边炒匀。|如是者，逐少加鸡汤，直至米煮至熟，但不要烂开，米仍保持有嚼劲。|直至煮好前5分钟，加虾仁，炒匀，煮至虾刚熟。|加少些黄油，和下芝士炒匀。洒下韭菜。", "", "简易食谱", "咸鲜", 3, ["鸡汤3量杯", "黄油15克", "洋葱1小个", "南瓜200克", "意大利米200克", "白酒1/2量杯", "中虾10只", "帕玛森芝士2汤匙", "嫩韭菜"], ""],
+["韩式南瓜糯米粥", null, "", "", "南瓜 糯米 芝麻", "", "南瓜去籽去皮，切小块。水、南瓜及洗净沥干的圆糯米下锅。|中火加热至沸腾，加盖转小火继续熬煮25至30分钟至糯米软烂。|全部放入料理机中搅打成细泥。|倒回锅中小火加热至沸腾，加冰糖及盐加热至融化。|盛入碗中，可以在表面洒些坚果如松子、南瓜籽、杏仁片装饰。", "", "Carol 自在生活", "咸鲜", 3, ["南瓜350克", "圆糯米60克", "水700毫升", "冰糖45克", "盐1小撮"], ""],
+["芋头葱煎饼", null, "", "煎", "芋头 面粉", "", "芋头削皮取300克切块蒸熟软。蒸熟软的芋头用叉子压成泥状。调料加入芋泥中拌匀。|葱洗净沥干切葱花。桌上洒一些中筋面粉，醒置完成的面团放上。面团平均切4个小面团，滚成圆形。|用手掌根部将小面团压扁，用擀面杖慢慢将面团擀成直径约20厘米薄片。|芋头内馅平均分成4份，面皮中央放上芋头内馅及葱花，一边折一边转，收口捏紧。|用手将包好的馅饼压扁。用擀面杖慢慢将面团擀成薄片。|平底锅加入2大匙油，油热下芋头饼。用中小火将饼煎到两面呈金黄。", "", "Carol 自在生活", "咸鲜", 3, ["大芋头300克", "葱3-4支", "【调味料】", "香油2大匙", "盐1/4茶匙", "白胡椒粉1/8茶匙", "中筋面粉250克", "橄榄油20克", "热水120克", "冷水40克", "盐1/8茶匙"], "煎"],
+["鸡肉蔬菜炊饭", null, "", "", "鸡肉 鸡胸 莲藕 萝卜 竹笋 米饭", "", "材料备好。鸡胸肉切约1厘米丁状，加上鸡胸肉腌料拌匀腌30分钟入味。|莲藕，牛蒡胡萝卜及熟竹笋切约1厘米丁状。米洗净沥干。清水倒入米中。|依次将莲藕，牛蒡，胡萝卜，熟竹笋丁及鸡胸肉下锅。|调料下锅。用筷子略搅拌，材料拌匀。|放入电锅中，外锅一杯水蒸煮至跳起来。继续焖30分钟。|蒸好的鸡肉饭取出，用饭匙将底部的饭翻上来与蔬菜拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["白米2杯", "鸡胸肉120克", "莲藕50克", "牛蒡50克", "胡萝卜50克", "熟竹笋50克", "清水360毫升", "鸡胸肉腌料", "酱油1/2大匙", "米酒1/2大匙", "淀粉1茶匙", "蛋白1/2大匙", "【调味料】", "酱油2.5大匙", "米酒1大匙", "盐1/3茶匙", "白胡椒粉1/8茶匙"], ""],
+["烤鸭卷饼", null, "", "烤", "鸭 面粉", "", "中筋面粉、盐、液体植物油放入盆中，加水。|混合成团。移至桌面，揉5至6分钟至光滑。覆盖干净布巾，休息1小时。|面团切两半，分别揉成长条。各别分切10个。小面团压扁，刷上液体植物油。|覆盖好量一个小面团9.2个一组的面团压扁，擀开成圆片状。|平底锅烧热，面皮放入干烙。中小火烙至面皮两面略金黄上色。食用前将面饼撕开，包上烤鸭及酱料。|饺子皮2片一组，其中一片刷上油脂。覆盖另一片饺子皮，擀薄成圆片状。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉300克", "盐2克", "液体植物油10克", "水160克"], "烤"],
+["萝卜炊饭", null, "", "", "萝卜 香菇 虾米", "", "米洗净沥干。白萝卜及胡萝卜刨成粗丝。干香菇泡清水变软，切细条，虾米泡清水5分钟沥干。|锅中倒1.5大匙油，油热下虾米及香菇炒1至2分钟。|胡萝卜丝下锅，中小火炒软。下白萝卜丝翻炒2至3分钟。水及调料下锅。|米加入拌匀煮开再关火。材料倒入电锅内锅中。|外锅1杯水蒸煮至跳起来。不要开盖继续焖30分钟。|蒸好的萝卜饭取出，用饭匙将底部的饭翻上来拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["干香菇2-3朵", "虾米1小把", "白萝卜300克", "胡萝卜50克", "水550毫升", "【调味料】", "酱油1.5大匙", "米酒1大匙", "盐1/2茶匙"], ""],
+["毛豆炊饭", null, "", "", "毛豆 米饭", "", "米洗净沥干。毛豆洗净，去除多余的皮膜。|米放入清水中，依次加入调料及毛豆。用筷子搅拌将材料拌匀。|放入电锅中，外锅1杯水蒸煮至跳起来。不要开盖继续焖30分钟。|蒸好的毛豆饭取出，用饭匙将底部的饭翻上来与毛豆拌匀。", "", "Carol 自在生活", "咸鲜", 3, ["毛豆200克", "白米3杯", "清水3.5杯", "【调味料】", "鲣鱼粉1茶匙", "酱油1茶匙", "米酒1大匙", "盐1/2茶匙"], ""],
+["红酒牛肉意大利粉", null, "", "", "意大利粉 牛肉 洋葱 绞肉 番茄 玉米", "", "免治牛肉用腌料腌约20分钟。|热锅，中火下洋葱和蒜蓉炒香，待洋葱变软，转大火，加免治牛肉炒匀，直至牛肉变深棕色。|加一罐意大利番茄，连汁在内。加番茄酱，红酒，牛肉上汤，酌量的糖。|煮开，转小火慢慢煮至牛肉软烂，汁收浓稠，约25分钟。|煮汁的同时，放意大利粉入沸水中，煲至变软。沥干，酌量加橄榄油喝海盐。|当汁煮好，意大利装盘，淋汁在上面，洒下切碎的罗勒和帕玛森芝士。", "", "简易食谱", "咸鲜", 3, ["意大利粉320克", "洋葱1个", "蒜1粒", "免治牛肉400克", "意大利番茄1罐400克", "番茄酱1/2杯", "红酒1/2杯", "牛肉上汤1/4杯", "罗勒1汤匙", "奥勒冈草新鲜2茶匙", "帕玛森芝士", "橄榄油2汤匙", "盐", "糖", "【腌料】", "生抽2汤匙", "玉米淀粉1/2汤匙", "糖2茶匙", "水2汤匙", "胡椒粉"], ""],
+["韩式奶酪泡菜饭", null, "", "", "泡菜 洋葱 鸡蛋 米饭", "", "甜葱白切段。韩国泡菜切碎。鸡蛋煎成荷包蛋。|锅中倒2大匙油，甜葱白下锅炒1至2分钟。加韩国泡菜炒匀。加调料拌匀。|加饭，中火炒匀。炒好的饭铺平。表面均匀撒上比萨奶酪丝。|加盖，中小火加热至比萨奶酪丝融化即可关火。|饭盛至盘子中，放上荷包蛋及海苔丝。", "", "Carol 自在生活", "香辣", 3, ["冷饭2碗", "甜葱白一段", "韩国泡菜150克", "比萨奶酪丝100克", "鸡蛋2个", "海苔丝", "【调味料】", "辣椒粉1茶匙", "酱油1大匙", "糖2茶匙"], ""],
+["奶酪红薯饼", null, "", "", "红薯 面粉", "", "红薯去皮蒸软，趁热压泥，拌入黄油和糖，晾凉。|面粉加少许盐，用热水烫面，稍凉后揉至光滑，密封醒40分钟。|分份擀成圆片，放红薯泥和奶酪丝，包紧后轻轻压扁。|平底锅放少量油，收口朝下，中小火煎3至4分钟，翻面续煎至金黄熟透。", "", "Carol 自在生活", "咸鲜", 3, ["红薯", "糖", "黄油", "奶酪丝", "高筋面粉", "盐", "油"], ""],
+["黑芝麻豆浆馒头", null, "", "", "豆浆 芝麻 面粉", "", "300克面粉加30克糖、3克酵母和10克熟黑芝麻，分次加160克无糖豆浆拌成团。|揉8至10分钟至光滑，盖布松弛15分钟。|面团擀开卷紧，切段后收口朝下摆入蒸笼，留足空隙。|盖好醒约40分钟至原来的1.5倍，大火蒸12分钟，关火焖5至6分钟再开盖。", "", "Carol 自在生活", "咸鲜", 3, ["中筋面粉", "糖", "速发酵母", "熟黑芝麻", "无糖豆浆"], ""],
+["韩式茄子焖饭", null, "", "焖", "茄子 韭菜 芝麻 绞肉 米饭", "", "韭菜及葱切小段、蒜切末、辣椒剁碎，放入碗中。加韩国辣椒粉、熟白芝麻、酱油、糖及香油拌匀。|葱切葱花、茄子对切再切片。白米洗净沥干。锅中倒3大匙油，油热下葱花炒香。|加猪肉末炒至变色。加茄子翻炒2至3分钟。加酱油拌匀，炒1至2分钟关火。|米连同460克水放入乐炊铸铁锅中，炒好的茄子肉末均匀铺放在上方。|中火煮开，加盖小火烹煮12分钟，关火焖20分钟。|时间到将米饭从下方往上翻松。茄子饭盛到碗中，淋上事先备好的酱料同食。", "", "Carol 自在生活", "咸鲜", 3, ["韭菜1小把", "葱1支", "蒜4-5瓣", "辣椒1-2支", "韩国辣椒粉1茶匙", "熟白芝麻1茶匙", "酱油3大匙", "糖1/2茶匙", "香油1茶匙", "茄子饭", "茄子2条", "猪肉末100克", "酱油2大匙", "白米2杯", "水460克"], "焖"],
+["韩式炒粉丝", null, "", "炒", "粉丝 鸡蛋 牛肉 香菇 萝卜 青椒 芝麻 玉米", "", "牛肉用腌料拌匀。香菇泡水泡软，榨干水分，切丝。|用沸水把粉丝煮5至6分钟，或直至变软熟透。|捞出，用凉水冲洗。沥干，用剪刀略剪短。用少许香油和生抽拌匀。|用易洁锅热油，蛋液煎成薄饼。切丝。在原锅再加些油，中大火把牛肉炒至刚熟。|加油爆香蒜片。下香菇爆香，下胡萝卜，炒匀。|加青椒，炒至开始变软。拌入粉丝，炒至全部粉丝热透。加蛋丝，加汁料，炒匀。洒下芝麻。", "", "简易食谱", "咸鲜", 3, ["韩国粉丝150克", "鸡蛋1只", "蒜1粒", "牛肉110克", "香菇3至4只", "胡萝卜1/2条", "青椒1/2个", "芝麻", "生抽2茶匙", "香油", "【牛肉腌料】", "生抽2茶匙", "玉米淀粉1/2茶匙", "糖1/2茶匙", "油1/2茶匙", "【汁料】", "生抽2汤匙", "水2茶匙", "糖1茶匙"], "炒"]
 );
 const dishPhotos = {
  "凉拌鸡丝": [
   "photos/4e1d127aced2c81e.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "青菜烧豆腐": [
   "photos/b235a860675f78ad.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424901.html"
+  "美食天下同名菜谱归档"
  ],
  "羊肉汤": [
   "photos/60210ac707dc35cf.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/soup/%E7%BE%8A%E8%82%89%E6%B1%A4/%E7%BE%8A%E8%82%89%E6%B1%A4.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "救心菜包子": [
   "photos/a31f6a1cb7337d40.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424844.html"
+  "美食天下同名菜谱归档"
  ],
  "千张结腊鸭腿煮青菜": [
   "photos/b4e2e753de724832.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424928.html"
+  "美食天下同名菜谱归档"
  ],
  "菠菜炒鸡蛋": [
   "photos/e47ab335feea23ed.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "鸡蛋羹": [
   "photos/2f510c0c61b707cd.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E7%BE%B9/%E9%B8%A1%E8%9B%8B%E7%BE%B9.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "南瓜奶酪芙蓉面疙瘩": [
   "photos/2222c47d42e88fc3.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424822.html"
+  "美食天下同名菜谱归档"
  ],
  "烤鳞鲫鱼": [
   "photos/e373afbdb048973f.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424823.html"
+  "美食天下同名菜谱归档"
  ],
  "辣味凉拌金针菇": [
   "photos/9e26fd9800e939ae.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424900.html"
+  "美食天下同名菜谱归档"
  ],
  "番茄牛肉汤": [
   "photos/18112394ed7b21d3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/12/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "口袋面包": [
   "photos/fe19566d0afb08b0.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424838.html"
+  "美食天下同名菜谱归档"
  ],
  "清蒸鲈鱼": [
   "photos/16d42e25fa7581ca.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "青椒炒鸡腿肉": [
   "photos/27c9dbd81509ecc8.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424719.html"
+  "美食天下同名菜谱归档"
  ],
  "丝瓜鸡蛋汤": [
   "photos/46f0286c04558aa0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/05/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三明治早餐": [
   "photos/10c60fc7ac96c9c2.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424730.html"
+  "美食天下同名菜谱归档"
  ],
  "油焖大虾": [
   "photos/bb6e524a9a830261.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "烤鸭腿": [
   "photos/2289b89cc3f15fd7.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-420621.html"
+  "美食天下同名菜谱归档"
  ],
  "芦笋浓汤": [
   "photos/70a02770aa72dc5a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/03/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "紫薯糯米饼": [
   "photos/69807096835dcb4b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "玉米豌豆炒虾仁": [
   "photos/dba31fcad1ec3df3.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424817.html"
+  "美食天下同名菜谱归档"
  ],
  "浇汁豆腐": [
   "photos/c855e5b9c734fd3d.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-426677.html"
+  "美食天下同名菜谱归档"
  ],
  "山药排骨汤": [
   "photos/f8e1398e1d485e18.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "榨菜肉丝面": [
   "photos/297c162fb894079c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/08/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "干锅花菜": [
   "photos/b51725096e3a3288.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/vegetable_dish/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C/%E5%B9%B2%E9%94%85%E8%8A%B1%E8%8F%9C.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "口水鸡": [
   "photos/0a1943af0d4e6a89.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "南瓜汤": [
   "photos/80b38d615e7cb9d0.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/03/traditional-pumpkin-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "皮蛋瘦肉粥": [
   "photos/ea071666ae277a69.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/04/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆豉鱼小白菜": [
   "photos/05d9354fa9def3ba.webp",
-  "美食天下同名菜谱归档",
-  "https://home.meishichina.com/recipe-424847.html"
+  "美食天下同名菜谱归档"
  ],
  "酱牛肉": [
   "photos/45d936e367123969.webp",
-  "同名菜实拍 · HowToCook",
-  "https://github.com/Anduin2017/HowToCook/blob/58c1b9af7900a9489c340bca39ef94a9a62314b1/dishes/meat_dish/%E9%85%B1%E7%89%9B%E8%82%89/%E9%85%B1%E7%89%9B%E8%82%89.jpg"
+  "同名菜实拍 · HowToCook"
  ],
  "胡椒猪肚鸡汤": [
   "photos/3d33a6278434b0c5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "排骨焖饭": [
   "photos/40d71edd44d19b05.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒炒鱿鱼": [
   "photos/3116d33a2feffc31.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/01/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄炒包菜": [
   "photos/8e5a93fff79d1faa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/11/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "丝瓜丸子汤": [
   "photos/8695424dc0a94955.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜馒头": [
   "photos/82b74f0879b5a45c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/07/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末蒸鸡蛋": [
   "photos/a06174b835d37f7e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/07/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌酸辣海带丝": [
   "photos/8c6dfc603f675b5b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/04/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "丝瓜蛋花汤": [
   "photos/ed6508461764b134.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/10/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "什锦炒米粉": [
   "photos/f60232a4bbba5b84.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/04/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜苔炒肉丝": [
   "photos/0fb08140008a1b1f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/03/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芹菜叶鸡蛋饼": [
   "photos/9953b156a760c7ec.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油蘑菇浓汤": [
   "photos/725b947d975373bf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/03/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜蛋饼": [
   "photos/14e04db1da240009.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/11/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜虾仁炒蛋": [
   "photos/44f40bfe574a49a9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/09/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芝麻菠菜": [
   "photos/f793bf25cd5e3bc9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "无油蔬菜汤": [
   "photos/ea2e4a2e85fc657a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白馒头": [
   "photos/006386e344719eea.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/03/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糖醋排骨": [
   "photos/31a96a8741ace731.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "椒盐豆腐": [
   "photos/6c64f5342d183f7d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/12/salt-pepper-tofu.html"
+  "图片与做法 · 简易食谱"
  ],
  "田园蔬菜汤": [
   "photos/7f8e528e5b56ab11.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/02/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼饭团": [
   "photos/ef7d7ea718aa3616.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/01/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "干炸丸子": [
   "photos/6dcf3a139a622ad4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌海带丝": [
   "photos/710293e0e3395801.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/08/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清炖牛杂汤": [
   "photos/960b2622577cf668.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/11/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻酱凉粉": [
   "photos/d7c3efa82d0403f5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/07/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蚂蚁上树": [
   "photos/dcac77b31dd7e68f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/10/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糖醋藕片": [
   "photos/e14dccdb518122fa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/07/blog-post_59.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜菇云吞汤": [
   "photos/615c2488ef92a3db.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/07/wonton-mushroom-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "煎饼果子": [
   "photos/75f92db84bc0bd7a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/02/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香煎秋刀鱼": [
   "photos/35a6b02855a5d04b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/04/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西葫芦煎饼": [
   "photos/868847aab8f0ecfd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_54.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "日式火锅": [
   "photos/bfc654f8bd6e5309.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/11/sukiyaki.html"
+  "图片与做法 · 简易食谱"
  ],
  "肉龙": [
   "photos/23403f7696e3ca6c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/02/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "赛螃蟹": [
   "photos/ac1eb8e06b1c4d19.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/11/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "锅塌豆腐": [
   "photos/448c33aeef008bb2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/05/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "味噌汤": [
   "photos/39233f48df3df8cd.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/08/salmon-miso-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "珍珠丸子": [
   "photos/22d33f7979a47ce4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/09/pearl-balls.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "手工鱼丸": [
   "photos/15ad2310167cb5fe.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/08/homemade-fish-ball.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "孜然土豆": [
   "photos/b913aabb6898e83b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/08/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芥菜咸蛋肉片汤": [
   "photos/5d14be905e0b00ae.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/09/mustard-green-with-salted-egg-and-pork.html"
+  "图片与做法 · 简易食谱"
  ],
  "八宝粥": [
   "photos/eaf5e48a6ba022a5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/01/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄焖鸡": [
   "photos/c57e8a3b0798a194.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/08/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌毛豆": [
   "photos/57c5c3ea7eb0d82f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/08/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾皮紫菜冬瓜汤": [
   "photos/33dbf9dff05d6c01.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/06/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "花卷": [
   "photos/dd7d91a0bd22d73f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "脆皮鸡翅": [
   "photos/c00957fe2264d59e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/12/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜茄子": [
   "photos/a0c2371127db40b8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/01/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腊肠虾仁冬瓜蓉汤": [
   "photos/74e47e1f5444b6fc.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/12/winter-melon-prawn-lap-chang-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "红油抄手": [
   "photos/699a813870ad63a6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "爆炒猪肝": [
   "photos/45bb8a38b0ea42d8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炸洋葱圈": [
   "photos/4b5226fbae7a039e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/02/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "章鱼莲藕莲子猪骨汤": [
   "photos/fe756b51aef1169e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/07/lotus-and-dried-octopus-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "韭菜盒子": [
   "photos/eef12be1ccdfd839.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/10/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香煎猪排": [
   "photos/a2d346019cf1bbd8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/10/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌杏鲍菇": [
   "photos/bbf918e44391ba4f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/10/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼头南瓜豆腐汤": [
   "photos/aa5498bb4a88ac24.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/11/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "卤肉饭": [
   "photos/ce2b51e670106b2c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/08/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "东坡肉": [
   "photos/2e63c41891e9aceb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/02/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "五香鹌鹑蛋": [
   "photos/aff2952b40450283.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/03/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄豆芽排骨汤": [
   "photos/05a57a96c5bacd2c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蛋包饭": [
   "photos/163673b0bebf6a38.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/12/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糯米肠": [
   "photos/5a0022ecfa9844b7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜丸子": [
   "photos/9cd445f43f3b1978.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/04/blog-post_1.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白切鸡酸菜萝卜汤": [
   "photos/fea310d60824bdda.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/02/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西班牙海鲜饭": [
   "photos/581a8841f0a952e2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/09/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白灼虾": [
   "photos/b07808a2113fecb8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/06/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "素炒三丝": [
   "photos/95cc1fbfb7f011c7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡丝火腿杂菜番茄汤": [
   "photos/fee135d54a8637ca.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/12/chicken-and-tomato-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "葱花卷": [
   "photos/8774af7281b57e4d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/08/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "脆皮炸鸡": [
   "photos/5faa02b10595d000.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/11/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香葱炒蛋": [
   "photos/7de2eabdce69360a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/02/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "胡萝卜玉米鸡汤": [
   "photos/b37d6c103cc0eb25.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/03/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小笼包": [
   "photos/29a9d46e933658e4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/01/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "卤牛腱": [
   "photos/274ee0b63e87b926.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/05/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌西葫芦丝": [
   "photos/f433ab2c86738361.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/06/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜海带排骨汤": [
   "photos/90b9a8bac1bbfa53.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/01/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜肉包子": [
   "photos/35618a13129e77eb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/08/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "荷塘小炒": [
   "photos/d6d9224f653aea3d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香辣豆腐": [
   "photos/7a3388157abd8478.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/12/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜豆腐海鲜羹": [
   "photos/493795193d6d67db.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/01/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "烫面葱油饼": [
   "photos/a155cd3614a91582.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/05/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "柠檬鸡排": [
   "photos/0c49327b14e5e0f1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/03/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炸春卷": [
   "photos/7c1ba35568db84a0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/10/deep-fried-spring-roll.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜丝鱼丸汤": [
   "photos/c760f5591d9a3a3c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/04/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "千层肉饼": [
   "photos/157ece6328a8ef6a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/07/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白切鸡": [
   "photos/2d8c0106f944cc4d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/01/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "佛手瓜炒蛋": [
   "photos/7519c9b935f7ee69.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/07/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "金针菇文蛤汤": [
   "photos/00df96aa0107f6f4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/07/blog-post_98.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄肉酱意大利面": [
   "photos/406ea74070e5d90e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/06/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "碗仔翅": [
   "photos/8b6ef21ceb4e1d2b.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/07/blog-post.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌苦瓜": [
   "photos/00157a6ac09c81fa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/06/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根番茄蔬菜汤": [
   "photos/f268a94dc0fb6a1d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/03/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜虾意大利面": [
   "photos/4a70b82172a0bf32.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/07/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼饼": [
   "photos/429d0417e5bee73a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/09/salmon-fish-cakes.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌莴笋": [
   "photos/de5e9e35c53c6a96.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/01/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山药排骨杞子汤": [
   "photos/ea5b57bc0e0c9b57.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/11/chinese-yam-goji-pork-ribs-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "香葱烙饼": [
   "photos/a37b3677a44b80ca.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/06/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜蓉蒸虾": [
   "photos/6a8e7a79842693d8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/11/steamed-shrimps-with-garlic-and.html"
+  "图片与做法 · 简易食谱"
  ],
  "香辣土豆丝": [
   "photos/a969c1c93adcea7a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/09/blog-post_71.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄土豆鱼汤": [
   "photos/c4eb4ce32597011d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/04/fish-tomato-and-potato-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "家常打卤面": [
   "photos/47f99ab21aedfe41.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/12/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "椒盐虾": [
   "photos/832618d1ba1e7ff2.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/09/salt-and-pepper-prawns.html"
+  "图片与做法 · 简易食谱"
  ],
  "茶叶蛋": [
   "photos/8aa3b27113203a1d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/09/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜玉米浓汤": [
   "photos/cbdcc0ed0af38af3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/02/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "花生酱拌面": [
   "photos/a4fd95c215731a64.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豉油鸡": [
   "photos/9d2b24e1a8124975.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/07/soy-sauce-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "红烧土豆": [
   "photos/75ab75283887e41d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/08/4-3400g-12150g-3-4-150-200cc-2-12-1.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄豆腐蛋花汤": [
   "photos/977ea17bc6ce6033.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/04/tomato-tofu-egg-drop-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "生菜蛋炒饭": [
   "photos/e8d86d56a5d21a9c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑椒牛仔骨": [
   "photos/f387d03a7d18a4c6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/06/stir-fried-beef-short-ribs-with-black.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌干丝": [
   "photos/f1a438a59cf17233.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/08/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "莲子排骨汤": [
   "photos/e75eaaa74ff4c37d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/07/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸汤饺子": [
   "photos/e7eac8d8640be7fa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红酒炖牛肉": [
   "photos/6c916c73764430d1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/12/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "老虎菜": [
   "photos/8975f0367e58b1bb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "猴头菇红枣鸡汤": [
   "photos/453f2cdabab2b719.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/11/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇卤肉饭": [
   "photos/64161d35c7836b9e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/08/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蜜汁烤鸡腿": [
   "photos/5d7ef37adcd03d21.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/10/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌黑木耳": [
   "photos/fccb3430da2315d4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/10/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸菜鸡汤": [
   "photos/709692a07c69690e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/12/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸辣香蒜拌面": [
   "photos/0e6bff185695d64e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "干煎香草鸡柳": [
   "photos/f66411bcbb80150e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/11/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苏格兰蛋": [
   "photos/91cdb7d0383415ce.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/scotch-egg.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "竹笋排骨汤": [
   "photos/c66045a31e21d6d5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/07/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香葱蛋炒饭": [
   "photos/7db69d38035cc435.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/04/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海皇粉丝煲": [
   "photos/9646fe2d0b4c003f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/05/stir-fried-glass-noodles-with-seafood.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜奶蒸蛋": [
   "photos/b1b2b51b3262156a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/03/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡绒玉米浓汤": [
   "photos/492fd08adaaede6f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻酱面": [
   "photos/ebcbc27b37f32eea.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/03/blog-post_90.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "云南腌菜炒肉末": [
   "photos/7c2fe2d72a926037.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_58.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苦瓜炒蛋": [
   "photos/e307ba82027d88dd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/12/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄金针排骨汤": [
   "photos/efd047b33f7c90fb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/05/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "上海菜饭": [
   "photos/681d0ab0889f9857.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐水鸡胗": [
   "photos/3b61ec8c4f38665c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌西兰花": [
   "photos/3eaf3441b166bde6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/12/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆紫菜蛋花汤": [
   "photos/28f34120ee5e6144.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/11/blog-post_07.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼片蔬菜粥": [
   "photos/eb0348222152c0bb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/12/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香酥炸鸡排": [
   "photos/e603df1ec86d2672.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/04/crispy-fried-chicken-cutlets.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香椿拌豆腐": [
   "photos/066bd1d385c47c07.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/04/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄鸡汤": [
   "photos/70712e21cb8bc009.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红烧牛肉面": [
   "photos/9d17491f37e19607.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/06/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "什蔬炒猪肚": [
   "photos/50547dbd13dd91be.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/11/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蓑衣黄瓜": [
   "photos/1600373df6a837bc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/05/chinese-cucumber-salad.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "木耳山药煲鸡汤": [
   "photos/8ecece1df71ed71d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/07/wood-ear-and-chicken-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "芹菜叶鲜肉水饺": [
   "photos/42a9f755fe16abc9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茄汁鸡翅": [
   "photos/53b6186af00468e7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒸水蛋": [
   "photos/843a86ed9331e5c6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/03/steamed-silky-eggs-instant-pot.html"
+  "图片与做法 · 简易食谱"
  ],
  "白萝卜鸡汤": [
   "photos/9f4305f0e7da1ae4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/11/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小米粥": [
   "photos/e2456947ad79b5e5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "脆皮鸡腿": [
   "photos/e286014d23c75838.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凯撒沙拉": [
   "photos/59f49c5f1e362907.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/04/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青木瓜红枣鸡汤": [
   "photos/25086e90a45d18bb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大阪烧": [
   "photos/c66a44defaa858b1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/03/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆皮蒸肉卷": [
   "photos/ca79cbf5a484d1e3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐水煮花生": [
   "photos/66aec14539f9d64d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/11/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭葱番茄鸡汤": [
   "photos/6337ef1409b9b8a3.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/06/chicken-leek-tomato-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "香芋腊味饭": [
   "photos/f664b6d86b61c130.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/08/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清蒸巴沙鱼": [
   "photos/e69943fa2a8878d7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜拌包菜": [
   "photos/44a3bc5c99519ae8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/05/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "水果玉米排骨汤": [
   "photos/4dbb7749c360eba6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/04/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "干炒牛河": [
   "photos/1568c674b4b87ed9.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/04/beef-stir-fry-with-rice-noodles.html"
+  "图片与做法 · 简易食谱"
  ],
  "椒盐蒸鸡": [
   "photos/f363fd2114f0a41d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "气炸锅炸豆腐": [
   "photos/e1769acb69b4ae02.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/03/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆角干排骨汤": [
   "photos/0149f7eca6acc5db.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/08/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "葱开拌面": [
   "photos/cde360c5619fe736.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/07/blog-post_52.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "角椒炒鸡丁": [
   "photos/e0cc1d7e11ff4e8f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/04/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌手撕蒜苔": [
   "photos/768d0eb26747622a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "紫菜豆腐肉松汤": [
   "photos/5632b6b435fb5295.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/04/seaweed-tofu-pork-mince-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "芝麻烧饼": [
   "photos/95198a4ef021225f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/07/sesame-pastry.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜狮子头": [
   "photos/a5cbd1aff0cecbc8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/02/braised-meat-ball-with-chinese-cabbage.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糖醋杏鲍菇": [
   "photos/2eecc708e731b513.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "紫山药鸡汤": [
   "photos/f36a885e4b794390.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菜玉米煎饼": [
   "photos/7d378e68591464d2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜肉蛋卷": [
   "photos/31b80e4164f3bf87.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "葱爆鸡蛋": [
   "photos/9363686e6ffbda18.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/03/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蛤蜊冬瓜汤": [
   "photos/16924d7d30e359eb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/09/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩国年糕火锅": [
   "photos/a4b4177a81c7ac7e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/12/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "葱爆羊肉": [
   "photos/5d7d19309496ad29.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "荠菜烘蛋": [
   "photos/679af28ae7ded03e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/02/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "莲藕排骨薏仁汤": [
   "photos/693625c0f7707b32.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/07/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜素饺": [
   "photos/9a95bede343f9445.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/12/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "孜然炒羊肉": [
   "photos/fb201a5b64a70b86.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻酱白菜": [
   "photos/fb3747643156d5dc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑木耳排骨汤": [
   "photos/26aa582cf15daf17.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/11/blog-post_33.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蛋黄鲜肉粽": [
   "photos/a7dd11fbb4f6557b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/06/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "剁椒香蒜蒸排骨": [
   "photos/ae8535dc196f95af.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/08/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "油面筋烧长豆": [
   "photos/c26f0fabe053e58c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海瓜子南瓜浓汤": [
   "photos/34b775f2c5332f32.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/10/blog-post_82.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式辣白菜拌面": [
   "photos/f68fbf9776429f5d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/07/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌柠檬鸡": [
   "photos/69ebce5173b5f0f9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/08/lemon-chicken-salad.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茄汁荷包蛋": [
   "photos/4223726d441828de.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "皇帝豆排骨汤": [
   "photos/035aa3ed6cfe95e8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/03/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炸韭菜虾米萝卜丝饼": [
   "photos/c7e5b1e50c5f1815.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/01/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香蒜蒸鳕鱼": [
   "photos/7e11ddcb1041eddf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/07/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "佛手瓜炒鲜香菇": [
   "photos/88ae029d2f277363.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆龙骨汤": [
   "photos/db34ed542a337580.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/10/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "荷叶糯米鸡": [
   "photos/2016a823773e1866.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/06/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜炒猪肚": [
   "photos/59932da66174f604.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/05/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白灼生菜": [
   "photos/f2302c5206fc64d9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菇菇鸡汤": [
   "photos/ab81b53042d80d06.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/11/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜鱼米粉锅": [
   "photos/f6e66f22e6a94c6c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/01/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "葱油鸡": [
   "photos/612562f09feb202a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/04/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "素炒三鲜": [
   "photos/16f5d2c4a0f2c035.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "松菇鸡汤": [
   "photos/3f520f4a4e459457.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青蒜乌鱼米粉": [
   "photos/e25a1da2cd0b2998.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/12/blog-post_0.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式辣炒猪肉": [
   "photos/f0994b3fc118e5a5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/11/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "家常蒸蛋": [
   "photos/defef15107ed52d0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/chinese-steamed-eggs.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "玉米鸡粒蛋花汤": [
   "photos/6d3e432b735ca0ba.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/01/chicken-and-corn-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "生煎包": [
   "photos/5e74f390bea0ab52.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/01/pan-fried-pork-buns.html"
+  "图片与做法 · 简易食谱"
  ],
  "椒盐烤鸭": [
   "photos/a28667599428294f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/09/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香蒜拌豆芽": [
   "photos/1e2cab473cffce6f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泰式南瓜汤": [
   "photos/ab9f8f1fd8a8d3f5.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/12/thai-pumpkin-soup-instant-pot.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄葱烧猪肉面": [
   "photos/02c3828c6833c05b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/03/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "椒盐脆皮烤鸡": [
   "photos/914feab2e7239526.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/crispy-salt-and-pepper-roast-chicken.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "彩椒炒茄丝": [
   "photos/a7218e143a2ef88d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post_97.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "百合牛肉汤": [
   "photos/70c56ad79b7aab9a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/06/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜肉丝炒年糕": [
   "photos/cb00c3c522915cf5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/11/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茭白炒肉丝": [
   "photos/36bd4ef47166dc10.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/11/blog-post_2932.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炒合菜": [
   "photos/fd43120d52780471.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/08/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "笋片草菇汤": [
   "photos/d5fca4e859e3b066.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/07/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜鸡肉汤乌冬": [
   "photos/de65431e4e91765e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2021/07/kimchi-chicken-udon-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄猪肉烧豆腐": [
   "photos/e7872dcbf6bf9c09.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/09/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香蒜烤茄子": [
   "photos/9b7c6221a922818a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/12/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜蔬菜浓汤": [
   "photos/b6092371e7ab6396.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腐乳排骨糯米饭": [
   "photos/a85c8b92e94be67a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/11/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜花豆干炒肉丝": [
   "photos/730a3b31ba777e5b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/05/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香豆腐": [
   "photos/12c66e81806c44fb.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/03/tofu-and-pork-in-chilli-bean-sauce.html"
+  "图片与做法 · 简易食谱"
  ],
  "萝卜丝丸子汤": [
   "photos/ec09d97f37bd3b3b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜糯米饭": [
   "photos/6b2eb9ccc8a4f92c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾米烧冬瓜": [
   "photos/ea8e487f4dc3095a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香鲜菇": [
   "photos/fd6849feae95cbf7.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/11/fresh-shitake-mushroom-in-hot-bean.html"
+  "图片与做法 · 简易食谱"
  ],
  "鸡蛋肉饼汤": [
   "photos/09f6933a2d5ca7c9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/03/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西葫芦虾皮煎饼": [
   "photos/66cc4ae69a5c5bc0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/12/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式部队火锅": [
   "photos/3f0cbb42b2c95071.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/04/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸菜心烧豆腐": [
   "photos/7afd76064dc78a9c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冬瓜粒汤": [
   "photos/212f7ba9851d552f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/07/white-gourd-black-mushroom-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "茄子番茄宽面条": [
   "photos/7cb19a16f6707922.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/08/eggplant-tomato-fettuccine.html"
+  "图片与做法 · 简易食谱"
  ],
  "辣炒青椒茄子肉片": [
   "photos/49ecb97539d91b9a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/06/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌豆干白菜心": [
   "photos/e5ad8aeba6327e36.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/09/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香辣南瓜汤": [
   "photos/79c48283c23257f0.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/08/spiced-pumpkin-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "泡菜肉末虾仁炒饭": [
   "photos/1c94f57b2dbb5c90.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/11/kimchi-prawn-fried-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "香葱虾米烩丝瓜": [
   "photos/4c1c8a3cc3c7d4bc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/08/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腐竹炒黄瓜木耳": [
   "photos/3037ac8ac9beb11e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "薏仁莲子猪肚汤": [
   "photos/435e6523884b6da5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/11/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜肉馄饨": [
   "photos/77faae20162b2eff.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜粉丝焖鱼饼": [
   "photos/6bc27f56bc71e1bf.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/04/fish-cakes-with-stir-fried-bok-choy.html"
+  "图片与做法 · 简易食谱"
  ],
  "白菜豆皮香菇卤": [
   "photos/d21c2762cf9fd839.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/02/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄海鲜浓汤": [
   "photos/06154886f3d3186e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/06/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "排骨糯米饭": [
   "photos/f1071f55e7556b39.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/01/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香豆干鸡丝": [
   "photos/20c7d28e728df58c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/03/spicy-tofu-chicken-and-woodear.html"
+  "图片与做法 · 简易食谱"
  ],
  "青椒炒杏鲍菇": [
   "photos/90902ede8c51a1d6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/07/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "剥皮辣椒鸡汤": [
   "photos/eb06d1d1357a9f55.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/08/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜豆皮蛋炒饭": [
   "photos/6ed525439e8c7051.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/03/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒炒牛肉片": [
   "photos/aa557c40513601ff.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/03/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜炒笋片": [
   "photos/4a361b6f6b6d7498.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/05/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清汤牛腩": [
   "photos/b5651a9ca0447163.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/12/beef-brisket-clear-broth.html"
+  "图片与做法 · 简易食谱"
  ],
  "豆腐猪肉末滑蛋饭": [
   "photos/8567a59b2124dbca.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/10/pork-mince-tofu-egg-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "包菜干炒木耳肉片": [
   "photos/27890c15a3aa19ae.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/02/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩国泡菜烧豆腐": [
   "photos/45c2d7b420d47a81.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/02/blog-post_55.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸭肉羹": [
   "photos/88c0c6a45ac3dc72.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/06/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻油鸡糯米饭": [
   "photos/cef59bea4cbc904f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/03/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄洋葱炖牛肉": [
   "photos/0c882b08ee99d609.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/03/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芦笋炒时蔬": [
   "photos/60d4789407ec81a5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "佛手瓜排骨汤": [
   "photos/2fe17eb8d023bc96.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/01/blog-post_54.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香茄子焖米粉": [
   "photos/a2c53eee4c1be336.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/12/fried-rice-noodles-with-spicy-eggplant.html"
+  "图片与做法 · 简易食谱"
  ],
  "节瓜粉丝虾米": [
   "photos/dde8262813d03126.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/10/hairy-gourd-vermicelli-and-dried-shrimps.html"
+  "图片与做法 · 简易食谱"
  ],
  "土豆炒青椒丝": [
   "photos/1ec39131733a6651.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/01/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "罗宋汤": [
   "photos/ced4ccb69c029e96.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "胡萝卜鸡肉燕麦粥": [
   "photos/9a137968f134467a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/10/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜萝卜焖排骨": [
   "photos/712a0bb7ed264273.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/12/braised-kimchi-radish-pork-ribs-instant-pot.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌黄豆芽": [
   "photos/f4b36ea89540d7b3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "英伦蛤蜊浓汤": [
   "photos/4f940738fd2ff4cf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/11/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜肉丝鸡丝汤米粉": [
   "photos/d1297914f13dd074.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/06/shredded-pork-with-salted-vegetables.html"
+  "图片与做法 · 简易食谱"
  ],
  "笋丝豆干炒小鱼": [
   "photos/d340bdc21f2f66b6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/07/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香油豆腐": [
   "photos/7c92277f51445799.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/09/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山药豆奶蔬菜浓汤": [
   "photos/da2248a772acf041.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/05/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜肉丝炒乌冬": [
   "photos/69b2ea8f59e4d2e0.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/03/pan-fried-udon-pork-cabbage.html"
+  "图片与做法 · 简易食谱"
  ],
  "萝卜茎雪菜炒肉末": [
   "photos/12fd99ddefdd675c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/12/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌花生萝卜丝": [
   "photos/e956c23763fcd6a3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海鲜豆腐汤": [
   "photos/05c797141c7cd453.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/12/seafood-tofu-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "香菇焖鸡饭": [
   "photos/254aa7023304733a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/03/shiitake-mushroom-chicken-rice-instant-pot.html"
+  "图片与做法 · 简易食谱"
  ],
  "虾米炒白花菜": [
   "photos/003487c613c8efc0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/11/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白萝卜烧香菇": [
   "photos/459a149cac4d8d5d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菜心丸子汤": [
   "photos/3126b23162074372.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/12/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "火腿蛋丝炒米粉": [
   "photos/163664dc10a097a3.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/03/fried-rice-noodle-with-ham-and-egg.html"
+  "图片与做法 · 简易食谱"
  ],
  "蒜苗炒鱿鱼豆干丝": [
   "photos/5ba90853a9344fb9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/10/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "四季豆炒香菇": [
   "photos/1cd8d36360191349.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄乡村蔬菜汤": [
   "photos/44dcc51baa41cf64.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/12/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "生炒糯米饭": [
   "photos/62e24978fc46a7a8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/06/fried-glutinous-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "虾皮土豆": [
   "photos/f024c97e5cb8458a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/09/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "照烧洋葱炒豆皮": [
   "photos/8eec2f69e89ea9da.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/12/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "节瓜蚝豉排骨汤": [
   "photos/ee652fc2a30a6a39.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/07/hairy-melon-dried-oyster-pork-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "柴鱼花生猪骨粥": [
   "photos/a9e9deaf08c09413.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/07/dried-stockfish-pork-bone-and-peanut.html"
+  "图片与做法 · 简易食谱"
  ],
  "芦笋炒核桃鸡柳": [
   "photos/a857f1bbdb6e8872.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/03/stir-fried-asparagus-walnut-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "豆腐泡焖萝卜": [
   "photos/606851c0b15985f4.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/03/stewed-beancurd-puffs-with-daikon.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄海鲜汤": [
   "photos/6523d0835cd11964.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白萝卜鸡蛋煎饼": [
   "photos/6c933d0b2801d825.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香煎火腿鸡扒蘑菇杯": [
   "photos/d72f22a5cea444f1.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/05/pan-fried-chicken-and-ham-in-creamy.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌腐竹黄瓜": [
   "photos/7c67f1ced5344ec6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苦瓜丸子汤": [
   "photos/f2ec46a00189003b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/07/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜鲜菇鸡丝饭": [
   "photos/336ee5d5a6f522aa.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/07/pumpkin-mushroom-and-chicken-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "虾米炒脆黄瓜": [
   "photos/d954427a11c5f438.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/06/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香辣青椒烧豆腐": [
   "photos/44cee70b2b094a62.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "猪骨萝卜汤": [
   "photos/8f9fe45e8771096d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/09/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "牛腩汤米粉": [
   "photos/69d2e618cb279e29.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/01/beef-brisket-rice-vermicelli-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "韭黄豆干炒肉丝": [
   "photos/54ec6ef8e0b444b2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/10/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "四季豆炒土豆": [
   "photos/beef716cfa66641e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西洋菜罗汉果猪骨汤": [
   "photos/65987c0a35f8114d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/08/watercress-and-monk-fruit-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "紫米红枣芝麻馒头": [
   "photos/aff915f9763e6fb2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/04/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大蒜乌鱼烧豆腐": [
   "photos/51a063ff869994c7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/12/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸菜炒豆皮": [
   "photos/4f8ab245f2f058c5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "云南酸扒菜汤": [
   "photos/4385f371094fea64.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/02/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "照烧鸡炒乌冬": [
   "photos/e7446a0762c3b219.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/10/teriyaki-chicken-udon.html"
+  "图片与做法 · 简易食谱"
  ],
  "韭菜花炒鱿鱼": [
   "photos/caa93f53d91faca2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜烧豆腐": [
   "photos/d30352edf5c325a0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/03/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芋头米粉汤": [
   "photos/a3d6cc175e67ccf6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/10/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄红烧牛肉面": [
   "photos/492049fb04634669.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/06/beef-noodles-soup.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾米炒萝卜丝": [
   "photos/163cafd0176d778e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "面筋烧白菜": [
   "photos/cc0f7cfb5862b5bd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式文蛤辣豆腐汤": [
   "photos/d701463e289a4ae3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/11/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜豆沙糯米饼": [
   "photos/f360e8cf96f7ff09.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/08/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芦笋炒鸡丁培根": [
   "photos/405b7a0dcb5a6d81.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/11/stir-fried-asparagus-with-chicken-bacon.html"
+  "图片与做法 · 简易食谱"
  ],
  "毛豆烧豆腐": [
   "photos/b764d778f297033d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/11/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蘑菇奶油鸡汤": [
   "photos/1b4bd9b7b42acdcb.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/03/chunky-chicken-mushroom-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "紫米红豆莲子粥": [
   "photos/eaf3b737ef90e05b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/10/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "洋葱猪肉烧豆腐": [
   "photos/6f592f20e9212681.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/03/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炒酸菜心": [
   "photos/6f87f2d5ea4a1366.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/02/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红薯牛奶浓汤": [
   "photos/01bb30a86360d15a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/04/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香芋糯米饭": [
   "photos/3cbbb01e9d3423cb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇培根烧白菜": [
   "photos/b24c162b2552bdc8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/12/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜烩豆腐": [
   "photos/0be8bc4d3b623c7c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/07/blog-post_2374.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山药黑枣鸡汤": [
   "photos/5f0a147460acf1f1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/12/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸鱼鸡粒炒饭": [
   "photos/8c243f8ab6477229.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜鸡丝炒百叶豆腐": [
   "photos/baacfeaad4d310b8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/09/stir-fried-chicken-with-tofu-and-salted.html"
+  "图片与做法 · 简易食谱"
  ],
  "咸蛋炒四季豆": [
   "photos/7a02688dc0937c11.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/02/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "桂竹笋鸡翅汤": [
   "photos/462776a076a5dd53.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_66.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇鲜肉糯米烧卖": [
   "photos/a986790c7469424f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜豆腐粉丝猪肉煲": [
   "photos/e0d435abe62ae293.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/08/kimchi-pork-tofu-with-vermicelli-noodles.html"
+  "图片与做法 · 简易食谱"
  ],
  "茄子洋葱炖煮": [
   "photos/db8fc43927e0edc4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/08/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "牛蒡排骨蛤蜊汤": [
   "photos/0e852717265a7d1d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/01/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "牛肉玉米粥": [
   "photos/3a1de88e7158d466.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/10/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄瓜炒鸡肉片": [
   "photos/5a1dacd543bfa8ef.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐鸡蛋丸子": [
   "photos/8caefb6f4e6819f4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/01/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式蛤蜊海带汤": [
   "photos/81eab642c03ac437.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/10/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄芹菜瘦肉粥": [
   "photos/dff6023fba0629be.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/10/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焗酿鸡肉番茄": [
   "photos/6e95ceb02c4099df.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/12/stuffed-tomatoes-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "苦瓜甘烧油豆腐": [
   "photos/5f39dc7775c6f99b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/06/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜牛奶浓汤": [
   "photos/487c866792fd81eb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/10/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芝麻红豆馒头": [
   "photos/f1fe294535fdfc79.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/03/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜花炒肉丝": [
   "photos/54c9073bd38a587c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜花炒皮蛋": [
   "photos/d1e969078420ddd7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_1.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆牛奶浓汤": [
   "photos/9dab2ebd1a4ef152.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/potato-milk-chowder.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山药白果鸡肉粥": [
   "photos/1a7204bfc45d5525.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/12/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐蒸鱼肉": [
   "photos/3172bf98bbad1297.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/10/steamed-tofu-with-fish-paste.html"
+  "图片与做法 · 简易食谱"
  ],
  "蒸玉米豆腐蓉蘑菇杯": [
   "photos/20ee6bb9006b0cfd.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/10/stuffed-mushrooms-with-tofu-and-prawns.html"
+  "图片与做法 · 简易食谱"
  ],
  "牛蒡香菇鸡翅汤": [
   "photos/debcb17857e0ca8d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/12/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "绿豆芽鸡蛋煎饼": [
   "photos/8dcc9860e1aefd0d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炸土豆鱼饼": [
   "photos/a3d25d8dbf87a60d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/10/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌海蜇": [
   "photos/460b231664fdbfa7.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/02/jelly-fish-salad.html"
+  "图片与做法 · 简易食谱"
  ],
  "鸡脚竹笋汤": [
   "photos/1d005c42079d67c3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/07/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "日式炒面": [
   "photos/eb4225e1e8c8391a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/08/yakisoba.html"
+  "图片与做法 · 简易食谱"
  ],
  "丝瓜木耳炒牛肉": [
   "photos/c69677d8d4c5506e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/12/stir-fried-loofah-with-beef-and-black.html"
+  "图片与做法 · 简易食谱"
  ],
  "素烧笋丝面轮海带": [
   "photos/59aa62cbc224bf79.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/09/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇蒜头鸡汤": [
   "photos/c7e138e880374b9c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/11/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "家常鸡蛋炒河粉": [
   "photos/3d74cf8dcc1816a8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/08/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苦瓜焖排骨": [
   "photos/8ff01ddfe4378039.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/06/braised-pork-ribs-with-bitter-melon.html"
+  "图片与做法 · 简易食谱"
  ],
  "豆干香菜木耳小炒": [
   "photos/4b9013a3eb46a609.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/03/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "紫薯牛奶浓汤": [
   "photos/32555d1bf0d39447.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/08/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "丝瓜鸡蛋粉丝饺子": [
   "photos/9c119719867d01db.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/07/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酱炒黄瓜鸡丁": [
   "photos/3a0784a1c49e7f2c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/07/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红枣蒸南瓜": [
   "photos/0dbd17b8becceada.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/03/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "姜黄菌菇鸡汤": [
   "photos/1d80e1d22e7f8be9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇鸡肉焖饭": [
   "photos/543f79500a6155ed.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/10/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香辣肉松粉丝生菜包": [
   "photos/17a976a4eaa29848.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/07/spicy-pork-mince-and-noodles-in-crisp.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌洋葱黑木耳": [
   "photos/f78ba1856ee1ece7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/09/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式土豆丸子汤": [
   "photos/c398ff02a18d4192.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/09/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "桂花南瓜包子": [
   "photos/ba2b148efa54722d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/08/blog-post_2227.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冬瓜烩虾仁": [
   "photos/76a4d79b07ee6e70.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/04/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋蒜茸炒杏鲍菇": [
   "photos/9c99f8ca2739223a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/08/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "无油豆浆土豆浓汤": [
   "photos/728faf4e00bf3608.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/10/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆角焖面": [
   "photos/04394bd03f034d25.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/10/blog-post_72.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香煎鲷鱼片": [
   "photos/8cd0b0e413f97245.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/06/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇烧白萝卜": [
   "photos/eddc2039d86c253f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/03/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜头酒排骨汤": [
   "photos/19d8287561a5efa9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/12/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜饺子": [
   "photos/d51e2db3919bfc17.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/10/kimchi-dumplings.html"
+  "图片与做法 · 简易食谱"
  ],
  "蘑菇白汁焗鸡": [
   "photos/fe643cb0e7a1e259.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/03/baked-chicken-with-mushroom-cream-sauce.html"
+  "图片与做法 · 简易食谱"
  ],
  "黄瓜炒豆皮": [
   "photos/2e0c203b7aff1ae4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/02/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式泡菜火锅": [
   "photos/bbeed832b5e52298.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/11/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茄子肉末蛋炒饭": [
   "photos/f2cf849c5c7793b6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/02/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜虾豆腐煲": [
   "photos/f4fc390ab10c8576.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒸豆腐香菇饼": [
   "photos/27aa70adfb325acc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/04/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜甜薯汤": [
   "photos/18a9aa89d9cbebfc.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/07/pumpkin-and-sweet-potato-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "什锦素炒米粉": [
   "photos/2c36c4ef7da4dea5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/06/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜肉丝炒粉条": [
   "photos/2ea0e90122b5a215.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/06/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糯米椒豆皮卷": [
   "photos/728fb2bd993836a1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/02/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油杂菜鱼汤": [
   "photos/7edfbdbb646af05c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/09/creamy-fish-vegetable-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜百合粥": [
   "photos/df436264266675df.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/02/pumpkin-lily-bulbs-congee.html"
+  "图片与做法 · 简易食谱"
  ],
  "腊肉炒包菜芽": [
   "photos/7ecdd8ae3d4c0345.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/02/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冬瓜香菇煮": [
   "photos/c558f9c7ed842c0f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/08/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式清炖鸡汤": [
   "photos/8a609c951cfdb6e6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/03/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芝麻香葱烧饼": [
   "photos/d6e746787163f1a7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/10/blog-post_05.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜焖排骨": [
   "photos/3314637088f367f5.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/10/braised-pork-ribs-with-pumpkin.html"
+  "图片与做法 · 简易食谱"
  ],
  "麻酱茭白": [
   "photos/cadfb51200c42d2d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/05/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "花菜奶油浓汤": [
   "photos/de7aefa038b28092.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/05/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "生炒牛肉饭": [
   "photos/1562d18f92a2c38c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/09/fried-rice-with-minced-beef.html"
+  "图片与做法 · 简易食谱"
  ],
  "肉末酸菜炒粉丝": [
   "photos/5abe2ddc96f32316.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/11/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌包菜豆干": [
   "photos/1c6be33aebf37c52.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/01/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油玉米浓汤": [
   "photos/7a87b18708ffc359.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/07/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒲瓜肉丝焖面": [
   "photos/c0291729c0252351.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/12/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾皮蒸蛋": [
   "photos/73ced920e38d31d1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香蒜粉丝蒸娃娃菜": [
   "photos/cf0143ec0deea069.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/08/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜头鸡汤": [
   "photos/f505ef8ef58072fd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/10/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆起士青葱煎饼": [
   "photos/f2ac204dbf90e7f9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白萝卜烧鸡": [
   "photos/94836d9823cc518c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/12/blog-post_77.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄烧豆腐": [
   "photos/e8985be0d88b83f6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑蒜头鸡汤": [
   "photos/cd0f8a690493c970.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸白菜鲜肉饺子": [
   "photos/89f6b50549023875.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蚝油烧豆腐肉片": [
   "photos/1f1b934deffd9ef3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/07/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄炒金针菇": [
   "photos/2b504408553baf63.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油南瓜浓汤": [
   "photos/7a799ac0ce071930.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/05/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "家常牛肉卷饼": [
   "photos/bec33c9499df05a7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/05/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豉汁蒸鲳鱼": [
   "photos/fa48cdb535a8568d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/01/steamed-pomfret-with-black-bean-sauce.html"
+  "图片与做法 · 简易食谱"
  ],
  "豆瓣茄子青椒": [
   "photos/74206ba8a68c048e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/11/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式土豆猪骨汤": [
   "photos/86882e4291d732d0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/01/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜炖饭": [
   "photos/af1df256e5857e69.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/10/pumpkin-risotto.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "洋葱炒鸡丁": [
   "photos/94eac625588183b8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/09/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋白炒丝瓜": [
   "photos/842b9776d26efe8f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/08/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式牛肉大酱汤": [
   "photos/0d1e4586de585016.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/10/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜丝鲜肉水煎包": [
   "photos/c6dc0e728623a7d0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/11/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根炒青豌豆": [
   "photos/5f6c0f5034c76d61.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/02/blog-post_61.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "胡萝卜炒香菇": [
   "photos/8a2568154a2e6b1d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油菠菜浓汤": [
   "photos/ddf6ff1c0ae912e5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/02/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芝麻酱烧饼": [
   "photos/adf4d88efffb3f6b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/02/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "绍菜木耳鸡片": [
   "photos/4ed30d54cf28e2d6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/09/chinese-cabbage-wood-ear-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "杂菇豆腐配芝麻汁": [
   "photos/c04724e8499f3af9.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/07/mushrooms-fried-tofu-in-sesame-sauce.html"
+  "图片与做法 · 简易食谱"
  ],
  "香菇蒸鱼扒": [
   "photos/00f2516c095f15f1.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/07/steamed-king-salmon-with-shiitake.html"
+  "图片与做法 · 简易食谱"
  ],
  "包菜饭": [
   "photos/efaf849e6b655980.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/12/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "翠玉瓜秀珍菇炒鸡片": [
   "photos/989c8a19219e055c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/08/stir-fried-zucchini-oyster-mushroom-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "雪菜炒豆皮": [
   "photos/27fc068569121711.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/09/blog-post_270.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青豆炒虾仁": [
   "photos/ffcd7d81171e4963.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/08/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒸玉米面饼": [
   "photos/228092a093697138.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/06/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "辣炒秋葵鸡丁": [
   "photos/845f2f3756b2b71e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/07/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇面轮烧白菜": [
   "photos/c74950a1dafdee92.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小鱼炒豆干": [
   "photos/3a8d70750692b5f3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/10/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "河粉香葱蛋饼": [
   "photos/0be31505a956cb6b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蘑菇牛肉饼": [
   "photos/437171630a5eb8c8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/02/mushroom-and-beef-patties.html"
+  "图片与做法 · 简易食谱"
  ],
  "雪菜炒豆干": [
   "photos/a5d1f7d0ca9d113f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/12/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜辣黄瓜炒鸡丁": [
   "photos/1474633a88305db1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/03/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "椰奶紫米红豆粥": [
   "photos/ea191e63c41f0168.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾米炒大头菜": [
   "photos/7e9c8ca2b00ef59f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/02/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香鸡蛋": [
   "photos/e68b407c8c5c90a3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/03/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大蒜黄鱼": [
   "photos/6f33d12d011b0313.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/01/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜煎饼": [
   "photos/8238595c3c3d1225.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/08/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糯米椒炒肉片": [
   "photos/01ad2220028268fb.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/04/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜炒豆腐": [
   "photos/5b83a99151424203.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/06/blog-post_56.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "猪肉松蒸豆腐": [
   "photos/74d4c7260026b6d8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/06/steamed-tofu-with-pork-floss.html"
+  "图片与做法 · 简易食谱"
  ],
  "西葫芦鸡蛋煎饼": [
   "photos/257f6b204d0d0536.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/11/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根炒南瓜": [
   "photos/4a178666322e0d9a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/09/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇烧笋": [
   "photos/d1f6b9ac86f792f0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/06/blog-post_67.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清蒸三文鱼豆腐": [
   "photos/3124cafa8110baf6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2026/11/steamed-salmon-with-tofu.html"
+  "图片与做法 · 简易食谱"
  ],
  "免揉蔬菜鸡蛋发面饼": [
   "photos/265fe384374cb9e2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/05/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋蒸猪肉": [
   "photos/0f2cc7758112db61.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/09/steamed-pork-mince-with-salted-egg.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄炒菠菜": [
   "photos/44103588265880cd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/03/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "玉米鸡翅煲": [
   "photos/93e06b653cd8b85c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/11/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "饺子皮葱油饼": [
   "photos/bd6946e4820bae16.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "家常牛肉豆干丝": [
   "photos/9767024a68eb8a75.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/10/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜炒蛋豆腐": [
   "photos/f59d9ddbc9d7f2be.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/11/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "火鸭丝生菜包": [
   "photos/65faa97c9e7f2b41.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/07/duck-san-choy-bao.html"
+  "图片与做法 · 简易食谱"
  ],
  "紫菜炒饭": [
   "photos/9e0be6341c762dee.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/09/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼肉腊肠炒芥兰": [
   "photos/7ac7172c926810af.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/02/stir-fried-gai-lan-with-fish-cake-lap.html"
+  "图片与做法 · 简易食谱"
  ],
  "糯米椒炒豆腐干": [
   "photos/051e6525962a26c0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香草蘑菇焖鸡扒": [
   "photos/832d09dcca65d5aa.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/05/braised-chicken-thighs-with-button.html"
+  "图片与做法 · 简易食谱"
  ],
  "冬瓜粒泡饭": [
   "photos/8817cd2c25e23576.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/04/rice-in-winter-melon-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "凤梨苦瓜鸡": [
   "photos/4c1343c1f8585ce6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/08/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苦瓜炒咸蛋": [
   "photos/f33431e8205db492.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/11/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜海带炖肉": [
   "photos/c551bdbebec1bd44.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭黄牛肉水饺": [
   "photos/3a5dc1994f28e9f1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/07/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸萝卜炒肉末": [
   "photos/e80e37ba85d50f57.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/02/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜鸡蛋炒粉条": [
   "photos/0051e5a32f0e2b23.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/08/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小鱼豆豉炒苦瓜": [
   "photos/079545d08b354035.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/07/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红枣馒头": [
   "photos/55493bb979ea8482.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/01/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "节瓜香菇焖排骨": [
   "photos/c94ce8cf4fc2af44.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/02/brasied-pork-ribs-hairy-gourd.html"
+  "图片与做法 · 简易食谱"
  ],
  "糯米椒炒豆干丁": [
   "photos/8ed4448763fcf37c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/07/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "皮蛋怪味鸡": [
   "photos/a99452be7d8649d2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/01/blog-post_75.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜鲜肉水饺": [
   "photos/ed3aaf1d70a00fc9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茭白炒香肠": [
   "photos/3f11876aca24fe6f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/11/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冻豆腐香菇煮": [
   "photos/fe7054fac6ddf8b5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/10/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼烧豆腐": [
   "photos/b3a3cac198321ca2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/01/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸辣牛肉米线": [
   "photos/2e2e1ca2cb078be4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/04/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜虾豆腐蒸蛋": [
   "photos/75ab16da53c33a20.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/09/blog-post_49.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋烧豆腐": [
   "photos/df14e9a50913da75.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/09/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐柠檬蒸鲈鱼": [
   "photos/ab4f1926be1b6e4c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/07/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "什锦鸡肉炒面": [
   "photos/95d4192f5f6788a8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/12/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜焖鸡": [
   "photos/0fbfa96bbb6312ba.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/09/braised-chicken-radish.html"
+  "图片与做法 · 简易食谱"
  ],
  "丝瓜烧面筋": [
   "photos/781189a8f493a9cf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/06/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根炒韭菜": [
   "photos/4e1cfebe8df0ab3b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/11/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇肉丁油饭": [
   "photos/d9eaacc043b27091.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/06/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焗鸡腿配白酒蘑菇汁": [
   "photos/732b415b9a501393.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/07/roast-chicken-with-bacon-peas.html"
+  "图片与做法 · 简易食谱"
  ],
  "酸豆角炒豆皮": [
   "photos/20880966cabbec68.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/07/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒炒鸡丁": [
   "photos/9741041e983d71ea.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/09/blog-post_60.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "家常萝卜焖饭": [
   "photos/edc7bf5325e989b4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/02/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "开心果蘑菇鸡卷": [
   "photos/9b0d37819d82ff98.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/12/rolled-chicken-pistachio-mushroom.html"
+  "图片与做法 · 简易食谱"
  ],
  "油焖茭白": [
   "photos/2fbf79c682f58a08.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑胡椒西兰花炒鸡丁": [
   "photos/722a76997697174f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/11/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "栗子鸡煲仔饭": [
   "photos/5622d8e81cb74e6f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/06/claypot-rice-chicken-chestnuts.html"
+  "图片与做法 · 简易食谱"
  ],
  "腊肠鱼肉酿节瓜环": [
   "photos/fae1ca9cd3ce8bf2.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/11/stuffed-hairy-melon-lap-chang-fish.html"
+  "图片与做法 · 简易食谱"
  ],
  "香菇酿豆腐": [
   "photos/68d89f280fa730d4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/01/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "甜豌豆炒腊肉": [
   "photos/06bac8eb023c8828.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/01/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "九层塔豆渣鸡蛋饼": [
   "photos/ead03c673bc58d7c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末蒸滑豆腐": [
   "photos/e15d3c97c13a06ad.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/11/steamed-tofu-with-pork-mince.html"
+  "图片与做法 · 简易食谱"
  ],
  "芝麻黄瓜": [
   "photos/daed550024dd0005.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/05/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜鲜菇蒸鸡": [
   "photos/eac3d78b42f7585c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/05/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑胡椒包菜煎包": [
   "photos/340910d926218ed6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蟹肉条炒娃娃菜": [
   "photos/aaecd3951bf5c782.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/03/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸菜烧豆腐": [
   "photos/47bc47b3d15efeb6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/06/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清蒸豆腐肉末": [
   "photos/38edf1911e0d1525.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/10/steamed-tofu-and-pork-mince.html"
+  "图片与做法 · 简易食谱"
  ],
  "豆皮鲜肉馄饨": [
   "photos/a8c19ab819c35da9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菠菜鸡肉卷": [
   "photos/11a52142bf637722.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/12/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小葱皮蛋拌豆腐": [
   "photos/a7b77a220dafb073.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/07/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末粉丝茄子煲": [
   "photos/ec4c1112b6a4a16a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜鲜肉包": [
   "photos/af5579b75fef1276.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "小鱼花生": [
   "photos/1573a63e83b6ac66.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/04/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "胡萝卜炒木耳": [
   "photos/3452516c19dcdc37.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/07/blog-post_72.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐炒葱花鸡肉片": [
   "photos/3ed1b5e58ad6029e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/02/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "水煎香葱豆腐卷": [
   "photos/3b195ba2c5d952d0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/06/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西兰花炒虾仁": [
   "photos/723dd46b681a944b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/02/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜炒豆腐干": [
   "photos/62c858f56619b49d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/05/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆角肉末炒蛋": [
   "photos/c2a4ceca3d1c2485.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/10/snake-bean-pork-and-eggs-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "什锦蔬菜肉丝炒面": [
   "photos/e8e7dcd058ecbe7c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/10/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末蛋豆腐": [
   "photos/057e500b2eabeb30.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/09/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜香菇炒包菜": [
   "photos/b4929e48bd38689f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜炒羊肉": [
   "photos/e570ecfa7006d930.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/12/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜虾煎饺": [
   "photos/942fed71b6763da2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/09/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇土豆烧鸡腿": [
   "photos/ee6fe66135ea9f26.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/01/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "油淋芦笋": [
   "photos/f699e6223d4a66f4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/06/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菠菜炒培根蛋": [
   "photos/162307b618bef03d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/04/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "云南芝麻破酥包": [
   "photos/d92c162f6be64eac.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/05/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆粉蒸排骨": [
   "photos/9bcd0838293d0a44.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/blog-post_44.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酸菜笋丝": [
   "photos/e82633a1eda251a2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/01/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇肉松烩日本豆腐": [
   "photos/7a659388ddd5733d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/11/braised-japanese-tofu-with-minced-pork.html"
+  "图片与做法 · 简易食谱"
  ],
  "金枪鱼炒饭": [
   "photos/ccd5dbbff6cbfb77.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/09/tuna-fried-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "青椒肉丝炒粉丝": [
   "photos/31c1e8de82eef3bd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐烧木耳": [
   "photos/72f9406c3f394ad0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/04/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "苦瓜小鱼": [
   "photos/5a20dbe71d19a1e6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/07/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜咸饭": [
   "photos/bbc94b42efc323f2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/11/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白花菜烧鸡": [
   "photos/e0dfcdf8137f2338.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/02/blog-post_40.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芹菜叶豆腐丸": [
   "photos/859eebdbe0d4ed1c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_62.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大蒜松子烩鸡": [
   "photos/190ac458bfa55a5b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/11/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芝麻香葱烙饼": [
   "photos/3917eb2cb50ed439.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "上海青炒鸡丁": [
   "photos/ae96f0ba56f20d37.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/08/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄豆酱炒大芥菜": [
   "photos/6c84f39ffb39644f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/02/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "柳松菇炒猪肉丝": [
   "photos/a3d4e9f9e1d2b798.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/05/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉丝炒面": [
   "photos/ef8bbe758f8a105f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/02/cantonese-fried-noodle-with-shredded.html"
+  "图片与做法 · 简易食谱"
  ],
  "甜面酱大葱炒肉丝": [
   "photos/8bc946b4e828f29b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/02/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜香海带豆芽": [
   "photos/9d828bb66caecc05.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/10/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "柱侯萝卜焖牛腩": [
   "photos/c009da8bfff54181.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/02/blog-post_12.html"
+  "图片与做法 · 简易食谱"
  ],
  "黄瓜凉粉": [
   "photos/846c253e18626d36.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/07/blog-post_7800.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "砂锅鱼头豆腐煲": [
   "photos/1045bdbfd4242133.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/01/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋炒丝瓜": [
   "photos/7484e18524356cde.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_81.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "辣炒竹笋鸡丝": [
   "photos/e85d4a14745cc12e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻酱鸡丝荞麦凉面": [
   "photos/271b6a3af1f57315.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡肉玉米汉堡": [
   "photos/598b2ef1abc41eaf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/06/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸蛋炒黄瓜": [
   "photos/f31af68cb2565295.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/03/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根炒豆芽": [
   "photos/671e4c97fd9f433a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/06/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "丝瓜鲜肉饺": [
   "photos/11a970e8d5f6dbe2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/08/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾仁蒸蛋": [
   "photos/9e0276d0db55cc46.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/12/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "四季豆拌芝麻酱": [
   "photos/c076653e12f3c39c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/11/green-beans-with-sesame-dressing.html"
+  "图片与做法 · 简易食谱"
  ],
  "葱爆猪肉丝": [
   "photos/1717dc08c73f1a1f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/04/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡蛋蔬菜米煎饼": [
   "photos/1ce13a94b11e030a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡翅烧白菜": [
   "photos/d15f8f45903573fe.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/05/4-5-8-10500g600g1212-3-4250g-134114-1.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香豆腐干": [
   "photos/07228f7f40137b75.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐蒜子焖黄花鱼": [
   "photos/1a606cc60b778d19.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/07/braised-yellow-croaker-fish-with-garlic-tofu.html"
+  "图片与做法 · 简易食谱"
  ],
  "蜜红豆包子": [
   "photos/c63681b3212d8819.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/11/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酿豆腐泡粉丝煲": [
   "photos/9f7cf21a3754f6ff.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/12/fried-tofu-stuffed-with-minced-fish-hot.html"
+  "图片与做法 · 简易食谱"
  ],
  "甜椒炒杏鲍菇": [
   "photos/f9c6230864a65f3d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/05/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑胡椒牛肉炒豆芽": [
   "photos/b14d1f31e38074cc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/09/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "煎鸡蛋馒头片": [
   "photos/cf09e6f2c7ac613c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/04/blog-post_32.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山苦瓜炒肉丝": [
   "photos/76d2599341a47f8c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/08/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌皮蛋黄瓜": [
   "photos/5e64e7487712a8be.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄瓜炒肉片": [
   "photos/d848b6919e414dec.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/10/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海南鸡饭": [
   "photos/aadac3526f9bde6a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/06/hainanese-chicken-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "炸豆腐肉丸": [
   "photos/6f9b41ec062cae0b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/10/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇面筋": [
   "photos/43b58026cf66870b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/02/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鳗鱼饭": [
   "photos/02287563f36526a7.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/02/japanese-grilled-eel-rice-bowl.html"
+  "图片与做法 · 简易食谱"
  ],
  "菠菜炒肉片": [
   "photos/4ec7a26788bfefab.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/01/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩国黄瓜泡菜": [
   "photos/db482b20d5f2ce95.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/07/blog-post_45.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉丝炒拉面": [
   "photos/e24552dcbb78db16.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/10/spicy-pork-ramen-noodle-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "法式蘑菇焖鸡肉": [
   "photos/a68520862891bc8f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/10/french-mushroom-chicken.html"
+  "图片与做法 · 简易食谱"
  ],
  "上海酱萝卜": [
   "photos/4e5ab9179ea1e9cf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/12/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "整个番茄饭": [
   "photos/1db9383e9498d236.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/01/whole-tomato-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "炸茄盒": [
   "photos/bc2b7c942e25a7a9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/04/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻油香笋": [
   "photos/f7068a3e53badff3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_77.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜鲜肉水煎包": [
   "photos/eb3c77936bef2506.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/03/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇焖鸡翅": [
   "photos/2ba8bcea4ea3a179.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/08/stewed-chicken-wings-with-black.html"
+  "图片与做法 · 简易食谱"
  ],
  "五香豌豆泥": [
   "photos/4abf67136898b2d3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/08/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼拌荞麦面": [
   "photos/3386901853f9014d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/10/japanese-salmon-soba-noodles.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄午仔鱼": [
   "photos/93f0729ca2f1601a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/06/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冲绳什锦炒苦瓜": [
   "photos/7d750cab36f0fb7e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/09/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "荠菜香菇包": [
   "photos/166d703f647a548f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/06/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐香蒜鸡丁": [
   "photos/caa467b50a46f467.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/08/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焗南瓜蛋饼": [
   "photos/3ab6fee9c4e5d56a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/10/pumpkin-frittata.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜海鲜粥": [
   "photos/19510aa2b4a4ccde.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/09/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡蓉豆腐": [
   "photos/bef3dee4ad1ab88f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/08/blog-post_74.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜炒蛋粉丝": [
   "photos/684ad395cdfbbc0d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜盒子": [
   "photos/6aad5378f45f3f49.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/01/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐烧鱼": [
   "photos/28e6e705a4122da6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "台式泡菜": [
   "photos/6b3340bbb6b38524.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/11/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇菜饭": [
   "photos/a37d19f8832811f9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腐竹蒸排骨": [
   "photos/c8ad4cc354ace46a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "莲藕煎饼": [
   "photos/d7b2474d9d0e078a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/09/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒸冬菜牛肉饼饭": [
   "photos/c72d9d7b3ed507cf.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/02/steamed-beef-mince-on-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "毛豆雪菜炒肉松": [
   "photos/88bc8c1682888713.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/08/stir-fried-green-soy-beans-with-pork.html"
+  "图片与做法 · 简易食谱"
  ],
  "酥炸金针菇": [
   "photos/fb605cf027b47d18.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡蛋葱煎饼": [
   "photos/09c1f4d3bf3a5203.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/05/egg-pancakes-with-scallion.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酿豆腐泡焖冬瓜": [
   "photos/17a59159b7e775fb.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/02/braised-winter-melon-stuffed-tofu-puffs.html"
+  "图片与做法 · 简易食谱"
  ],
  "麻油杏鲍菇": [
   "photos/5be8e4274c05f944.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/08/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芥菜饭": [
   "photos/8ffcbf37436a6e49.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜烧鸡": [
   "photos/f0c1c8465ca386f5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/04/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "胡萝卜炒蛋": [
   "photos/16ced8e12d3956a4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/08/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "章鱼饭": [
   "photos/4bdc86d1e55fa9d5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/09/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "螃蟹粉丝煲": [
   "photos/1b4acb35f6d947d9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/12/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌紫包菜": [
   "photos/e893f9a05bfd216f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/04/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茄子煎饼": [
   "photos/c55e37fb1202b874.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_92.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芹菜炒鸡丝": [
   "photos/ac1ca0b0f97720aa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/04/blog-post_69.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "面筋烧菇": [
   "photos/e58156f72849aa61.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/11/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻油丝瓜面线": [
   "photos/0c8c955fa58b3aca.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒菜脯炒鸡粒": [
   "photos/5cd6c507dbf6f17a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/05/fried-chicken-with-diced-capsicum-dried.html"
+  "图片与做法 · 简易食谱"
  ],
  "番茄烧豆包": [
   "photos/b369aef8fe06f932.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/06/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "免揉平底锅芝麻葱香大饼": [
   "photos/118633e7adee491c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/12/no-knead-sesame-scallion-pan-bread.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "板栗烧鸡": [
   "photos/4a2b753e6ea00442.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/06/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "雪菜炒蛋": [
   "photos/70e24aed481d480f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "免揉免擀韭菜粉丝馅饼": [
   "photos/eeae9b3d8b2a1fa9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/07/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "椒盐鱿鱼": [
   "photos/19a79839de6034d1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/09/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌麻油杏鲍菇": [
   "photos/5ee7b68280e24850.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_99.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜鱼芋头米粉锅": [
   "photos/e2f4453ea8d98dd2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/02/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "莲藕焖排骨": [
   "photos/aed60f2a972c78f6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/11/braised-pork-ribs-lotus.html"
+  "图片与做法 · 简易食谱"
  ],
  "梅子烧南瓜": [
   "photos/d7836239cd113bc4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/06/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄金枪鱼冷面": [
   "photos/c50bba7e6376140b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/08/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菠菜炒牛肉": [
   "photos/e3682744e73ee76b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐野菜丸子": [
   "photos/142e5cf93222b86f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/09/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄金枪鱼意大利面": [
   "photos/3466c1251714830d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/06/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末炒四季豆": [
   "photos/e1c4479014b992ae.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/12/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "塔香茄子": [
   "photos/e62817a4dccff9e1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "文蛤番茄意大利面": [
   "photos/e5477b720ee10b29.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/08/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末炒酸菜": [
   "photos/1fbc491320aa784c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/04/blog-post_94.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焖香菇": [
   "photos/fbc5f5cf06c886d7.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/12/braised-shiitake-mushrooms-in-oyster.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜汁鸡肉意大利粉": [
   "photos/94f3a4e2bd1c6a6f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/10/pasta-chicken-in-creamy-pumpkin-sauce.html"
+  "图片与做法 · 简易食谱"
  ],
  "照烧豆腐鸡肉饼": [
   "photos/8838cec9e340f694.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/03/teriyaki-chicken-patties.html"
+  "图片与做法 · 简易食谱"
  ],
  "清炒豆芽": [
   "photos/270dd1a569b21e83.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/02/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大蒜鸡意大利面": [
   "photos/8a8ec5722d1c6c3e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/05/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "木耳烧鸡": [
   "photos/d60a04966af69532.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/08/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆豉焖苦瓜": [
   "photos/950d865a226a55c5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/04/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜培根意大利面": [
   "photos/63a8d665f372dee3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆腐猪肉煎饼": [
   "photos/cf5bf9c38a353a6e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/08/tofu-pork-mince-cakes.html"
+  "图片与做法 · 简易食谱"
  ],
  "粉蒸南瓜": [
   "photos/496460dcd8be4f83.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "墨鱼意大利面": [
   "photos/065d582b8da70e6b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/02/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "毛豆炒鸡丁": [
   "photos/e89910b8d56d1556.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/05/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜香菇烧蒲瓜": [
   "photos/cf422c11e3716e68.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/09/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "山药牛奶鸡蛋烙饼": [
   "photos/a4137009f78a0f83.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/01/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芹菜炒牛肉": [
   "photos/10cdb5716a93d081.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆豉萝卜干小炒": [
   "photos/dce03551bed9c153.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/05/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "排骨芋头糙米粥": [
   "photos/663d8a9bb529de8c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/09/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "彩椒鸡丝": [
   "photos/8105e12a53b8780c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2008/01/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄煮蛋": [
   "photos/6544d6504b68479f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/05/tomato-with-eggs.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜韭菜芝麻烤饼": [
   "photos/e1856a08ad7acabf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/10/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒炒肉丝": [
   "photos/9258fe8dff9edbb9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/05/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "四季豆粉丝条": [
   "photos/ee76ca3ec1231b72.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/12/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "樱花虾芋头香芹粥": [
   "photos/829ae8af060bdcc6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/01/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豆干炒肉丝": [
   "photos/92198c2d92e16279.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腐竹尖椒": [
   "photos/9cf3ee90368368d3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/07/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "冲绳金枪鱼拌炒面线": [
   "photos/a136c009d5417bbf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒洋葱回锅肉": [
   "photos/db8375c318e35bcf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/09/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "素烩香菇": [
   "photos/51aa123096a6813f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/01/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "牛奶玉米煎饼": [
   "photos/6227a0279007a25d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焗泡菜鸡翅": [
   "photos/25f084ce4bfedb44.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/06/baked-kimchi-chicken-wings.html"
+  "图片与做法 · 简易食谱"
  ],
  "蒜香红薯叶": [
   "photos/fc716aff65e04335.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/07/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油玉米饭": [
   "photos/6724d7cd68fc22b6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/09/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腌笃鲜": [
   "photos/d9d5bc5178a74b87.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2013/11/blog-post_8953.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "空心菜梗炒豆干": [
   "photos/0a825f7904955f1b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/12/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "肉末南瓜": [
   "photos/0ff63cac54a8c8d2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/08/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "梅子烧苦瓜": [
   "photos/efa361c412d63024.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/08/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香菇鸡丝烩豆包": [
   "photos/05d9284cc8cf3540.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/09/braised-chicken-with-beancurd-parcels.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌酸辣土豆": [
   "photos/1e4741e9323434fc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/06/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "培根炒蒜苔": [
   "photos/5dd2e8fca26dc446.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/02/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "醋溜白菜": [
   "photos/1c537c9737e7ed25.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/03/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜肉末": [
   "photos/0dff208f6b7a599e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/09/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三丝鸡蛋炒粉丝": [
   "photos/df6585d82777d125.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/03/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "洋葱烧豆腐肉饼": [
   "photos/359fa3cd282ceaf1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/05/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌糖醋木耳": [
   "photos/d02c612aff422714.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/06/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑椒蘑菇炒牛肉": [
   "photos/a208becd0f39d430.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/09/mushroom-beef-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "油淋蒜香秋葵": [
   "photos/7f291ab239914620.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/07/blog-post_71.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酥炸豆腐鱼": [
   "photos/933b67e998dc8636.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/03/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜香炒蘑菇": [
   "photos/68fc3f4ed77d683a.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/08/stir-fried-mushroom-with-garlic-butter.html"
+  "图片与做法 · 简易食谱"
  ],
  "鱼香茄子煲": [
   "photos/82570dca450e83db.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/09/spicy-eggplants-with-minced-pork-in.html"
+  "图片与做法 · 简易食谱"
  ],
  "茄子生姜烧": [
   "photos/503f6dc3d9d26d9c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/06/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "泡菜炒鸡块": [
   "photos/5f5f961aef309544.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/11/kimchi-chicken-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "辣椒爆炒萝卜干": [
   "photos/7b97e103349149c4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/07/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黄瓜炒肉丝": [
   "photos/66a7678970998cd4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "皮蛋拌剥皮辣椒": [
   "photos/444df3702637ea46.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/06/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "甜醋茄子炒鸡肉": [
   "photos/9bf8724194f9203d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/10/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芥末凉笋": [
   "photos/1bdf586ba0c0cdd3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜烧鸡翅": [
   "photos/f8ede25fb8752a4a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/09/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒜拌黄瓜": [
   "photos/7a837bd8878c4f60.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/08/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青椒炒客家咸猪肉": [
   "photos/59188a2e27f9ba62.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/01/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "清炒胡萝卜": [
   "photos/d343660876fb7e67.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_36.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "西兰花炒鱼柳": [
   "photos/ad241591ea4d54ee.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/06/stir-fried-broccoli-with-fish-fillet.html"
+  "图片与做法 · 简易食谱"
  ],
  "凉拌毛豆荚": [
   "photos/9aa15d6b97ee21fc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/04/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "绿竹笋烧鸡": [
   "photos/eaf9a5be11964476.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/08/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "素豆角卷": [
   "photos/e41056e2bd50e295.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/06/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白萝卜炒肉片": [
   "photos/f8ea314678dd15c2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/03/blog-post_81.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻辣黄瓜洋菜条": [
   "photos/400f4a972e620ab9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/06/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蒸小米鸡肉丸子": [
   "photos/cd53814f440b1e2c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香醋炒甜椒": [
   "photos/f8032d56fc9bedcf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/09/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜粉丝煮肉丸": [
   "photos/d77c9871cd45c70c.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/06/meat-balls-with-bok-choy-and-vermicelli.html"
+  "图片与做法 · 简易食谱"
  ],
  "素酸辣汤": [
   "photos/29165043df6c6ac0.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2018/07/vegetarian-hot-and-sour-soup.html"
+  "图片与做法 · 简易食谱"
  ],
  "黄豆酱蒸鸡": [
   "photos/707fc2877e672eb3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/01/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "四季豆炒面肠": [
   "photos/526cb0c02f11218c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/10/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白萝卜炒肉丝": [
   "photos/2cabc7ed46b9466c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/04/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑胡椒炒茭白鸿喜菇": [
   "photos/81cb61d8fab507c9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_80.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "豉油鸡腿": [
   "photos/5d44f0856b90ca3a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/04/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白芦笋佐蜂蜜芥末青葱酱": [
   "photos/efea085889176c2b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/11/blog-post_5.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青辣椒炒鸡丁": [
   "photos/f36eaf4cb3a7a54b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/01/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鱼香桂竹笋": [
   "photos/e0e73a38b89ac61e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/05/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "麻辣口水鸡": [
   "photos/c6f34d1b1b37c0f3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式泡菜拌萝卜": [
   "photos/ade862f22d6b9de9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/01/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红烧羊肉": [
   "photos/802b95e5949d8007.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油香菇炒青椒": [
   "photos/7aea0f9308e8be17.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/01/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蟹管肉炒蛋": [
   "photos/2b5f2e6ef00dfa1f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海带芽炒包菜": [
   "photos/702af2ab67f00d6e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_25.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "文蛤煎蛋": [
   "photos/9449593f7a4fec35.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/12/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "腐竹炒青花笋": [
   "photos/217e5ec937e8bfc3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/02/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜山药炒牛肉": [
   "photos/e6e8877cb78ffae2.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/05/stir-fried-chinese-yam-beef.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜鸡蛋沙拉": [
   "photos/0bde5d388f888c8c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/11/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酱烧鲜鱼": [
   "photos/536480307269c30f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "凉拌豆芽海带芽": [
   "photos/2386ce3d8955a89d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/03/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "炒螃蟹": [
   "photos/37cb534061aa2730.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/10/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "醋拌洋葱海带芽": [
   "photos/dddbab3d2c8c8a55.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/11/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "焗香草脆皮三文鱼": [
   "photos/1cbe69da392dd134.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/09/baked-salmon-herb-crust.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式凉拌洋葱黄瓜": [
   "photos/4cfc98851e415013.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/05/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "避风塘炒虾": [
   "photos/dfc9242ad5e0196a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "玉米鸡蛋沙拉": [
   "photos/08704623a38ded8d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/08/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "龙须菜炒鸡丝": [
   "photos/cdbd617271b371f5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/05/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式凉拌黄豆芽": [
   "photos/acea40a78d225505.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/06/blog-post_59.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "菠萝子姜虾仁": [
   "photos/241a5d0abe90217d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/03/pineapple-ginger-prawns.html"
+  "图片与做法 · 简易食谱"
  ],
  "味噌豆腐四季豆": [
   "photos/c128b3a8389b3fa8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/10/miso-tofu-green-beans.html"
+  "图片与做法 · 简易食谱"
  ],
  "焗盐香鸡": [
   "photos/522f35aa7c40a77f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/01/baked-chicken-spicy-salt.html"
+  "图片与做法 · 简易食谱"
  ],
  "奶油香蒜玉米笋": [
   "photos/8e2eefca160b35f7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/10/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红曲酱烧排骨": [
   "photos/a6ce513ee5f00439.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/11/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青菜芋头糊": [
   "photos/39a670278562c927.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/03/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "土豆炒肉丝": [
   "photos/445c711f81756dbf.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/02/blog-post_11.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油芦笋炒蛋": [
   "photos/314f7ebdc8ab8662.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜猪扒": [
   "photos/7d5eb6a34659bb78.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2013/04/pumpkin-pork-chop.html"
+  "图片与做法 · 简易食谱"
  ],
  "牛奶南瓜煮": [
   "photos/83b8c508a1466eac.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/05/blog-post_65.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "香草咸猪肉": [
   "photos/60ee7ce7a7a7a2a4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芦笋沙拉": [
   "photos/6c51180200b9cbac.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/06/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐葱牛肉": [
   "photos/883f8cd7330ac546.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/06/blog-post_88.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "油醋胡萝卜洋葱沙拉": [
   "photos/d9149f093917a257.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/05/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咸水鸭": [
   "photos/d897dcefee3305f3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/07/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红烧豆腐": [
   "photos/64e3fd35254540d2.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2019/07/braised-tofu.html"
+  "图片与做法 · 简易食谱"
  ],
  "西芹炒鱼柳": [
   "photos/e1e14e5264a2fba6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2019/01/celery-fish-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "沙拉凉笋": [
   "photos/8d19d420d59dff9f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/07/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "酱油排骨": [
   "photos/90c1c6b549fb2cc5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/08/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红咖喱南瓜": [
   "photos/d5df2553fda310e6.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/10/pumpkin-green-bean-red-curry.html"
+  "图片与做法 · 简易食谱"
  ],
  "家常红烧牛腩": [
   "photos/54ca47621865acd5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/06/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐曲烧南瓜": [
   "photos/c5e31624740898d9.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/08/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "白菜牛肉馅饼": [
   "photos/6d354d5308751d1f.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/07/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "海带芽蒸蛋": [
   "photos/25c172bdfcf8c22b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post_7.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "洋葱牛肉馅饼": [
   "photos/afa8f7e52abd89e6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/09/chinese-onion-beef-pie.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式炖土豆": [
   "photos/d643b07c3b30da25.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/03/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜猪肉馅饼": [
   "photos/d997e6a52b1277f3.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/11/pan-fried-buns-with-chives-and-minced.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式辣豆腐": [
   "photos/269fa27a4a1fc320.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/03/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糯米炖鸡": [
   "photos/824c30bb9596e2c7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/11/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "沙茶烤豆腐": [
   "photos/c1907ed3af8b51d7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2025/10/blog-post_31.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "牛肉馅饼": [
   "photos/adf933b407dc3adf.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2009/10/pan-fried-buns-with-minced-beef.html"
+  "图片与做法 · 简易食谱"
  ],
  "南瓜番薯希腊芝士批": [
   "photos/fc63064e67fc28bf.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/10/pumpkin-sweet-potato-feta-pie.html"
+  "图片与做法 · 简易食谱"
  ],
  "香菇蒸鸡饭": [
   "photos/25b47c8dc9c87988.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/02/steamed-chicken-shiitake-mushroom-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式泡菜奶酪煎饼": [
   "photos/0d4de27539022add.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/11/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜鲜肉馅饼": [
   "photos/4cf64dfec771af24.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/12/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式纯素辣白菜": [
   "photos/eb3a45c6ae8b6ba7.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/10/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "番茄肉丝烩饭": [
   "photos/610b8546541e0131.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/03/blog-post_29.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "包菜沙拉": [
   "photos/f8b2b45d0d4ae2fc.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/10/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "糙米炖鸡": [
   "photos/9df64c49339b6aa4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2017/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式煎西葫芦饼": [
   "photos/0acf2a54db360af0.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/12/blog-post.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韭菜鸡蛋饺子": [
   "photos/9b8712e2f47f1ab1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/12/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芥菜烩蛋饺": [
   "photos/36c4299c9799f007.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2012/01/blog-post_21.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡翅煎饺": [
   "photos/c3323adf14e06780.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/03/chicken-wings-dumplings.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "梅干菜鲜肉馅饼": [
   "photos/99c8aac86bcddee5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/08/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "火腿通粉": [
   "photos/d95b838f95b9fb30.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/12/macaroni-soup-with-ham.html"
+  "图片与做法 · 简易食谱"
  ],
  "鲜虾馄饨": [
   "photos/b0c5d1b3cb029da1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2020/06/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜虾葱肉煎饺": [
   "photos/dc88acfe643d1747.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/11/blog-post_28.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "空心菜梗炒嫩滑鸡肉片": [
   "photos/5684c6069a1701f4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/10/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "三文鱼青瓜卷配酱油汁": [
   "photos/7899a23592a59887.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2011/11/soy-sauce-salmon-rolls.html"
+  "图片与做法 · 简易食谱"
  ],
  "土豆金枪鱼沙拉": [
   "photos/ab35ddff4c39f6f2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/09/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "洋葱金枪鱼黄瓜沙拉": [
   "photos/69bd572ff5334de8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/07/blog-post_6.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾米焖芋头": [
   "photos/7b03ceb4e42e79fa.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/05/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "金枪鱼拌苦瓜": [
   "photos/341383f5f6c217a2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/08/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "味噌蚝菇猪肉片": [
   "photos/3e16a3cae1eaa1a8.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/08/miso-mushroom-pork.html"
+  "图片与做法 · 简易食谱"
  ],
  "椰奶芋头排骨煲": [
   "photos/cb974c583662f856.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/01/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "八宝菠菜": [
   "photos/7580a363d11a41e4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/01/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "罗马花菜炒培根": [
   "photos/0009e0d66f7de924.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/03/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶油洋葱猪肉卷": [
   "photos/a13e84d19ec5868d.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2010/12/%E5%BF%8C%E5%BB%89%E6%B4%8B%E8%94%A5%E8%B1%AC%E8%82%89%E5%8D%B7%E7%94%A8%E9%87%91%E5%AF%B6%E6%B9%AF%E5%87%BA%E5%A5%BD%E8%8F%9C-pork-rolls-with-creamy.html"
+  "图片与做法 · 简易食谱"
  ],
  "胡萝卜蟹肉棒沙拉": [
   "photos/c71c9a505864294c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/02/blog-post_19.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式蛤蜊豆腐煲": [
   "photos/1a96de3792b1347d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/01/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾胶蒸酿豆腐": [
   "photos/c16d2b21f682dc71.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/10/qsteamed-to-fu-with-minced-shrimp.html"
+  "图片与做法 · 简易食谱"
  ],
  "大蒜奶油烤三文鱼头": [
   "photos/23b111379b70a7c3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2007/12/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "蟹味棒生菜沙拉": [
   "photos/6aa78e9b3cb490e5.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/04/blog-post_10.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "百里香大蒜烤全鸡": [
   "photos/ed44645c7e3a8130.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/12/blog-post_23.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "大头菜牛奶鸡肉煮": [
   "photos/d7b964cef4bddb61.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/11/blog-post_16.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式泡菜炒猪肉": [
   "photos/e04b0a7001141f36.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/08/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式泡菜牛肉锅": [
   "photos/e4f401e49e3a2903.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/06/blog-post_4.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咖喱番茄鱼": [
   "photos/b946a41769fa162e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/09/fish-tomato-curry.html"
+  "图片与做法 · 简易食谱"
  ],
  "串烧虾仁苹果醋汁": [
   "photos/f14ed462219183e2.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2017/05/prawn-skewers-with-apple-cider.html"
+  "图片与做法 · 简易食谱"
  ],
  "肉末烧芋头": [
   "photos/e7d9944e6b31b32e.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/01/blog-post_13.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芦笋炒鲜干贝": [
   "photos/4d23ceb0a7b46045.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/04/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咖喱粉丝虾碌煲": [
   "photos/b8ffbd887ac0285e.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/12/curry-prawns-with-vermicelli-hot-pot.html"
+  "图片与做法 · 简易食谱"
  ],
  "酪梨金枪鱼沙拉": [
   "photos/b59b224bb36efadd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/09/blog-post_30.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咖喱番茄鸡": [
   "photos/33171cc6c0afaed0.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2012/10/curry-chicken-and-tomato.html"
+  "图片与做法 · 简易食谱"
  ],
  "咖喱番茄虾": [
   "photos/c2b88f3e1bab6f70.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/06/prawn-and-tomato-curry.html"
+  "图片与做法 · 简易食谱"
  ],
  "芋头焖排骨": [
   "photos/aea6de6096764b10.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/10/braised-pork-ribs-taro.html"
+  "图片与做法 · 简易食谱"
  ],
  "沙爹牛肉粉丝煲": [
   "photos/7af216f5d19471bb.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2016/05/satay-beef-vermicelli-noodles.html"
+  "图片与做法 · 简易食谱"
  ],
  "鲜蔬烤鲈鱼": [
   "photos/0720fda1d9f874d6.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/06/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "咖喱萝卜鱼蛋": [
   "photos/88ed9e26f4fedc8f.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/07/curry-fish-balls-radish.html"
+  "图片与做法 · 简易食谱"
  ],
  "椰奶芋头烧鸡": [
   "photos/ee8269159966ff8a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2016/07/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "青花笋炒肉片": [
   "photos/8cb7531c211fd913.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/03/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐柠檬奶油烤鱼": [
   "photos/57adf0ac1dc99e89.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/07/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "葱油豆豉蒸金钱鱼": [
   "photos/c8b299eac8c03406.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/09/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "盐煎松阪猪佐芝麻酱": [
   "photos/5645d9e85ccec0b4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_22.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式萝卜焖牛肋骨": [
   "photos/2170fa3fa2b8eff7.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/01/korean-braised-beef-short-ribs.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式辣椒鸡丁": [
   "photos/e0f21c7c6bde7ad3.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/09/korean-chilli-chicken-stir-fry.html"
+  "图片与做法 · 简易食谱"
  ],
  "土豆火腿沙拉": [
   "photos/0a9c8d0202d2dbcd.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2023/05/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "茭白炒花枝卷": [
   "photos/83dd6be80756aa01.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2018/06/blog-post_8.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鲜蚵丝瓜": [
   "photos/05cf4ca5549ef978.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/06/blog-post_9.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "虾仁芋头饭": [
   "photos/86bf36c04442ac18.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/02/prawns-taro-rice.html"
+  "图片与做法 · 简易食谱"
  ],
  "蕉叶糯米红豆粽": [
   "photos/424321fd09886d98.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2026/06/blog-post_18.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "竹笋豆皮炊饭": [
   "photos/60e84b2e721d4da1.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2014/04/blog-post_20.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "文蛤蒸蛋": [
   "photos/6ecf35c9b7f73dd8.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/06/blog-post_5935.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芋头米粉": [
   "photos/edb2e6c45147ec31.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2010/10/blog-post_17.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡丝蘑菇汁意大利粉": [
   "photos/67232e943446cf78.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/12/pasta-with-creamy-chicken-mushroom.html"
+  "图片与做法 · 简易食谱"
  ],
  "芋头炒米粉": [
   "photos/8b7231a95d75e54b.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/01/blog-post_2.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "南瓜虾仁意大利饭": [
   "photos/ad9a425b2d461198.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2015/11/pumpkin-prawn-risotto.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式南瓜糯米粥": [
   "photos/fed622bba8192b48.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2019/05/blog-post_12.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "芋头葱煎饼": [
   "photos/93b2ceaeaa009941.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2009/09/blog-post_5374.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "鸡肉蔬菜炊饭": [
   "photos/6a726375e72b5f4c.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2015/06/blog-post_39.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "烤鸭卷饼": [
   "photos/f8fd601c3a8b99d2.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/05/blog-post_14.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "萝卜炊饭": [
   "photos/40fe39f8ec145649.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/02/blog-post_7731.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "毛豆炊饭": [
   "photos/cc5adb5271dfe4d4.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2011/04/blog-post_27.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "红酒牛肉意大利粉": [
   "photos/cd8e022ad8b01a25.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2008/12/spaghetti-bolognese.html"
+  "图片与做法 · 简易食谱"
  ],
  "韩式奶酪泡菜饭": [
   "photos/5c03ee0dfa0b49d3.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/05/blog-post_3.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "奶酪红薯饼": [
   "photos/824ccad99f2c9603.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2021/10/blog-post_24.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "黑芝麻豆浆馒头": [
   "photos/b23282481ce2ed2a.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2024/04/blog-post_26.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式茄子焖饭": [
   "photos/8235692cc97b7d2d.webp",
-  "图片与做法 · Carol 自在生活",
-  "https://caroleasylife.blogspot.com/2022/05/blog-post_15.html"
+  "图片与做法 · Carol 自在生活"
  ],
  "韩式炒粉丝": [
   "photos/2309ff583befd943.webp",
-  "图片与做法 · 简易食谱",
-  "https://www.christinesrecipes.com/2014/07/korean-stir-fried-noodles.html"
+  "图片与做法 · 简易食谱"
  ]
 };
 const previousIds = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,129,null,null,null,133,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,804,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,122,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,295,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,139,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,155,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,573,null,null,null,null,null,null,null,816,null,null,null,null,null,null,null,null,402,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,150,null,null,null,null,null,null,null,null,null,null,null,398,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,255,null,365,null,null,null,null,null,null,null,null,null,null,null,null,566,null,144,null,null,null,null,null,null,null,null,null,null,null,308,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,647,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,727,null,null,673,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,149,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,364,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null];

@@ -1,5 +1,5 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v7";
+const key = prefix + "v8";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",

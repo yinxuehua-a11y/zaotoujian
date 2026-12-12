@@ -278,18 +278,16 @@ dialog .cover img {display:block;width:100%;height:auto;max-height:48dvh;object-
 }
 .inside .row>h2 {margin-right:10px}
 .inside>.row:first-child {margin-bottom:18px}
-.inside a {color:#99361d;text-underline-offset:4px}
-.inside .source-link {
-  display:block;
-  padding:14px 0;
-  font-weight:600;
-  background:#fff4e8;
-  text-align:center;
-  text-decoration:none;
-  border-radius:12px;
-  margin:10px 0 16px;
+
+.inside .pantry {
+  margin: 10px 0 20px;
+  line-height: 1.85;
+  color: #504435;
+  overflow-wrap: anywhere;
 }
-.inside p a {font-size:14px}
+.method { padding: 0; margin: 8px 0; list-style: none; }
+.method .step > div { min-width: 0; overflow-wrap: anywhere; }
+.credit { display: block; color: var(--mute); margin-top: 18px; }
 .photo {
   position: absolute;
   left: 50%;
