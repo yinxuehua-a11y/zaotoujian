@@ -1,5 +1,5 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v6";
+const key = prefix + "v7";
 const root = new URL("./", self.location.href);
 const files = [
   "index.html",
@@ -35,7 +35,6 @@ const files = [
   "pot192.png",
   "pot512.png",
   ...Array.from({ length: 13 }, (_, i) => "food" + i + ".webp"),
-  ...Array.from({ length: 6 }, (_, i) => "ing" + i + ".webp"),
 ];
 const urls = files.map((f) => new URL(f, root).href);
 self.addEventListener("install", (e) =>
@@ -62,11 +61,16 @@ self.addEventListener("fetch", (e) => {
   u.search = "";
   u.hash = "";
   const ref = u.href === root.href ? urls[0] : u.href;
-  if (!urls.includes(ref)) return;
+  const photo = ref.startsWith(new URL("photos/",root).href) && ref.endsWith(".webp");
+  if (!urls.includes(ref) && !photo) return;
   e.respondWith(
     (async () => {
-      const cached = await (await caches.open(key)).match(ref);
-      return cached || fetch(e.request);
+      const cache = await caches.open(key);
+      const cached = await cache.match(ref);
+      if (cached) return cached;
+      const response = await fetch(e.request);
+      if (photo && response.ok) await cache.put(ref, response.clone()).catch(() => {});
+      return response;
     })(),
   );
 });

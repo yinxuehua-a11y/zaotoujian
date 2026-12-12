@@ -32,14 +32,14 @@ const dialog = document.querySelector("dialog"),
   colors = ["#bb462a", "#658341", "#d08b24", "#9B6741"];
 function read(k, d) {
   try {
-    return JSON.parse(localStorage.getItem("zao:" + k)) ?? d;
+    return JSON.parse(localStorage.getItem("zao:photos202612:" + k)) ?? d;
   } catch {
     return d;
   }
 }
 function write(k, v) {
   try {
-    localStorage.setItem("zao:" + k, JSON.stringify(v));
+    localStorage.setItem("zao:photos202612:" + k, JSON.stringify(v));
   } catch {
     message("无法保存到本机，关闭页面后记录会丢失");
   }
@@ -69,6 +69,17 @@ tags.forEach((fl, i) => {
       : "家常菜";
   recipes[i][9] = fl;
 });
+// The previous public catalogue used different IDs. Keep only name matches.
+try {
+  if (location.protocol !== "file:" && read("fav", null) === null) {
+    const ids = JSON.parse(localStorage.getItem("zao:fav") || "[]");
+    for (const k of ["guests", "taste", "withStaple"]) {
+      const value = localStorage.getItem("zao:" + k);
+      if (value !== null) write(k, JSON.parse(value));
+    }
+    write("fav", ids.map(id => previousIds[id]).filter(Number.isInteger));
+  }
+} catch {}
 const flavors = ["清淡", "咸鲜", "酸甜", "香辣", "清甜"];
 let taste = read("taste", "不限");
 const options = (label, items) =>
@@ -76,7 +87,7 @@ const options = (label, items) =>
   label +
   "</option>" +
   items.map((x) => "<option>" + x + "</option>").join("");
-$("area").innerHTML = options("全部菜系", [
+$("area").innerHTML = options("菜系或来源", [
   ...new Set(recipes.map((x) => x[8])),
 ]);
 $("flavor").innerHTML = options("全部口味", flavors);
@@ -85,12 +96,14 @@ let withStaple = read("withStaple", false);
 const sets = categories
   .map((_, k) => k)
   .map((k) => recipes.map((r, i) => i).filter((i) => category(i) === k));
-function candidates(k, other = [], old = -1) {
-  let list = sets[k].filter((i) => i !== old);
-  let preferred = list.filter((i) => recipes[i][9] === taste);
+function candidates(k, other, excluded = []) {
+  let list = sets[k].filter(i => !other.includes(i) && !excluded.includes(i));
+  let preferred = taste==="不限" ? [] : list.filter((i) => recipes[i][9] === taste);
   if (preferred.length) list = preferred;
-  else if (taste !== "不限")
-    list = list.filter((i) => recipes[i][9] !== "香辣");
+  else if (taste !== "不限") {
+    const mild = list.filter((i) => recipes[i][9] !== "香辣");
+    if (mild.length) list = mild;
+  }
   let used = other
     .flatMap((i) => parse(recipes[i][4]).map((x) => x.name))
     .filter((n) => !["小葱", "姜", "蒜", "葱", "干辣椒", "小米椒"].includes(n));
@@ -99,11 +112,27 @@ function candidates(k, other = [], old = -1) {
   );
   return diff.length ? diff : list;
 }
-function menuFor(d) {
-  let ids = [],
-    n = d - firstDay;
-  for (let k = 0; k < (withStaple ? 4 : 3); k++) {
-    let choices = candidates(k, ids);
+// Alternate meat and vegetables. Soup counts as a dish, staple is optional.
+function menuFor(d, keep = [], shuffle = false) {
+  const slots = Array.from({length: Math.max(2, guests)}, (_, i) => i % 2);
+  if (guests >= 2) slots.push(2);
+  else if (!shuffle) {
+    const side = keep.find(id => recipes[id] && [1,2].includes(category(id)));
+    if (side !== undefined) slots[1] = category(side);
+  }
+  if (withStaple) slots.push(3);
+  const pools = categories.map((_, k) =>
+    [...new Set(keep)].filter(id => Number.isInteger(id) && recipes[id] && category(id) === k)
+  );
+  const ids = slots.map(k => shuffle ? undefined : pools[k].shift());
+  const n = d - firstDay;
+  slots.forEach((k, i) => {
+    if (ids[i] !== undefined) return;
+    const choices = candidates(k, ids.filter(Number.isInteger), shuffle ? keep : []);
+    if (shuffle) {
+      ids[i] = choices[Math.floor(Math.random() * choices.length)];
+      return;
+    }
     let start =
       k === 1 ? choices.indexOf(55) : k === 2 ? choices.indexOf(19) : 0;
     let pos =
@@ -111,17 +140,14 @@ function menuFor(d) {
         n * (choices.length > 9 ? [11, 7, 13, 5][k] : 1) +
         Math.floor(n / 27) * (k + 1)) %
       choices.length;
-    ids.push(choices[(pos + choices.length) % choices.length]);
-  }
+    ids[i] = choices[(pos + choices.length) % choices.length];
+  });
   return ids;
 }
 let today = day(),
   saved = read("menu", {}),
-  menu =
-    saved.day === today && saved.ids?.length === (withStaple ? 4 : 3)
-      ? saved.ids
-      : menuFor(today),
   guests = read("guests", 2),
+  menu = menuFor(today, saved.day === today && Array.isArray(saved.ids) ? saved.ids : []),
   fav = read("fav", []),
   checked = saved.day === today ? read("checked", []) : [],
   tab = 0,
@@ -150,31 +176,12 @@ function members() {
     "</button>"
   );
 }
-const dishPhotos = {"洋葱炒鸡蛋":"onion","菠菜炒鸡蛋":"spinach"};
 function photo(id) {
-  const source = sourceRecipes[recipes[id][0]];
-  if (source) return '<img alt="'+recipes[id][0]+'" src="'+source[0]+'" style="width:100%;height:100%;object-fit:cover">';
-  const file = dishPhotos[recipes[id][0]];
-  if (file) return '<img alt="'+recipes[id][0]+'" src="'+file+'.jpg" style="width:100%;height:100%;object-fit:cover">';
-  if (id >= firstNew) {
-    let tiles = recipes[id][11].slice(0, 3).map((n) =>
-      '<span class="ingredient-tile" style="background-image:url(ing' +
-      Math.floor(n / 16) + '.webp);background-position:' +
-      (n % 4) * 100 / 3 + '% ' +
-      Math.floor((n % 16) / 4) * 100 / 3 + '%"></span>',
-    );
-    return '<span class="illustrated" aria-hidden="true">' +
-      tiles.join('') + '<span class="image-note">食材示意</span></span>';
-  }
-  return (
-    '<span class="photo" style="background-image:url(food' +
-    Math.floor(id / 9) +
-    ".webp);background-position:" +
-    (id % 3) * 50 +
-    "% " +
-    Math.floor((id % 9) / 3) * 50 +
-    '%"></span>'
-  );
+  const name = recipes[id][0];
+  const file = (id >= firstNew ? dishPhotos : sourceRecipes)[name]?.[0];
+  if (file) return `<img alt="${name}" src="${file}">`;
+  const pos = (id % 3) * 50 + "% " + Math.floor((id % 9) / 3) * 50 + "%";
+  return `<span class="photo f${Math.floor(id / 9)}" style="background-position:${pos}"></span>`;
 }
 function card(id) {
   let [title, time, level] = recipes[id],
@@ -212,18 +219,19 @@ function card(id) {
       : '<button class="swap" aria-label="更换' +
         title +
         '" data-swap="' +
-        cat +
+        menu.indexOf(id) +
         '">' +
         ico("change", 16) +
         "换一道</button>") +
     '</div><div class="meta">' +
-    ico("clock", 16) +
+    (id>=117 ? [recipes[id][12],...recipes[id][4].split(" ").slice(0,2)].filter(Boolean).join(" · ") :
+ico("clock", 16) +
     time +
     ' 分钟<i class="sep"></i>' +
     ico("chef", 17) +
     level +
     '<i class="sep"></i>' +
-    recipes[id][9] +
+    recipes[id][9]) +
     '</div><button class="tutorial" data-open="' +
     id +
     '">' +
@@ -241,14 +249,15 @@ function renderCards(reset = false) {
         return (
           (!$("onlyNew").checked || i >= firstNew) &&
           (!filter ||
-            (filter === categories.length + 1 && r[1] <= 15) ||
+            (filter === categories.length + 1 && r[1] != null && r[1] <= 15) ||
             filter === category(i) + 1) &&
           (!$("area").value || r[8] === $("area").value) &&
           (!$("flavor").value || r[9] === $("flavor").value) &&
-          [r[0], r[4], r[5], r[8], r[9]].join(" ").includes(q)
+          [r[0], r[4], r[5], r[8], r[9], r[12]].join(" ").includes(q)
         );
       });
-  document.getElementById("cards").classList.toggle("four", !tab && withStaple);
+  $("cards").classList.toggle("four", !tab && [4,8].includes(menu.length));
+  $("cards").classList.toggle("two", !tab && menu.length === 2);
   if (tab) $("matches").textContent = "显示 " + Math.min(visibleLimit, list.length) + " / " + list.length + " 道";
   $("loadMore").hidden = !tab || list.length <= visibleLimit;
   $("cards").innerHTML =
@@ -262,12 +271,14 @@ function renderCards(reset = false) {
       '</p><button class="primary" data-tab="1">浏览全部菜谱</button></div>';
 }
 function parse(s) {
-  return s.split(" ").map((v) => {
+  return s.trim().split(/\s+/).filter(Boolean).map((v) => {
+    if (!/\d/.test(v)) return {name:v,n:0,unit:"按原方"};
     let [, name, n, unit] = v.match(/^([^0-9]+)([0-9]+)(.+)$/);
     return { name, n: Number(n), unit };
   });
 }
 function quantity({ n, unit }) {
+  if(unit==="按原方")return unit;
   let a = (n * guests) / 2;
   return (
     (["个", "朵", "瓣", "条", "张"].includes(unit) && a % 1
@@ -350,6 +361,9 @@ function render() {
     .querySelectorAll("nav button")
     .forEach((b, i) => b.classList.toggle("on", tab === i));
   document.querySelector(".people").innerHTML = members();
+  $("menuCount").hidden = !!tab;
+  $("menuCount").textContent = guests + " 人 · " + (menu.length - Number(withStaple)) + " 道菜" +
+    (withStaple ? " ＋ 1 道主食" : "");
   $("shuffle").hidden = !!tab;
   $("pick").hidden = !!tab;
   $("staple").hidden = !!tab;
@@ -392,6 +406,24 @@ function show(id) {
   let [name, time, level, desc, main, extras, steps, tip] = recipes[id],
     liked = fav.includes(id),
     scroll = dialog.open ? document.getElementById("detail").scrollTop : 0;
+  const action = menu.includes(id) ? "已在今日菜单 · 返回"
+    : category(id) === 3 && !withStaple ? "加入今日菜单，添加主食"
+    : "加入今日菜单，替换一道" + categories[category(id)];
+  if (id >= firstNew) {
+    const r = recipes[id], p = dishPhotos[name];
+    const msc = "https://home.meishichina.com/recipe-" + r[13] + ".html";
+    const link = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+    $("detail").innerHTML = `<div class="cover">${photo(id)}</div>
+      <div class="inside"><div class="row"><h2>${name}</h2>
+        <button data-fav="${id}">${liked ? "已收藏" : "收藏"}</button></div>
+        <h3>主要食材</h3><p>${main.split(" ").join("、")}</p>
+        <a class="source-link" target="_blank" rel="noopener" href="${r[14] || msc}">联网查看图文做法 ↗</a>
+        ${r[14] && r[13] ? "<p>" + link(msc,"美食天下同名做法") + "</p>" : ""}
+        <p>${r[14] ? p[1] : link(p[2], p[1])}</p>
+        <button class="primary" data-add="${id}">${action}</button></div>`;
+    if(!dialog.open)dialog.showModal();
+    $("detail").scrollTop=scroll; return;
+  }
   $("detail").innerHTML =
     '<div class="cover">' +
     photo(id) +
@@ -435,11 +467,7 @@ function show(id) {
     '</div><button class="primary" data-add="' +
     id +
     '">' +
-    (menu.includes(id)
-      ? "已在今日菜单 · 返回"
-      : category(id) === 3 && !withStaple
-        ? "加入今日菜单，添加主食"
-        : "加入今日菜单，替换" + categories[category(id)]) +
+    action +
     "</button></div>";
   if (!dialog.open) dialog.showModal();
   document.getElementById("detail").scrollTop = scroll;
@@ -454,13 +482,9 @@ function go(i) {
   render();
   window.scrollTo(0, 0);
 }
-function swap(k) {
-  let choices = candidates(
-    k,
-    menu.filter((_, i) => i !== k),
-    menu[k],
-  );
-  menu[k] = choices[Math.floor(Math.random() * choices.length)];
+function swap(index) {
+  const choices = candidates(category(menu[index]), menu);
+  menu[index] = choices[Math.floor(Math.random() * choices.length)];
 }
 async function copyList() {
   let lines = [
@@ -535,9 +559,9 @@ document.addEventListener("click", (e) => {
   if (d.add != null) {
     let id = +d.add;
     dialog.close();
-    if (menu.includes(id)) return;
+    if (menu.includes(id)) return go(0);
     if (category(id) === 3) withStaple = true;
-    menu[category(id)] = id;
+    menu = menuFor(today, [id, ...menu]);
     go(0);
     message("已加入今日菜单");
     return;
@@ -552,19 +576,17 @@ document.addEventListener("click", (e) => {
         1,
         Math.min(8, guests + (d.action === "less" ? -1 : 1)),
       );
+      menu = menuFor(today, menu);
       render();
       if (dialog.open) show(current);
       break;
     case "staple":
       withStaple = !withStaple;
-      if (withStaple) {
-        const choices = candidates(3, menu);
-        menu.push(choices[today % choices.length]);
-      } else menu.pop();
+      menu = menuFor(today, menu);
       render();
       break;
     case "shuffle":
-      menu.forEach((_, k) => swap(k));
+      menu = menuFor(today, menu, true);
       render();
       break;
     case "basket":

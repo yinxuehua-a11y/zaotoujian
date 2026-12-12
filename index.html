@@ -12,11 +12,11 @@
     <link rel="apple-touch-icon" href="pot192.png" />
     <title>灶头间 · 每日家常菜</title>
     <link rel="icon" href="pot.svg" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=7" />
     <script defer src="recipes.js"></script>
-    <script defer src="more.js"></script>
+    <script defer src="more.js?v=7"></script>
     <script defer src="sources.js"></script>
-    <script defer src="app.js"></script>
+    <script defer src="app.js?v=7"></script>
   </head>
   <body>
     <header>
@@ -52,11 +52,11 @@
           ><input
             type="search"
             id="search"
-            placeholder="搜菜名、食材或菜系"
-            aria-label="搜菜名、食材或菜系"
+            placeholder="搜菜名、食材或做法"
+            aria-label="搜菜名、食材或做法"
         /></label>
         <div class="selects">
-          <select id="area" aria-label="选择菜系"></select
+          <select id="area" aria-label="选择菜系或来源"></select
           ><select id="flavor" aria-label="选择口味"></select>
         </div>
         <div id="types"></div>
@@ -66,6 +66,7 @@
           ><span id="matches"></span>
         </div>
       </div>
+      <div id="menuCount" role="status"></div>
       <div id="cards"></div>
       <button id="loadMore" class="primary" data-action="loadMore" hidden>查看更多菜谱</button>
       <button id="staple" data-action="staple" hidden></button>
