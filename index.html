@@ -12,11 +12,11 @@
     <link rel="apple-touch-icon" href="pot192.png" />
     <title>灶头间 · 每日家常菜</title>
     <link rel="icon" href="pot.svg" />
-    <link rel="stylesheet" href="style.css?v=9" />
+    <link rel="stylesheet" href="style.css?v=10" />
     <script defer src="recipes.js"></script>
-    <script defer src="more.js?v=9"></script>
+    <script defer src="more.js?v=10"></script>
     <script defer src="sources.js?v=9"></script>
-    <script defer src="app.js?v=9"></script>
+    <script defer src="app.js?v=10"></script>
   </head>
   <body>
     <header>
@@ -41,6 +41,7 @@
         <div class="tools">
           <div class="people"></div>
           <button id="shuffle" data-action="shuffle"></button>
+          <button id="meal" class="primary" data-action="meal"></button>
         </div>
       </section>
       <div id="pick">
@@ -70,6 +71,7 @@
       </div>
       <div id="menuBar">
         <div id="menuCount" role="status"></div>
+        <button id="quick" data-action="quick" title="未保留的菜换成每道用时不超过 30 分钟的快手菜"></button>
         <button id="undo" data-action="undo" hidden></button>
       </div>
       <div id="cards"></div>
@@ -82,5 +84,6 @@
       <button id="close" data-action="close" aria-label="关闭"></button>
     </dialog>
     <div id="toast" role="status"></div>
+    <aside id="timers" aria-label="厨房计时" hidden></aside>
   </body>
 </html>

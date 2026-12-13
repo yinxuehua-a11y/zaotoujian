@@ -18,6 +18,9 @@ const icons = {
   next: "m9 5 7 7-7 7",
   back: "m15 5-7 7 7 7",
   check: "m4 12 5 5L20 6",
+  pause: "M8 5v14M16 5v14",
+  play: "M7 4l12 8-12 8z",
+  timer: "M20.5 14a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0M10 2h4M12 6V2M18 8l2-2M12 14l3-4",
 };
 function ico(key, size = 18, fill = false) {
   return (
@@ -175,8 +178,9 @@ function rememberMenu() {
   previous = { ids: [...menu], pins: [...pins], checked: [...checked], guests, taste, withStaple };
   skipped = [...skipped, ...menu].slice(-40);
 }
-function candidates(k, other, excluded = []) {
-  let list = sets[k].filter(i => !other.includes(i) && !excluded.includes(i));
+function candidates(k, other, excluded = [], quick = false) {
+  let list = sets[k].filter(i => !other.includes(i) && !excluded.includes(i) &&
+    (!quick || (recipes[i][1] > 0 && recipes[i][1] <= 30)));
   let preferred = taste==="不限" ? [] : list.filter((i) => recipes[i][9] === taste);
   if (preferred.length) list = preferred;
   else if (taste !== "不限") {
@@ -192,7 +196,7 @@ function candidates(k, other, excluded = []) {
   return diff.length ? diff : list;
 }
 // Alternate meat and vegetables. Soup counts as a dish, staple is optional.
-function menuFor(d, keep = [], shuffle = false) {
+function menuFor(d, keep = [], shuffle = false, quick = false) {
   const slots = Array.from({length: Math.max(2, guests)}, (_, i) => i % 2);
   if (guests >= 2) slots.push(2);
   else {
@@ -214,7 +218,11 @@ function menuFor(d, keep = [], shuffle = false) {
   const n = d - firstDay;
   slots.forEach((k, i) => {
     if (ids[i] !== undefined) return;
-    const choices = candidates(k, ids.filter(Number.isInteger), shuffle ? keep : []);
+    const choices = candidates(k, ids.filter(Number.isInteger), shuffle ? keep : [], quick);
+    if (!choices.length) {
+      ids[i] = keep[i];
+      return;
+    }
     if (shuffle) {
       ids[i] = choices[Math.floor(Math.random() * choices.length)];
       return;
@@ -447,7 +455,8 @@ function shopping() {
       <summary>调料备忘（${b.length}）</summary><div class="items">${listItems(b)}</div>
     </details>` : ""}
     <p id="ready" hidden>都备齐了，可以开火啦！</p>
-    ${all.some(x => x.reference) ? `<small class="measureNote">${measureNote}</small>` : ""}`;
+    ${all.some(x => x.reference) ? `<small class="measureNote">${measureNote}</small>` : ""}
+    <button data-action="meal" class="primary" id="cookAfterShopping"></button>`;
   updateShopping();
 }
 function updateShopping() {
@@ -491,10 +500,12 @@ function render() {
   $("menuBar").hidden = !!tab;
   $("undo").hidden = !previous;
   $("shuffle").disabled = menu.every(id => pins.includes(id));
+  $("quick").disabled = $("shuffle").disabled;
   $("shuffle").innerHTML = ico("change", 18) + (pins.length ? "换其他菜" : "换一桌");
-  $("menuCount").textContent = guests + " 人 · " + (menu.length - Number(withStaple)) + " 道菜" +
-    (withStaple ? " ＋ 主食" : "") + (pins.length ? " · 已保留 " + pins.length + " 道" : "");
+  $("menuCount").innerHTML = "<span>" + guests + " 人 · " + (menu.length - Number(withStaple)) + " 道菜" +
+    (withStaple ? " ＋ 主食" : "") + (pins.length ? '<span class="held"> · 已保留 ' + pins.length + " 道</span>" : "") + "</span>";
   $("shuffle").hidden = !!tab;
+  $("meal").hidden = !!tab;
   $("pick").hidden = !!tab;
   $("staple").hidden = !!tab;
   $("staple").setAttribute("aria-pressed", String(withStaple));
@@ -529,6 +540,7 @@ function render() {
     .join("");
   renderCards();
   if (!tab) shopping();
+  reflectMeal();
   persist();
 }
 function ingredientTable(id) {
@@ -542,7 +554,64 @@ function ingredientTable(id) {
     '"><span>' + x.name + '</span><span>' + quantity(x) + '</span></div>'
   ).join("") + '</div>';
 }
-const progressByDish = new Map();
+// Timer parsing
+function durationChoices(text) {
+  // Preserve the order of actions. Use the first end of a range for a check-in.
+  const unit = {小时:3600, 分钟:60, 秒:1, 秒钟:1};
+  const time = /(\d+(?:\.\d+|\/\d+)?|半)(?:\s*(?:至|到|[-–—~～])\s*\d+(?:\.\d+)?)?\s*个?\s*(小时|分钟|秒钟?)/g;
+  const found = [];
+  let prevEnd = -1, prevScale = 0;
+  text = text.normalize("NFKC");
+  for (const match of text.matchAll(time)) {
+    const [phrase, raw, kind] = match;
+    const [n,d = 1] = raw.split("/");
+    const scale = unit[kind], value = raw === "半" ? 0.5 : Number(n)/Number(d);
+    const seconds = Math.round(value * scale);
+    if (!Number.isSafeInteger(seconds) || seconds < 1 || seconds > 48*3600) continue;
+    const label = phrase.replace(/\s+/g, "");
+    if (prevEnd !== -1 && prevScale > scale && !text.slice(prevEnd, match.index).trim()) {
+      const last = found[found.length-1];
+      last.seconds += seconds;
+      last.label += label;
+    } else {
+      found.push({seconds, label});
+    }
+    prevEnd = match.index + phrase.length;
+    prevScale = scale;
+  }
+  return found;
+}
+// End timer parsing
+const kitchen = read("kitchen", {});
+const stepsFor = id => recipes[id][6].split("|");
+const progressByDish = new Map(kitchen.day === today && Array.isArray(kitchen.steps)
+  ? kitchen.steps.filter(([id,i]) => recipes[id] && Number.isInteger(i) && i >= 0 && i < stepsFor(id).length)
+  : []);
+const finished = new Set(kitchen.day === today && Array.isArray(kitchen.done) ? kitchen.done : []);
+let lastDish = kitchen.day === today ? kitchen.last : null;
+function reflectMeal() {
+  const done = menu.filter(id => finished.has(id)).length;
+  const begun = done || menu.some(id => progressByDish.has(id));
+  const label = done === menu.length ? "全桌完成" : begun ? "继续做饭" : "开始做饭";
+  $("meal").innerHTML = ico(done === menu.length ? "check" : "chef",19) + label;
+  if ($("cookAfterShopping")) {
+    $("cookAfterShopping").innerHTML = ico("chef",20) + label + " · " +
+      (begun ? "已完成 " + done + "/" + menu.length : "共 " + menu.length + " 道");
+  }
+}
+function saveKitchen() {
+  write("kitchen", {day:today, steps:[...progressByDish], done:[...finished], last:lastDish});
+  reflectMeal();
+}
+// Rank by the longest explicit wait, without pretending it's the total cooking time.
+function mealOrder() {
+  function duration(id) {
+    const longest = Math.max(0, ...durationChoices(recipes[id][6]).map(t => t.seconds));
+    return longest || (recipes[id][1] || 0) * 60;
+  }
+  const scores = new Map(menu.map(id => [id, duration(id)]));
+  return [...menu].sort((a,b) => scores.get(b) - scores.get(a) || Number(category(b) === 2) - Number(category(a) === 2));
+}
 function replacementSlot(id) {
   return menu.reduce((last, i, index) => {
     const same = category(i) === category(id) ||
@@ -550,6 +619,153 @@ function replacementSlot(id) {
     return same && !pins.includes(i) ? index : last;
   }, -1);
 }
+// One independent timer per dish. Store deadlines, not ticking counters.
+const timerDock = $("timers");
+const savedTimers = read("timers", []);
+const timers = new Map();
+if (Array.isArray(savedTimers)) {
+  for (const t of savedTimers) {
+    if (t && Number.isInteger(t.id) && recipes[t.id] && Number.isInteger(t.step) &&
+        t.step >= 0 && t.step < stepsFor(t.id).length && Number.isFinite(t.until) &&
+        Number.isFinite(t.left) && t.updated > Date.now() - 3*86400000) timers.set(t.id, t);
+  }
+}
+let expanded = false, timerLoop, sound;
+function prepareSound() {
+  try {
+    sound ||= new (window.AudioContext || window.webkitAudioContext)();
+    if (sound.state === "suspended") sound.resume().catch(() => {});
+  } catch {} // A visual reminder still works on devices that do not allow audio.
+}
+function chime() {
+  if (sound?.state !== "running") return;
+  for (const [i, hz] of [659, 880, 988].entries()) {
+    const wave = sound.createOscillator(), gain = sound.createGain();
+    const start = sound.currentTime + i * 0.22;
+    wave.frequency.value = hz;
+    gain.gain.setValueAtTime(0, start);
+    gain.gain.linearRampToValueAtTime(0.12, start + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + 0.45);
+    wave.connect(gain).connect(sound.destination);
+    wave.start(start);
+    wave.stop(start + 0.5);
+  }
+}
+function clockText(ms) {
+  const s = Math.max(0, Math.ceil(ms / 1000)), h = Math.floor(s / 3600);
+  const parts = [Math.floor(s / 60) % 60, s % 60];
+  if (h) parts.unshift(h);
+  return parts.map(x => String(x).padStart(2, "0")).join(":");
+}
+function timeLabel(seconds) {
+  const hrs = Math.floor(seconds / 3600), mins = Math.floor(seconds / 60) % 60;
+  return (hrs ? hrs + "小时" : "") + (mins ? mins + "分钟" : "") +
+    (seconds % 60 ? seconds % 60 + "秒" : "");
+}
+function timerChoices(id, step) {
+  if (timers.has(id)) return "";
+  const options = durationChoices(stepsFor(id)[step]);
+  const times = [...new Set(options.map(t => t.seconds))];
+  const range = options.some(t => /[至到–—~～-]/.test(t.label));
+  return `<div class="timerChoices">
+    ${times.map(s => `<button data-seconds="${s}" aria-label="计时${timeLabel(s)}">
+      ${ico("timer",17)}${timeLabel(s)}</button>`).join("")}
+    <button data-action="custom" aria-expanded="false" aria-controls="manualTimer">
+      ${ico(times.length ? "plus" : "timer",17)}${times.length ? "自定义" : "设置计时"}</button>
+    </div>
+    ${range ? "<small class='rangeNote'>时间有范围时，按较短时间提醒。</small>" : ""}
+    <form id="manualTimer" hidden>
+      <label><input type="number" inputmode="numeric" min="0" max="2880" value="5" name="minutes" aria-label="分钟">分</label>
+      <label><input type="number" inputmode="numeric" min="0" max="59" value="0" name="seconds" aria-label="秒">秒</label>
+      <button class="primary" type="submit">开始</button>
+      <small role="alert"></small>
+    </form>`;
+}
+function changeTimer(id, action, seconds) {
+  const t = timers.get(id), now = Date.now();
+  if (action === "start") {
+    if (t || seconds < 1 || seconds > 48*3600 || !Number.isInteger(seconds)) return;
+    prepareSound();
+    timers.set(id, {id, step:progressByDish.get(id), until:now + seconds*1000, left:0, updated:now});
+  } else if (action === "stop") {
+    timers.delete(id);
+  } else if (t && !t.due) {
+    t.updated = now;
+    if (t.left) {
+      prepareSound();
+      t.until = now + t.left;
+      t.left = 0;
+    } else {
+      t.left = Math.max(0, t.until - now);
+    }
+  }
+  write("timers", [...timers.values()]);
+  if (timers.size < 2) expanded = false;
+  drawTimers();
+  if (current === id && $("timerChoices") && progressByDish.has(id)) {
+    $("timerChoices").innerHTML = timerChoices(id, progressByDish.get(id));
+  }
+}
+function drawTimers() {
+  if (dialog.open && $("dishTabs")) drawTabs();
+  timerDock.hidden = !timers.size;
+  clearInterval(timerLoop);
+  timerDock.replaceChildren();
+  if (!timers.size) return;
+  const inOrder = [...timers.values()].sort((a,b) =>
+    Number(!!a.left) - Number(!!b.left) || a.until - b.until);
+  const first = inOrder[0];
+  timerDock.innerHTML = `<div class="timerRows">${inOrder.map((t, n) => {
+    const name = recipes[t.id][0];
+    return `<div class="countdown${t.due ? " ringing" : ""}" ${n && !expanded ? "hidden" : ""}>
+      <div class="timerDish"><b>${name}</b><small>第 ${t.step + 1} 步${t.left ? " · 已暂停" : ""}</small></div>
+      ${t.due ? '<strong role="alert">时间到</strong>' :
+        `<strong role="timer" data-time="${t.id}"></strong>
+         <button data-pause="${t.id}" aria-label="${t.left ? "继续" : "暂停"}${name}计时">${ico(t.left ? "play" : "pause",19)}</button>`}
+      <button data-stop="${t.id}" aria-label="${t.due ? "确认" : "取消"}${name}计时">${t.due ? "知道了" : ico("close",18)}</button>
+    </div>`;
+  }).join("")}</div>
+    <div class="timerFoot"><small>${first.due ? "请检查这一步的进度" : "请保持网页打开，后台提醒可能延迟"}</small>
+    ${timers.size > 1 ? `<button data-action="timers" aria-expanded="${expanded}">${expanded ? "收起" : "全部 " + timers.size + " 个"} ${ico("next",14)}</button>` : ""}
+    </div>`;
+  if (inOrder.some(t => !t.due && !t.left)) timerLoop = setInterval(tick, 500);
+  tick();
+}
+function tick() {
+  const now = Date.now();
+  let alarm = false;
+  for (const t of timers.values()) {
+    if (t.due) continue;
+    const ms = t.left || t.until - now;
+    if (ms <= 0) {
+      t.due = alarm = true;
+      continue;
+    }
+    const display = timerDock.querySelector(`[data-time="${t.id}"]`);
+    const text = clockText(ms);
+    if (display && display.textContent !== text) display.textContent = text;
+  }
+  if (alarm) {
+    if (timers.size > 1) expanded = true;
+    write("timers", [...timers.values()]);
+    drawTimers();
+    chime();
+  }
+}
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) tick();
+});
+document.addEventListener("submit", e => {
+  if (e.target.id !== "manualTimer") return;
+  e.preventDefault();
+  const form = e.target;
+  const seconds = Number(form.elements.minutes.value) * 60 + Number(form.elements.seconds.value);
+  if (seconds < 1 || seconds > 48*3600) {
+    form.querySelector("small").textContent = "可设置 1 秒到 48 小时";
+    return;
+  }
+  changeTimer(current, "start", seconds);
+});
 function show(id) {
   current = id;
   let [name, time, , desc, , , steps, tip] = recipes[id],
@@ -594,17 +810,24 @@ function show(id) {
       ${credit ? '<small class="credit">'+credit+'</small>' : ""}
       <button class="primary" data-add="${id}">${action}</button>
     </div>`;
+  dialog.append(timerDock);
   if (!dialog.open) dialog.showModal();
   document.getElementById("detail").scrollTop = scroll;
 }
-// Switching dishes keeps the step for this page session, independently of the menu.
+// Keep the step for each dish until the menu resets for the next day.
 let readingPosition = 0;
 let screenLock;
 function releaseScreen() {
   if (screenLock) screenLock.release().catch(() => {});
   screenLock = null;
 }
-dialog.addEventListener("close", releaseScreen);
+dialog.addEventListener("close", () => {
+  if (dialog.open) return;
+  document.body.append(timerDock);
+  queue = [];
+  releaseScreen();
+  syncDate();
+});
 async function keepAwake(button) {
   if (screenLock) return releaseScreen();
   button.disabled = true;
@@ -625,17 +848,26 @@ async function keepAwake(button) {
     button.disabled = false;
   }
 }
-function cook() {
-  const id = current, steps = recipes[id][6].split("|");
-  readingPosition = $("detail").scrollTop;
-  $("detail").innerHTML = `<section class="cooking">
-    <div class="cookHeader"><button data-action="overview">${ico("back")}菜谱</button>
-      <h2 id="dishName">${recipes[id][0]}</h2></div>
+let queue = [];
+function openMeal() {
+  queue = mealOrder();
+  const pending = queue.filter(id => !finished.has(id));
+  const resume = pending.includes(lastDish) ? lastDish :
+    pending.find(id => progressByDish.has(id)) ?? pending[0];
+  if (resume === undefined) return mealComplete();
+  cook(resume, true);
+}
+function cook(id, together) {
+  if (!together) queue = [];
+  readingPosition = together ? 0 : $("detail").scrollTop;
+  $("detail").innerHTML = `<section class="cooking${together ? " together" : ""}">
+    <div class="cookHeader">
+      ${together ? `<span class="tableIcon">${ico("chef",21)}</span><h2>整桌跟做</h2><small id="doneCount"></small>` :
+      `<button data-action="overview">${ico("back")}菜谱</button><h2 id="dishName">${recipes[id][0]}</h2>`}
+    </div>
+    ${together ? '<div id="dishTabs" role="group" aria-label="切换菜品"></div>' : ""}
     <div class="cookBody">
-      <div class="cover">${photo(id)}</div>
-      <div id="instruction" aria-live="polite" aria-atomic="true"></div>
-      <details><summary>查看食材与调料 · ${id < firstNew ? guests + " 人份" : "原菜谱用量"}</summary>
-        ${ingredientTable(id)}</details>
+      <div id="cookContent"></div>
       ${navigator.wakeLock ? '<button class="awake" data-action="awake" aria-pressed="false">保持屏幕常亮</button>' : ""}
     </div>
     <div class="cookControls">
@@ -643,27 +875,101 @@ function cook() {
       <button class="primary" data-action="next"></button>
     </div>
   </section>`;
-  updateStep(progressByDish.get(id) || 0);
+  dialog.querySelector(".cookControls").before(timerDock);
+  if (!dialog.open) dialog.showModal();
+  switchDish(id);
   dialog.querySelector("[data-action=next]").focus({preventScroll:true});
-  function updateStep(i) {
-    progressByDish.set(id, i);
-    const last = i === steps.length - 1;
-    $("instruction").innerHTML = `<div class="stepNumber">第 ${i+1} 步
-      <div class="segments" aria-hidden="true">${steps.map((_,n) => `<i class="${n <= i ? "filled" : ""}"></i>`).join("")}</div>
-      <small>共 ${steps.length} 步</small></div>
-      <p>${steps[i]}</p>`;
-    dialog.querySelector("[data-action=prev]").disabled = i === 0;
-    dialog.querySelector("[data-action=next]").innerHTML = last
-      ? ico("check",22) + "完成" : "下一步" + ico("next");
+}
+function drawTabs() {
+  const tabs = $("dishTabs");
+  if (!tabs) return;
+  const completed = queue.filter(id => finished.has(id)).length;
+  $("doneCount").textContent = `已完成 ${completed} / ${queue.length}`;
+  tabs.innerHTML = queue.map(id => {
+    const pos = progressByDish.get(id), done = finished.has(id);
+    const t = timers.get(id);
+    const status = t ? ico("timer",14) + (t.due ? "时间到" : t.left ? "已暂停" : "计时中") :
+      done ? "✓ 已完成" : pos === undefined ? "待做" : `第 ${pos + 1}/${stepsFor(id).length} 步`;
+    return `<button data-dish="${id}" aria-pressed="${current === id}" class="${done ? "done" : ""}">
+      <span>${recipes[id][0]}</span><small>${status}</small></button>`;
+  }).join("");
+  const button = tabs.querySelector('[aria-pressed="true"]');
+  tabs.scrollLeft = button.offsetLeft + (button.offsetWidth - tabs.clientWidth) / 2;
+}
+function switchDish(id) {
+  current = id;
+  if (menu.includes(id)) lastDish = id;
+  const name = recipes[id][0];
+  $("cookContent").innerHTML = `
+    <div class="cover">${photo(id)}
+      ${queue.length ? `<h2 id="dishName">${name}</h2>` : ""}
+    </div>
+    <div id="instruction" aria-live="polite" aria-atomic="true"></div>
+    <div id="timerChoices"></div>
+    <details><summary>查看食材与调料 · ${id < firstNew ? guests + " 人份" : "原菜谱用量"}</summary>
+      ${ingredientTable(id)}</details>`;
+  if (queue.length && finished.has(id)) {
+    drawTabs();
+    $("instruction").innerHTML = '<p class="doneNote">这道菜已做好</p>';
+    dialog.querySelector("[data-action=prev]").disabled = false;
+    dialog.querySelector("[data-action=prev]").textContent = "重做这道";
+    dialog.querySelector("[data-action=next]").textContent = "继续做饭";
     dialog.querySelector(".cookBody").scrollTop = 0;
+    return;
   }
-  dialog.querySelector("[data-action=prev]").onclick = () => updateStep(progressByDish.get(id)-1);
-  dialog.querySelector("[data-action=next]").onclick = () => {
-    const i = progressByDish.get(id);
-    if (i + 1 < steps.length) return updateStep(i+1);
+  dialog.querySelector("[data-action=prev]").innerHTML = ico("back") + "上一步";
+  updateStep(progressByDish.get(id) || 0);
+}
+function updateStep(i) {
+  const id = current, steps = stepsFor(id);
+  if (i < 0 || i >= steps.length) return;
+  progressByDish.set(id, i);
+  if (!queue.length && i > 0) finished.delete(id);
+  saveKitchen();
+  drawTabs();
+  const last = i === steps.length - 1;
+  $("instruction").innerHTML = `<div class="stepNumber">第 ${i+1} 步
+    <div class="segments" aria-hidden="true">${steps.map((_,n) => `<i class="${n <= i ? "filled" : ""}"></i>`).join("")}</div>
+    <small>共 ${steps.length} 步</small></div>
+    <p>${steps[i]}</p>`;
+  $("timerChoices").innerHTML = timerChoices(id, i);
+  dialog.querySelector("[data-action=prev]").disabled = i === 0;
+  dialog.querySelector("[data-action=next]").innerHTML = last
+    ? ico("check",22) + (queue.length ? "做好这道" : "完成") : "下一步" + ico("next");
+  dialog.querySelector(".cookBody").scrollTop = 0;
+}
+function changeStep(forward) {
+  const id = current, i = progressByDish.get(id);
+  if (queue.length && finished.has(id)) {
+    if (!forward) {
+      finished.delete(id);
+      return switchDish(id);
+    }
+  } else {
+    if (!forward || i + 1 < stepsFor(id).length) return updateStep(i + (forward ? 1 : -1));
     progressByDish.delete(id);
-    overview();
-  };
+    finished.add(id);
+    saveKitchen();
+    if (!queue.length) return overview();
+  }
+  const next = queue.find(n => !finished.has(n) && !timers.has(n)) ?? queue.find(n => !finished.has(n));
+  if (next === undefined) return mealComplete();
+  switchDish(next);
+}
+function mealComplete() {
+  releaseScreen();
+  $("detail").innerHTML = `<section class="mealDone">
+    <span class="tada">${ico("check",30)}</span>
+    <h2 id="dishName">开饭啦！</h2>
+    <p>今天的 ${queue.length} 道菜都做好了</p>
+    <div class="doneList">${queue.map(id => `<div><div class="cover">${photo(id)}</div>
+      <span>${recipes[id][0]}</span>
+      <button data-redo="${id}">重做</button></div>`).join("")}</div>
+    <button class="primary" data-action="close">返回今日菜单</button>
+  </section>`;
+  dialog.append(timerDock);
+  if (!dialog.open) dialog.showModal();
+  $("detail").scrollTop = 0;
 }
 function overview() {
   releaseScreen();
@@ -672,7 +978,7 @@ function overview() {
   dialog.querySelector(".cookStart").focus({preventScroll:true});
 }
 dialog.addEventListener("cancel", e => {
-  if (dialog.querySelector(".cooking")) {
+  if (dialog.querySelector(".cooking") && !queue.length) {
     e.preventDefault();
     overview();
   }
@@ -728,6 +1034,14 @@ document.addEventListener("click", (e) => {
   let b = e.target.closest("button");
   if (!b) return;
   let d = b.dataset;
+  if (d.dish != null) return switchDish(+d.dish);
+  if (d.redo != null) {
+    finished.delete(+d.redo);
+    return cook(+d.redo, true);
+  }
+  if (d.seconds != null) return changeTimer(current, "start", +d.seconds);
+  if (d.pause != null) return changeTimer(+d.pause, "pause");
+  if (d.stop != null) return changeTimer(+d.stop, "stop");
   if (d.taste) {
     if (taste === d.taste) return;
     rememberMenu();
@@ -790,11 +1104,33 @@ document.addEventListener("click", (e) => {
     return;
   }
   switch (d.action) {
+    case "meal":
+      openMeal();
+      break;
+    case "prev":
+    case "next":
+      changeStep(d.action === "next");
+      break;
+    case "timers":
+      expanded = !expanded;
+      drawTimers();
+      break;
+    case "custom": {
+      const form = $("manualTimer");
+      form.hidden = !form.hidden;
+      b.setAttribute("aria-expanded", !form.hidden);
+      if (!form.hidden) {
+        form.elements.minutes.focus();
+        form.elements.minutes.select();
+        form.scrollIntoView({block:"nearest"});
+      }
+      break;
+    }
     case "awake":
       keepAwake(b);
       break;
     case "cook":
-      cook();
+      cook(current, false);
       break;
     case "overview":
       overview();
@@ -833,14 +1169,16 @@ document.addEventListener("click", (e) => {
       menu = menuFor(today, menu);
       render();
       break;
+    case "quick":
     case "shuffle":
       rememberMenu();
-      menu = menuFor(today, menu, true);
+      menu = menuFor(today, menu, true, d.action === "quick");
       render();
+      if (d.action === "quick") message("新换的菜每道用时不超过 30 分钟");
       break;
     case "basket":
       if (tab) go(0);
-      $("shopping").scrollIntoView({ behavior: "smooth", block: "center" });
+      $("shopping").scrollIntoView({ behavior: "smooth", block: "start" });
       break;
     case "copy":
       copyList();
@@ -864,6 +1202,7 @@ $("area").onchange = $("flavor").onchange = () => renderCards(true);
 $("searchbox").insertAdjacentHTML("afterbegin", ico("search"));
 $("basket").innerHTML = ico("basket", 20) + "买菜清单";
 $("undo").innerHTML = ico("undo", 16) + "撤销";
+$("quick").innerHTML = ico("clock", 16) + "换快手菜";
 $("close").innerHTML = ico("close", 22);
 dialog.addEventListener("click", (e) => {
   if (e.target !== dialog) return;
@@ -877,12 +1216,16 @@ dialog.addEventListener("click", (e) => {
     dialog.close();
 });
 function syncDate() {
+  if (dialog.open && (queue.length || dialog.querySelector(".cooking"))) return;
   if (day() !== today) {
     const record = {day: today, ids: menu};
     today = day();
     recent = rememberDay(record);
     skipped = [];
     previous = null;
+    progressByDish.clear();
+    finished.clear();
+    lastDish = null;
     pins = [];
     pendingOnly = false;
     menu = menuFor(today);
@@ -893,6 +1236,7 @@ function syncDate() {
 setInterval(syncDate, 30000);
 window.addEventListener("focus", syncDate);
 render();
+drawTimers();
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   window.addEventListener("load", () => {

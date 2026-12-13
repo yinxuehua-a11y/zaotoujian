@@ -1,5 +1,5 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v9";
+const key = prefix + "v10";
 const photoKey = prefix + "photos-1";
 const root = new URL("./", self.location.href);
 const photoRoot = new URL("photos/", root).href;

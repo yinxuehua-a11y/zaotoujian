@@ -250,7 +250,7 @@ dialog {
 }
 #menuBar { margin-bottom: 14px; min-height: 32px; }
 #menuCount { flex: 1; }
-#undo, #reset, #shopping [data-action="copy"] {
+#undo, #reset, #quick, #shopping [data-action="copy"] {
   color: var(--red);
   font-size: 14px;
   gap: 5px;
@@ -392,6 +392,7 @@ dialog .cover img {display:block;width:100%;height:auto;max-height:48dvh;object-
   border-color: #e3cab9;
 }
 #shopping {
+  scroll-margin-top: 14px;
   padding: 24px 28px;
   margin: 30px 0 60px;
   border-radius: 20px;
@@ -1335,4 +1336,227 @@ dialog .ingredient-tile {
   .cookBody .cover { display: none; }
   .stepNumber { margin: 0 0 10px; }
   .cookControls { padding-block: 8px; }
+}
+
+/* Today's meal */
+#meal, .tools #shuffle { white-space: nowrap; }
+#quick { color: #8d492a; white-space: nowrap; }
+#quick:hover { color: var(--red); }
+#menuBar { flex-wrap: wrap; row-gap: 0; }
+#menuCount { min-width: max-content; }
+#menuBar:has(#undo:not([hidden])) #quick { margin-left: auto; }
+#menuBar #undo { min-width: 48px; }
+.tools #shuffle { color: var(--red); background: #fffefa; border-color: #e6c1ad; }
+.tools #shuffle:hover { background: #fff0e6; }
+#cookAfterShopping { display: flex; margin: 22px auto 0; }
+.cookHeader .tableIcon { display: inline-flex; color: var(--red); }
+#doneCount { margin-left: auto; font-size: 14px; }
+.together .cookHeader { gap: 8px; min-height: 60px; padding: 8px 66px 8px 20px; border: 0; }
+#dishTabs {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  flex-shrink: 0;
+  gap: 8px;
+  padding: 0 18px 10px;
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: thin;
+  scrollbar-color: #e4d9cc transparent;
+}
+#dishTabs button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #f8f6f1;
+  border: 1px solid transparent;
+  flex: 1 0 104px;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+#dishTabs span {
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#dishTabs small { display: flex; align-items: center; gap: 3px; font-size: 13px; white-space: nowrap; }
+#dishTabs button.done, #dishTabs button.done small { color: #4f6f32; }
+#dishTabs button[aria-pressed=true] { background: #fff2e8; color: #ad371d; border-color: #efbea4; }
+#dishTabs button[aria-pressed=true] small { color: #ad371d; }
+.together .cookBody { padding-block: 16px; }
+.together .cookBody .cover { height: clamp(120px, 20dvh, 170px); }
+.together #dishName {
+  position: absolute;
+  inset: auto 0 0;
+  color: #fff;
+  background: linear-gradient(transparent, #211309bf);
+  padding: 38px 16px 12px;
+  font-size: 21px;
+  line-height: 1.4;
+}
+.together .stepNumber { margin: 18px 0 12px; }
+.cookBody { min-height: 0; }
+.cookControls, .cookHeader { flex-shrink: 0; }
+.mealDone { text-align: center; padding: 32px 22px 24px; }
+.tada {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background: #ecf2e5;
+  color: #567039;
+  border-radius: 50%;
+}
+.mealDone h2 { justify-content: center; margin: 10px auto 4px; font-size: 25px; }
+.mealDone p { color: var(--mute); }
+.doneList { margin: 14px 0 22px; }
+.doneList > div {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 0;
+}
+.doneList .cover, .doneList .cover:has(img) {
+  height: 55px;
+  width: 64px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  container-type: size;
+}
+.doneList .cover img { height: 100%; object-fit: cover; }
+.doneList button { margin-left: auto; min-height: 44px; flex-shrink: 0; font-size: 14px; color: var(--red); }
+.mealDone .primary { width: 100%; }
+.doneNote { margin-top: 20px; color: #567039; }
+
+/* Step timers stay visible when another recipe is on screen. */
+.timerChoices { display: flex; flex-wrap: wrap; margin-top: 16px; gap: 8px; }
+.timerChoices button {
+  font-size: 15px;
+  color: #9d3d1f;
+  border: 1px solid #efcbb5;
+  background: #fff6ee;
+  border-radius: 22px;
+  min-height: 40px;
+  padding: 6px 14px;
+  gap: 5px;
+}
+.timerChoices button[data-action=custom] { color: #685d4d; border-color: var(--line); background: #fff; }
+.rangeNote { display: block; margin-top: 8px; font-size: 13px; }
+#manualTimer { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+#manualTimer input {
+  width: 66px;
+  height: 44px;
+  border: 1px solid #d9cbbd;
+  border-radius: 9px;
+  font-weight: 600;
+  text-align: center;
+  margin-right: 4px;
+  appearance: textfield;
+}
+#manualTimer input::-webkit-inner-spin-button { appearance: none; }
+#manualTimer button { padding: 0 17px; }
+#manualTimer small:not(:empty) { color: var(--red); flex-basis: 100%; }
+body > #timers {
+  position: fixed;
+  inset: auto 0 0;
+  max-width: 600px;
+  margin-inline: auto;
+  z-index: 8;
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 -5px 24px #3e200f1c;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+body:has(> #timers:not([hidden])) main { padding-bottom: calc(130px + env(safe-area-inset-bottom)); }
+body:has(> #timers:not([hidden])) #toast { bottom: 110px; }
+dialog[open]:has(> #timers:not([hidden])) { display: flex; flex-direction: column; }
+#timers {
+  flex-shrink: 0;
+  background: #fff9ed;
+  border-top: 1px solid #eddcc3;
+  padding: 5px 16px 7px;
+}
+.timerRows { max-height: min(22dvh,230px); overflow-y: auto; overscroll-behavior: contain; }
+.countdown, .timerFoot { display: flex; align-items: center; gap: 6px; }
+.countdown { min-height: 49px; }
+.countdown + .countdown { border-top: 1px solid #eedcc2; }
+.timerDish { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.timerDish b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 15px; }
+.timerDish small, .timerFoot small { font-size: 12px; color: #796544; }
+.timerFoot { min-height: 21px; justify-content: space-between; }
+.timerFoot button { min-height: 29px; font-size: 13px; color: #a53e20; gap: 4px; white-space: nowrap; }
+.timerFoot button svg { transform: rotate(-90deg); }
+.timerFoot button[aria-expanded=true] svg { transform: rotate(90deg); }
+.countdown strong { font-size: 23px; font-variant-numeric: tabular-nums; color: #a3381a; margin-right: 8px; }
+.countdown button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #edd6c3;
+  border-radius: 50px;
+  color: #79533d;
+  background: #fff;
+}
+.countdown button[data-pause], .ringing button[data-stop] { background: var(--red); color: white; border-color: var(--red); }
+.ringing button[data-stop] { width: auto; padding-inline: 12px; font-size: 14px; }
+#timers:has(.ringing) { background: #ffede4; }
+
+@media (max-width: 760px) {
+  .tools:has(#meal:not([hidden])) { width: 100%; justify-content: space-between; gap: 7px; }
+  .tools #meal, .tools #shuffle, .tools .people { min-height: 40px; font-size: 14px; }
+  .tools #meal, .tools #shuffle { flex: 1; padding: 0 6px; gap: 5px; }
+  .tools #meal { flex-grow: 1.1; }
+  #dishTabs { padding: 0 14px 10px; gap: 6px; scrollbar-width: none; }
+  #dishTabs::-webkit-scrollbar { display: none; }
+  #dishTabs button { padding: 7px 9px; flex-basis: 108px; }
+  .together .cookBody { padding: 14px 16px; }
+  .together #instruction p { font-size: clamp(21px, 5.65vw, 25px); }
+}
+@media (max-width: 365px) {
+  .tools:has(#meal:not([hidden])) { gap: 5px; }
+  #menuBar #quick, #menuBar #undo { font-size: 13px; gap: 3px; }
+  .tools #meal, .tools #shuffle { font-size: 13px; gap: 4px; }
+  .tools #shuffle svg { display: none; }
+  .tools #meal svg { width: 16px; }
+  #timers { padding-inline: 10px; }
+  .countdown { gap: 4px; }
+  .countdown strong { font-size: 19px; margin-right: 2px; }
+  .timerFoot small { font-size: 11px; }
+  #manualTimer input { width: 56px; padding-inline: 0; }
+  #manualTimer button { padding-inline: 12px; }
+}
+@media (max-width: 430px) {
+  #menuBar:has(#undo:not([hidden])) .held { display: none; }
+  #menuBar:has(#undo:not([hidden])) { gap: 6px; }
+}
+@media (max-height: 670px) {
+  .together .cookBody .cover { height: 112px; }
+  .together .stepNumber { margin: 10px 0; }
+  .cookControls { padding: 8px 14px max(8px, env(safe-area-inset-bottom)); }
+  .cookControls button { min-height: 45px; }
+}
+@media (max-height: 590px) {
+  .together .cookBody .cover {
+    display: block; height: auto; border-radius: 0; container-type: normal;
+    aspect-ratio: auto; background: transparent;
+  }
+  .together .cookBody .cover img, .together .cookBody .cover .photo { display: none; }
+  .together .cookBody #dishName { position: static; color: inherit; padding: 0; background: transparent; font-size: 19px; }
+  .cookBody { padding-block: 10px; }
+}
+@media (max-height: 450px) {
+  .cookHeader, .together .cookHeader { min-height: 44px; padding-block: 1px; }
+  #close { top: 3px; }
+  #dishTabs { padding-bottom: 4px; }
+  #dishTabs button { padding-block: 4px; }
+  #dishTabs small { display: none; }
+  .timerRows { max-height: 50px; }
+  #timers { padding-block: 0; }
+  .cookControls button { min-height: 38px; }
 }
