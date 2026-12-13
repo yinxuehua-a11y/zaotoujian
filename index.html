@@ -12,11 +12,11 @@
     <link rel="apple-touch-icon" href="pot192.png" />
     <title>灶头间 · 每日家常菜</title>
     <link rel="icon" href="pot.svg" />
-    <link rel="stylesheet" href="style.css?v=8" />
+    <link rel="stylesheet" href="style.css?v=9" />
     <script defer src="recipes.js"></script>
-    <script defer src="more.js?v=8"></script>
-    <script defer src="sources.js?v=8"></script>
-    <script defer src="app.js?v=8"></script>
+    <script defer src="more.js?v=9"></script>
+    <script defer src="sources.js?v=9"></script>
+    <script defer src="app.js?v=9"></script>
   </head>
   <body>
     <header>
@@ -52,8 +52,9 @@
           ><input
             type="search"
             id="search"
-            placeholder="搜菜名、食材或做法"
-            aria-label="搜菜名、食材或做法"
+            placeholder="搜菜名或食材，如 番茄 鸡蛋"
+            aria-label="搜菜名、食材或做法，多种食材用空格隔开"
+            enterkeyhint="search"
         /></label>
         <div class="selects">
           <select id="area" aria-label="选择菜系或来源"></select
@@ -62,17 +63,21 @@
         <div id="types"></div>
         <div class="added">
           <label
-            ><input id="onlyNew" type="checkbox" />只看本次新增的 883 道</label
-          ><span id="matches"></span>
+            ><input id="onlyNew" type="checkbox" />只看新收录</label>
+          <button id="reset" data-action="reset" hidden>清空筛选</button>
+          <span id="matches" role="status"></span>
         </div>
       </div>
-      <div id="menuCount" role="status"></div>
+      <div id="menuBar">
+        <div id="menuCount" role="status"></div>
+        <button id="undo" data-action="undo" hidden></button>
+      </div>
       <div id="cards"></div>
       <button id="loadMore" class="primary" data-action="loadMore" hidden>查看更多菜谱</button>
       <button id="staple" data-action="staple" hidden></button>
       <section id="shopping"></section>
     </main>
-    <dialog>
+    <dialog aria-labelledby="dishName">
       <div id="detail"></div>
       <button id="close" data-action="close" aria-label="关闭"></button>
     </dialog>

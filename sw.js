@@ -1,6 +1,9 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v8";
+const key = prefix + "v9";
+const photoKey = prefix + "photos-1";
 const root = new URL("./", self.location.href);
+const photoRoot = new URL("photos/", root).href;
+const isPhoto = url => url.startsWith(photoRoot) && url.endsWith(".webp");
 const files = [
   "index.html",
   "app.js",
@@ -49,8 +52,20 @@ self.addEventListener("install", (e) =>
 self.addEventListener("activate", (e) =>
   e.waitUntil(
     (async () => {
-      for (const k of await caches.keys())
-        if (k.startsWith(prefix) && k !== key) await caches.delete(k);
+      // Keep the same photos available offline across app releases.
+      const photos = await caches.open(photoKey);
+      for (const k of await caches.keys()) {
+        if (!k.startsWith(prefix) || k === key || k === photoKey) continue;
+        if (k === prefix + "v8") {
+          const old = await caches.open(k);
+          for (const req of await old.keys()) {
+            if (!isPhoto(req.url)) continue;
+            const saved = await old.match(req);
+            if (saved) await photos.put(req, saved).catch(() => {});
+          }
+        }
+        await caches.delete(k);
+      }
       await self.clients.claim();
     })(),
   ),
@@ -61,11 +76,11 @@ self.addEventListener("fetch", (e) => {
   u.search = "";
   u.hash = "";
   const ref = u.href === root.href ? urls[0] : u.href;
-  const photo = ref.startsWith(new URL("photos/",root).href) && ref.endsWith(".webp");
+  const photo = isPhoto(ref);
   if (!urls.includes(ref) && !photo) return;
   e.respondWith(
     (async () => {
-      const cache = await caches.open(key);
+      const cache = await caches.open(photo ? photoKey : key);
       const cached = await cache.match(ref);
       if (cached) return cached;
       const response = await fetch(e.request);

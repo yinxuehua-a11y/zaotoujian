@@ -240,14 +240,21 @@ dialog {
 .photo.f10{background-image:url(food10.webp)}
 .photo.f11{background-image:url(food11.webp)}
 .photo.f12{background-image:url(food12.webp)}
-#menuCount {
+#menuBar, #menuCount {
   display: flex;
-  gap: 14px;
+  gap: 12px;
   align-items: center;
   font-size: 15px;
   font-weight: 600;
   color: #8c391d;
-  margin: 0 0 14px;
+}
+#menuBar { margin-bottom: 14px; min-height: 32px; }
+#menuCount { flex: 1; }
+#undo, #reset, #shopping [data-action="copy"] {
+  color: var(--red);
+  font-size: 14px;
+  gap: 5px;
+  min-height: 32px;
 }
 #menuCount::after {content:""; flex:1; border-top:1px solid var(--line)}
 @media (min-width:761px) {
@@ -267,24 +274,21 @@ dialog .cover:has(img) {
   aspect-ratio:auto;
 }
 dialog .cover img {display:block;width:100%;height:auto;max-height:48dvh;object-fit:contain}
-.inside .row>[data-fav] {
+.detailHeart {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  box-shadow: 0 2px 9px #46290615;
   white-space:nowrap;
   flex-shrink:0;
   color:#a83c23;
   border:1px solid #ead3c0;
   padding:7px 12px;
-  background:#fff9f1;
+  background:#fffdf9f2;
   border-radius:22px;
 }
-.inside .row>h2 {margin-right:10px}
-.inside>.row:first-child {margin-bottom:18px}
+.inside > h2 { margin: 0 0 15px; }
 
-.inside .pantry {
-  margin: 10px 0 20px;
-  line-height: 1.85;
-  color: #504435;
-  overflow-wrap: anywhere;
-}
 .method { padding: 0; margin: 8px 0; list-style: none; }
 .method .step > div { min-width: 0; overflow-wrap: anywhere; }
 .credit { display: block; color: var(--mute); margin-top: 18px; }
@@ -339,6 +343,10 @@ dialog .cover img {display:block;width:100%;height:auto;max-height:48dvh;object-
 }
 .body {
   padding: 20px 22px 19px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
 }
 .body h2 {
   font-size: 23px;
@@ -359,6 +367,10 @@ dialog .cover img {display:block;width:100%;height:auto;max-height:48dvh;object-
 }
 .swap {
   color: #827869;
+  flex-shrink: 0;
+  min-height: 36px;
+  min-width: 36px;
+  margin-block: -5px;
   font-size: 14px;
   font-weight: 500;
   gap: 5px;
@@ -399,15 +411,56 @@ small {
   font-size: 14px;
   font-weight: 400;
 }
-.subtools {
+.shopState {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 14px;
+  margin-top: 12px;
 }
-.subtools button {
+.shopState progress {
+  min-width: 0;
+  flex: 1;
+  height: 7px;
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #eeeae0;
+  accent-color: #728547;
+}
+progress::-webkit-progress-bar { background: #eeeae0; }
+progress::-webkit-progress-value { background: #728547; }
+.shopState button, .pin {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  min-height: 32px;
+  padding-inline: 12px;
   font-size: 14px;
-  color: var(--red);
+  color: #645c4e;
 }
+.shopState button[aria-pressed=true], .pin[aria-pressed=true] {
+  background: #eff4e7;
+  border-color: #d3dfc1;
+  color: #4c692e;
+}
+.pending .item:has(:checked) { display: none; }
+.pending .items:not(:has(input:not(:checked))) { margin: 0; }
+#ready { text-align:center; color:#4c692e; padding-top:18px; }
+.measureNote {
+  display: block;
+  margin-top: 16px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.cardActions {
+  margin-top: auto;
+  display: flex;
+  gap: 9px;
+}
+.pin { gap: 4px; flex: 0 0 auto; }
+.tutorial { flex: 1; }
+.body h2 button { text-align: left; }
+.added #reset { margin-left: auto; margin-right: 18px; }
+#searchbox:focus-within { outline: 2px solid #e3a992; }
 .items {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -417,23 +470,30 @@ small {
 .item {
   gap: 10px;
   cursor: pointer;
-  padding: 4px 0;
+  padding: 7px 0;
+  min-width: 0;
+  border-bottom: 1px dashed #ede9e0;
 }
 .item input {
   width: 19px;
   height: 19px;
   margin: 0;
+  flex-shrink: 0;
   accent-color: #78874b;
 }
 .item:has(:checked) {
   color: #948c80;
   text-decoration: line-through;
 }
-.item span {
+.item .amount {
   margin-left: auto;
   color: var(--mute);
   font-size: 15px;
+  text-align: right;
+  overflow-wrap: anywhere;
+  max-width: 54%;
 }
+.item sup { color: #af5235; vertical-align: top; }
 details {
   border-top: 1px solid var(--line);
   margin-top: 18px;
@@ -546,18 +606,26 @@ dialog .cover:hover .photo {
 }
 .ingredients {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0,1fr));
   gap: 10px 24px;
   margin: 14px 0 24px;
 }
 .ingredients .row {
+  gap: 8px;
+  overflow-wrap: anywhere;
   font-size: 15px;
   border-bottom: 1px dashed var(--line);
   padding-bottom: 8px;
 }
-.ingredients span {
+.ingredients .row span:last-child {
   color: var(--mute);
+  text-align: right;
+  max-width: 60%;
 }
+.foodGroup { grid-column: 1 / -1; color: #985333; font-size: 15px; }
+.ingredients.unmeasured { display: flex; gap: 8px; flex-wrap: wrap; }
+.unmeasured span { padding: 5px 12px; background: #f7f4ed; border-radius: 9px; color: #534b3b; }
+.inside .portionNote { font-size: 14px; margin: 6px 0; }
 .step {
   display: flex;
   align-items: flex-start;
@@ -593,6 +661,7 @@ dialog .cover:hover .photo {
   margin-top: 20px;
 }
 #toast {
+  pointer-events: none;
   position: fixed;
   bottom: 26px;
   left: 50%;
@@ -784,20 +853,20 @@ dialog .cover:hover .photo {
     width: 16px;
     height: 16px;
   }
-  .item span {
+  .item .amount {
     font-size: 13px;
   }
   #shopping {
     margin-top: 20px;
     padding: 17px 15px;
   }
-  .subtools {
-    gap: 10px;
-  }
-  .subtools button,
-  .subtools small {
-    font-size: 13px;
-  }
+  .shopState { gap: 10px; }
+  .shopState button, .shopState small { font-size: 13px; }
+  .pin { padding-inline: 8px; font-size: 13px; }
+  .swap { margin-right: -6px; }
+  .cardActions { gap: 6px; }
+  .tutorial { gap: 5px; }
+  .added #reset { margin-right: 12px; }
   h2 {
     font-size: 19px;
   }
@@ -849,6 +918,9 @@ dialog .cover:hover .photo {
     width: 100%;
     justify-content: space-between;
   }
+  .tools:has(#shuffle[hidden]) { width: auto; }
+  .pin[aria-pressed=true] svg { display: none; }
+  .pin { min-width: 62px; }
   .photo {
     min-width: 101.5%;
     min-height: 101.5%;
@@ -1154,4 +1226,113 @@ dialog .ingredient-tile {
     font-size: 13px;
     padding-inline: 3px;
   }
+}
+@media (max-width: 380px) {
+  .pin { padding-inline: 6px; min-width: 56px; }
+  .cardActions:has(.pin) .tutorial svg { display: none; }
+  .added, .added #reset { font-size: 12px; }
+  #menuBar, #menuCount { gap: 6px; font-size: 13px; }
+  #undo { white-space: nowrap; }
+}
+@media (max-width: 520px) {
+  .items { grid-template-columns: minmax(0,1fr); gap: 4px; }
+  .ingredients { gap: 4px 14px; }
+  .ingredients .long { grid-column: 1 / -1; }
+  .ingredients .row { font-size: 15px; padding: 5px 0; }
+  .item { gap: 10px; min-height: 40px; }
+  .item, .item .amount { font-size: 15px; }
+  .item input { width: 19px; height: 19px; }
+  .foodGroup { margin-top: 10px; }
+}
+@media (max-width: 365px) {
+  .ingredients { grid-template-columns: minmax(0,1fr); }
+}
+
+/* Keep step controls within reach while the recipe scrolls. */
+.cookStart {
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 13px 14px;
+  color: #ae361a;
+  background: #fff4e9;
+  border-radius: 14px;
+  border: 1px solid #f1d8c3;
+}
+.cookStart span {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 450;
+  color: #91593b;
+}
+.cooking {
+  display: flex;
+  flex-direction: column;
+  height: min(780px, 89dvh);
+}
+.cookHeader, .cookControls, .stepNumber, .segments { display: flex; align-items: center; }
+.cookHeader {
+  gap: 12px;
+  padding: 10px 60px 10px 16px;
+  min-height: 66px;
+  border-bottom: 1px solid var(--line);
+}
+.cookHeader button { flex-shrink: 0; color: var(--red); height: 42px; gap: 2px; }
+.cookHeader h2 { font-size: 18px; line-height: 1.35; }
+.cookBody {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 20px clamp(16px, 4vw, 30px);
+}
+.cookBody .cover, .cookBody .cover:has(img) {
+  container-type: size;
+  height: clamp(130px, 23dvh, 210px);
+  border-radius: 16px;
+}
+.cookBody .cover img { width: 100%; height: 100%; object-fit: cover; }
+.stepNumber { gap: 14px; color: var(--red); font-size: 18px; font-weight: 700; margin: 22px 0 16px; }
+.segments { flex: 1; gap: 5px; }
+.segments i { flex: 1; background: #efeae1; border-radius: 4px; height: 6px; }
+.segments .filled { background: var(--red); }
+#instruction p {
+  font-size: clamp(23px, 6vw, 29px);
+  font-weight: 550;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.cookBody details { margin-top: 22px; }
+.cookBody summary { color: #7c4c2a; font-size: 17px; padding: 4px 0; }
+.awake { min-height: 42px; font-size: 15px; gap: 10px; color: #635f55; margin-top: 8px; }
+.awake::before {
+  content: "";
+  width: 35px;
+  height: 21px;
+  border-radius: 16px;
+  background: radial-gradient(circle at 10px 50%, white 7px, transparent 8px) #b9b5ad;
+}
+.awake[aria-pressed=true]::before {
+  background: radial-gradient(circle at 25px 50%, white 7px, transparent 8px) #667e45;
+}
+.cookBody .ingredients { grid-template-columns: 1fr; }
+.cookBody .ingredients .row, .cookBody .unmeasured { font-size: 18px; }
+.cookControls {
+  padding: 16px 20px max(16px, env(safe-area-inset-bottom));
+  gap: 12px;
+  border-top: 1px solid var(--line);
+}
+.cookControls button { flex: 1; min-height: 52px; padding: 0 8px; font-size: 18px; gap: 4px; }
+.cookControls .primary { flex: 1.4; }
+@media (max-width: 760px) {
+  dialog:has(.cooking) { width: 100%; height: 100dvh; max-width: 100%; max-height: 100dvh; border: 0; border-radius: 0; }
+  #detail:has(.cooking), .cooking { height: 100dvh; max-height: 100dvh; }
+  .cookBody { padding: 16px 20px; }
+}
+@media (max-width: 380px) {
+  .cookStart { font-size: 15px; padding: 12px 9px; gap: 4px; }
+  .cookStart span { font-size: 12px; }
+}
+@media (max-height: 590px) {
+  .cookBody .cover { display: none; }
+  .stepNumber { margin: 0 0 10px; }
+  .cookControls { padding-block: 8px; }
 }
