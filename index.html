@@ -1,89 +1,76 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width,initial-scale=1,viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#fbf9f4" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="apple-touch-icon" href="pot192.png" />
-    <title>灶头间 · 每日家常菜</title>
-    <link rel="icon" href="pot.svg" />
-    <link rel="stylesheet" href="style.css?v=10" />
-    <script defer src="recipes.js"></script>
-    <script defer src="more.js?v=10"></script>
-    <script defer src="sources.js?v=9"></script>
-    <script defer src="app.js?v=10"></script>
-  </head>
-  <body>
-    <header>
-      <div class="wrap top">
-        <button class="brand" data-tab="0">
-          <img src="pot.svg" width="48" height="48" alt="" />灶头间
-        </button>
-        <nav>
-          <button data-tab="0">今日菜单</button
-          ><button data-tab="1">家常菜谱</button
-          ><button data-tab="2">我的收藏</button>
-        </nav>
-        <button id="basket" data-action="basket"></button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="pot192.png">
+  <link rel="icon" href="pot.svg">
+  <title>灶头间 · 今天吃什么</title>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script defer src="recipes.js"></script>
+  <script defer src="more.js?v=10"></script>
+  <script defer src="sources.js?v=9"></script>
+  <script defer src="modern.js?v=11"></script>
+  <script defer src="app.js?v=11"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <button class="brand" data-tab="0"><img src="pot.svg" width="42" height="42" alt="">灶头间</button>
+    <nav aria-label="主导航">
+      <button data-tab="0">今日菜单</button>
+      <button data-tab="1">发现菜谱</button>
+      <button data-tab="3">一周计划</button>
+      <button data-tab="2">我的收藏</button>
+    </nav>
+    <div class="actions">
+      <button id="searchGo" data-action="search" aria-label="搜索菜谱"></button>
+      <button id="basket" data-action="basket"></button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <section id="feature" aria-label="今日灵感"></section>
+    <section class="heading">
+      <div class="titleRow"><h1>今日菜单</h1><div id="date"></div></div>
+      <div class="tools">
+        <div class="people"></div>
+        <label class="tasteSelect"><span id="tasteIcon"></span><select id="taste" aria-label="推荐口味"></select></label>
+        <button id="shuffle" data-action="shuffle"></button>
       </div>
-    </header>
-    <main class="wrap">
-      <section class="heading">
-        <div>
-          <div id="date"></div>
-          <h1></h1>
-        </div>
-        <div class="tools">
-          <div class="people"></div>
-          <button id="shuffle" data-action="shuffle"></button>
-          <button id="meal" class="primary" data-action="meal"></button>
-        </div>
-      </section>
-      <div id="pick">
-        <span>今天想吃</span>
-        <div id="taste"></div>
+    </section>
+    <section id="filters" hidden>
+      <div class="searchLine">
+        <label id="searchbox"><input type="search" id="search" placeholder="菜名或食材，如 番茄 鸡蛋" aria-label="搜索菜名、食材，多个词用空格分开" enterkeyhint="search"></label>
+        <button id="fridge" data-action="fridge" aria-expanded="false"></button>
       </div>
-      <div id="filters" hidden>
-        <label id="searchbox"
-          ><input
-            type="search"
-            id="search"
-            placeholder="搜菜名或食材，如 番茄 鸡蛋"
-            aria-label="搜菜名、食材或做法，多种食材用空格隔开"
-            enterkeyhint="search"
-        /></label>
+      <div id="pantry" hidden></div>
+      <div id="collections"></div>
+      <div class="filterLine"><div id="types"></div>
         <div class="selects">
-          <select id="area" aria-label="选择菜系或来源"></select
-          ><select id="flavor" aria-label="选择口味"></select>
-        </div>
-        <div id="types"></div>
-        <div class="added">
-          <label
-            ><input id="onlyNew" type="checkbox" />只看新收录</label>
-          <button id="reset" data-action="reset" hidden>清空筛选</button>
-          <span id="matches" role="status"></span>
+          <select id="flavor" aria-label="口味筛选"></select>
+          <select id="duration" aria-label="耗时筛选">
+            <option value="">不限用时</option><option value="15">15 分钟内</option><option value="30">30 分钟内</option>
+            <option value="60">1 小时内</option>
+          </select>
+          <select id="sort" aria-label="排序"><option value="">默认排序</option><option value="fast">用时从短到长</option><option value="few">用料从少到多</option></select>
         </div>
       </div>
-      <div id="menuBar">
-        <div id="menuCount" role="status"></div>
-        <button id="quick" data-action="quick" title="未保留的菜换成每道用时不超过 30 分钟的快手菜"></button>
-        <button id="undo" data-action="undo" hidden></button>
-      </div>
-      <div id="cards"></div>
-      <button id="loadMore" class="primary" data-action="loadMore" hidden>查看更多菜谱</button>
-      <button id="staple" data-action="staple" hidden></button>
-      <section id="shopping"></section>
-    </main>
-    <dialog aria-labelledby="dishName">
-      <div id="detail"></div>
-      <button id="close" data-action="close" aria-label="关闭"></button>
-    </dialog>
-    <div id="toast" role="status"></div>
-    <aside id="timers" aria-label="厨房计时" hidden></aside>
-  </body>
+      <div class="results"><span id="matches" role="status"></span><button id="reset" data-action="reset" hidden>清空筛选</button></div>
+    </section>
+    <section id="planner" hidden></section>
+    <div id="menuBar"><span id="menuCount" role="status"></span><button id="staple" data-action="staple"></button>
+      <div class="menuActions"><button id="undo" data-action="undo" hidden></button><button id="quick" data-action="quick"></button></div>
+    </div>
+    <section id="cards" aria-label="菜谱列表"></section>
+    <button id="loadMore" class="ghost" data-action="loadMore" hidden>查看更多菜谱</button>
+    <section id="cookBar"><div id="cookStatus"></div><button id="meal" class="primary" data-action="meal"></button></section>
+    <section id="shopping"></section>
+    <footer><span>灶头间</span><button data-action="top">回到顶部 ↑</button></footer>
+  </main>
+  <dialog aria-labelledby="dishName"><div id="detail"></div><button id="close" data-action="close" aria-label="关闭"></button></dialog>
+  <div id="toast" role="status"></div>
+  <aside id="timers" aria-label="厨房计时" hidden></aside>
+</body>
 </html>

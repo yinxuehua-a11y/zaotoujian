@@ -1,5 +1,5 @@
 const prefix = "zaotoujian:" + self.registration.scope;
-const key = prefix + "v10";
+const key = prefix + "v11";
 const photoKey = prefix + "photos-1";
 const root = new URL("./", self.location.href);
 const photoRoot = new URL("photos/", root).href;
@@ -8,6 +8,7 @@ const files = [
   "index.html",
   "app.js",
   "recipes.js",
+  "modern.js",
   "more.js",
   "sources.js",
   "real-0.jpg",
